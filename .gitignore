@@ -1,0 +1,15 @@
+# Whitelist: this folder also holds the legacy WordPress site (core, plugins, uploads,
+# database dumps, wp-config.php with credentials). None of it belongs in Git.
+# Only the new frontend and the local Docker setup are tracked.
+/*
+!/.gitignore
+!/README.md
+!/frontend/
+!/docker/
+!/docker-compose.local.yml
+!/.env.example
+
+# never commit secrets or dumps, even inside whitelisted folders
+.env
+*.sql
+*.sql.gz

@@ -1,0 +1,41 @@
+# Local dev environment for slc.kg
+# Start:  docker compose -f docker-compose.local.yml up -d
+# Site:   http://localhost:8080
+name: slc-local
+
+services:
+  db:
+    image: mariadb:10.11   # same as production
+    command: --max_allowed_packet=512M
+    environment:
+      MARIADB_ROOT_PASSWORD: root
+      MARIADB_DATABASE: slc_db
+      MARIADB_USER: slc_user
+      # Must equal DB_PASSWORD in wp-config.php. Set it in .env (not committed): SLC_DB_PASSWORD=...
+      MARIADB_PASSWORD: ${SLC_DB_PASSWORD:?set SLC_DB_PASSWORD in .env}
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./slc_prod.sql:/docker-entrypoint-initdb.d/01-dump.sql:ro
+    ports:
+      - "127.0.0.1:3307:3306"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      retries: 60
+
+  web:
+    image: wordpress:php8.3-apache
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      WP_DB_HOST: db
+      WP_LOCAL_URL: http://localhost:8080
+    volumes:
+      - ./:/var/www/html
+      - ./docker/php-local.ini:/usr/local/etc/php/conf.d/zz-local.ini:ro
+    ports:
+      - "127.0.0.1:8080:80"
+
+volumes:
+  db_data:
