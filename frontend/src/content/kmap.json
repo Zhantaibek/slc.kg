@@ -1,0 +1,5579 @@
+{
+ "terms": [
+  {
+   "id": 79,
+   "name": "Баткен облусу",
+   "parent": 0
+  },
+  {
+   "id": 81,
+   "name": "Бишкек шаары",
+   "parent": 0
+  },
+  {
+   "id": 82,
+   "name": "Баткен району",
+   "parent": 79
+  },
+  {
+   "id": 175,
+   "name": "Лейлек району",
+   "parent": 79
+  },
+  {
+   "id": 176,
+   "name": "Сүлүктү шаары",
+   "parent": 79
+  },
+  {
+   "id": 178,
+   "name": "Баткен",
+   "parent": 79
+  },
+  {
+   "id": 179,
+   "name": "Кадамжай району",
+   "parent": 79
+  },
+  {
+   "id": 180,
+   "name": "Кызыл-Кыя шаары",
+   "parent": 79
+  },
+  {
+   "id": 181,
+   "name": "Ош облусу",
+   "parent": 0
+  },
+  {
+   "id": 182,
+   "name": "Чоң-Алай району",
+   "parent": 181
+  },
+  {
+   "id": 183,
+   "name": "Алай району",
+   "parent": 181
+  },
+  {
+   "id": 184,
+   "name": "Кара-Кулжа району",
+   "parent": 181
+  },
+  {
+   "id": 185,
+   "name": "Өзгөн району",
+   "parent": 181
+  },
+  {
+   "id": 186,
+   "name": "Кара-Суу району",
+   "parent": 181
+  },
+  {
+   "id": 187,
+   "name": "Ноокат району",
+   "parent": 181
+  },
+  {
+   "id": 188,
+   "name": "Араван району",
+   "parent": 181
+  },
+  {
+   "id": 189,
+   "name": "Жалал-Абад облусу",
+   "parent": 0
+  },
+  {
+   "id": 190,
+   "name": "Чаткал району",
+   "parent": 189
+  },
+  {
+   "id": 191,
+   "name": "Ала-Бука району",
+   "parent": 189
+  },
+  {
+   "id": 192,
+   "name": "Аксы району",
+   "parent": 189
+  },
+  {
+   "id": 193,
+   "name": "Токтогул району",
+   "parent": 189
+  },
+  {
+   "id": 194,
+   "name": "Ноокен району",
+   "parent": 189
+  },
+  {
+   "id": 195,
+   "name": "Базар-Коргон району",
+   "parent": 189
+  },
+  {
+   "id": 196,
+   "name": "Сузак району",
+   "parent": 189
+  },
+  {
+   "id": 197,
+   "name": "Тогуз-торо району",
+   "parent": 189
+  },
+  {
+   "id": 198,
+   "name": "Талас облусу",
+   "parent": 0
+  },
+  {
+   "id": 199,
+   "name": "Талас району",
+   "parent": 198
+  },
+  {
+   "id": 200,
+   "name": "Бакай-Ата району",
+   "parent": 198
+  },
+  {
+   "id": 201,
+   "name": "Манас району",
+   "parent": 198
+  },
+  {
+   "id": 202,
+   "name": "Кара-Буура району",
+   "parent": 198
+  },
+  {
+   "id": 203,
+   "name": "Чүй облусу",
+   "parent": 0
+  },
+  {
+   "id": 204,
+   "name": "Кемин району",
+   "parent": 203
+  },
+  {
+   "id": 205,
+   "name": "Чүй району",
+   "parent": 203
+  },
+  {
+   "id": 206,
+   "name": "Ысык-Ата району",
+   "parent": 203
+  },
+  {
+   "id": 207,
+   "name": "Аламүдүн району",
+   "parent": 203
+  },
+  {
+   "id": 208,
+   "name": "Сокулук району",
+   "parent": 203
+  },
+  {
+   "id": 209,
+   "name": "Москва району",
+   "parent": 203
+  },
+  {
+   "id": 210,
+   "name": "Жайыл району",
+   "parent": 203
+  },
+  {
+   "id": 211,
+   "name": "Панфилов району",
+   "parent": 203
+  },
+  {
+   "id": 212,
+   "name": "Нарын облусу",
+   "parent": 0
+  },
+  {
+   "id": 213,
+   "name": "Ат-Башы району",
+   "parent": 212
+  },
+  {
+   "id": 214,
+   "name": "Ак-Талаа району",
+   "parent": 212
+  },
+  {
+   "id": 215,
+   "name": "Нарын району",
+   "parent": 212
+  },
+  {
+   "id": 216,
+   "name": "Кочкор району",
+   "parent": 212
+  },
+  {
+   "id": 217,
+   "name": "Жумгал району",
+   "parent": 212
+  },
+  {
+   "id": 218,
+   "name": "Ысык-Көл облусу",
+   "parent": 0
+  },
+  {
+   "id": 219,
+   "name": "Тоң району",
+   "parent": 218
+  },
+  {
+   "id": 220,
+   "name": "Ысык-Көл району",
+   "parent": 218
+  },
+  {
+   "id": 221,
+   "name": "Түп району",
+   "parent": 218
+  },
+  {
+   "id": 222,
+   "name": "Ак-Суу району",
+   "parent": 218
+  },
+  {
+   "id": 223,
+   "name": "Жети-Өгүз району",
+   "parent": 218
+  }
+ ],
+ "places": [
+  {
+   "id": 6404,
+   "title": "Бишкек",
+   "terms": [
+    81
+   ],
+   "meta": {
+    "code": "41711 000 000 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "59.9",
+    "transport_equipment_quantity": "18",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5696,
+   "title": "Айылный аймак Торт-Гуль",
+   "terms": [
+    79,
+    82
+   ],
+   "meta": {
+    "code": "41705 214 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5855,
+   "title": "Айылный аймак А. Мирмахмудов",
+   "terms": [
+    181,
+    187
+   ],
+   "meta": {
+    "code": "",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 6172,
+   "title": "Шопоков",
+   "terms": [
+    203,
+    208
+   ],
+   "meta": {
+    "code": "41708 222 600 01 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "3.1",
+    "construction_equipment_quantity": "1",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 6171,
+   "title": "Бишкек",
+   "terms": [
+    81
+   ],
+   "meta": {
+    "code": "41711 000 000 00 00 00",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "274.3",
+    "transport_equipment_quantity": "163",
+    "construction_leasing_amount": "127.4",
+    "construction_equipment_quantity": "43",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 6170,
+   "title": "Айылный аймак Предтеченка",
+   "terms": [
+    203,
+    209
+   ],
+   "meta": {
+    "code": "41708 217 814 04 0",
+    "agriculture_leasing_amount": "1.9",
+    "agriculture_equipment_quantity": "1",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 6169,
+   "title": "Айылный аймак Нурманбет",
+   "terms": [
+    203,
+    206
+   ],
+   "meta": {
+    "code": "41708 206 810 02 0",
+    "agriculture_leasing_amount": "2.6",
+    "agriculture_equipment_quantity": "1",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 6167,
+   "title": "Кызыл-Кыя",
+   "terms": [
+    79,
+    179,
+    180
+   ],
+   "meta": {
+    "code": "41705 430 000 01 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "20.4",
+    "construction_equipment_quantity": "9",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 6166,
+   "title": "Токтогул",
+   "terms": [
+    189,
+    193
+   ],
+   "meta": {
+    "code": "41703 225 600 01 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "9",
+    "construction_equipment_quantity": "3",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 6123,
+   "title": "Айылный аймак Чаек",
+   "terms": [
+    212,
+    217
+   ],
+   "meta": {
+    "code": "41704 230 826 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "158.9",
+    "construction_equipment_quantity": "21",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5720,
+   "title": "Баткен",
+   "terms": [
+    79,
+    178
+   ],
+   "meta": {
+    "code": "41705 214 000 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "9.6",
+    "construction_equipment_quantity": "1",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5930,
+   "title": "Кара-Куль",
+   "terms": [
+    189,
+    193
+   ],
+   "meta": {
+    "code": "41703440000010",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "300",
+    "construction_equipment_quantity": "49",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5929,
+   "title": "Кара-Куль",
+   "terms": [
+    189,
+    193
+   ],
+   "meta": {
+    "code": "41703 440 000 01 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "9.3",
+    "construction_equipment_quantity": "4",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5928,
+   "title": "Айылный аймак Ала-Бука",
+   "terms": [
+    189,
+    191
+   ],
+   "meta": {
+    "code": "41703 204 805 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "17.4",
+    "construction_equipment_quantity": "3",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5927,
+   "title": "Мэрия г.Манас",
+   "terms": [
+    189,
+    196
+   ],
+   "meta": {
+    "code": "417 03 410 000 01 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "119.8",
+    "construction_equipment_quantity": "32",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5926,
+   "title": "Айылный аймак Уч-Терек",
+   "terms": [
+    189,
+    193
+   ],
+   "meta": {
+    "code": "41703 225 840 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5925,
+   "title": "Айылный аймак Толук",
+   "terms": [
+    189,
+    193
+   ],
+   "meta": {
+    "code": "41703 225 845 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5924,
+   "title": "Айылный аймак А. Суеркулов",
+   "terms": [
+    189,
+    193
+   ],
+   "meta": {
+    "code": "41703 225 850 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5923,
+   "title": "Айылный аймак Сары-Камыш",
+   "terms": [
+    189,
+    193
+   ],
+   "meta": {
+    "code": "41703 225 835 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5922,
+   "title": "Айылный аймак Кетмен-Добо",
+   "terms": [
+    189,
+    193
+   ],
+   "meta": {
+    "code": "41703 225 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5921,
+   "title": "Айылный аймак Э. Иманалиев",
+   "terms": [
+    189,
+    193
+   ],
+   "meta": {
+    "code": "41703 225 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5920,
+   "title": "Айылный аймак Д. Садырбаев",
+   "terms": [
+    189,
+    194
+   ],
+   "meta": {
+    "code": "41703 215 845 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5919,
+   "title": "Айылный аймак Момбеков",
+   "terms": [
+    189,
+    194
+   ],
+   "meta": {
+    "code": "41703 215 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5918,
+   "title": "Айылный аймак Бургонду-Достук",
+   "terms": [
+    189,
+    194
+   ],
+   "meta": {
+    "code": "41703 215 819 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5917,
+   "title": "Айылный аймак Э. Алиев",
+   "terms": [
+    189,
+    194
+   ],
+   "meta": {
+    "code": "41703 215 835 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5916,
+   "title": "Айылный аймак Ынтымак",
+   "terms": [
+    189,
+    191
+   ],
+   "meta": {
+    "code": "41703 204 810 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5915,
+   "title": "Айылный аймак Т. Балтагулов",
+   "terms": [
+    189,
+    191
+   ],
+   "meta": {
+    "code": "41703 204 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5912,
+   "title": "Айылный аймак Айры-Там",
+   "terms": [
+    189,
+    191
+   ],
+   "meta": {
+    "code": "41703 204 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5911,
+   "title": "Айылный аймак Уч-Коргон",
+   "terms": [
+    189,
+    192
+   ],
+   "meta": {
+    "code": "41703 211 852 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5910,
+   "title": "Айылный аймак Сары-Челек",
+   "terms": [
+    189,
+    192
+   ],
+   "meta": {
+    "code": "41703 211 815 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5909,
+   "title": "Айылный аймак Кош-Добо",
+   "terms": [
+    189,
+    192
+   ],
+   "meta": {
+    "code": "41703 211 842 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5908,
+   "title": "Айылный аймак Кара-Камыш",
+   "terms": [
+    189,
+    192
+   ],
+   "meta": {
+    "code": "41703 211 832 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5907,
+   "title": "Айылный аймак Ак-Суу",
+   "terms": [
+    189,
+    192
+   ],
+   "meta": {
+    "code": "41703 211 824 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5906,
+   "title": "Айылный аймак Ак-Джол",
+   "terms": [
+    189,
+    192
+   ],
+   "meta": {
+    "code": "41703 211 804 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.6",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5905,
+   "title": "Айылный аймак Тогуз-Торо",
+   "terms": [
+    189,
+    197
+   ],
+   "meta": {
+    "code": "41703 223 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5904,
+   "title": "Айылный аймак Каргалык",
+   "terms": [
+    189,
+    197
+   ],
+   "meta": {
+    "code": "41703 223 812 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5903,
+   "title": "Айылный аймак Атай",
+   "terms": [
+    189,
+    197
+   ],
+   "meta": {
+    "code": "41703 223 806 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5902,
+   "title": "Айылный аймак Акман",
+   "terms": [
+    189,
+    195
+   ],
+   "meta": {
+    "code": "41703 207 805 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5901,
+   "title": "Айылный аймак Сайдыкум",
+   "terms": [
+    189,
+    195
+   ],
+   "meta": {
+    "code": "41703 207 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5900,
+   "title": "Айылный аймак Арстанбап-Ата",
+   "terms": [
+    189,
+    195
+   ],
+   "meta": {
+    "code": "41703 207 810 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5899,
+   "title": "Айылный аймак Кенеш",
+   "terms": [
+    189,
+    195
+   ],
+   "meta": {
+    "code": "41703 207 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5898,
+   "title": "Айылный аймак Терек-Сай",
+   "terms": [
+    189,
+    190
+   ],
+   "meta": {
+    "code": "41703 230 815 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5897,
+   "title": "Айылный аймак Каныш-Кыя",
+   "terms": [
+    189,
+    190
+   ],
+   "meta": {
+    "code": "41703 230 805 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "33.5",
+    "construction_equipment_quantity": "5",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5896,
+   "title": "Айылный аймак Сузак",
+   "terms": [
+    189,
+    196
+   ],
+   "meta": {
+    "code": "41703 220 856 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5895,
+   "title": "Айылный аймак С. Атабеков",
+   "terms": [
+    189,
+    196
+   ],
+   "meta": {
+    "code": "41703 220 845 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5894,
+   "title": "Айылный аймак Кызыл-Туу",
+   "terms": [
+    189,
+    196
+   ],
+   "meta": {
+    "code": "41703 220 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "12.2",
+    "construction_equipment_quantity": "1",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5893,
+   "title": "Айылный аймак Кыз-Куль",
+   "terms": [
+    189,
+    196
+   ],
+   "meta": {
+    "code": "41703 220 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5892,
+   "title": "Айылный аймак Кок-Арт",
+   "terms": [
+    189,
+    196
+   ],
+   "meta": {
+    "code": "41703 220 805 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5891,
+   "title": "Айылный аймак Кара-Дарыя",
+   "terms": [
+    189,
+    196
+   ],
+   "meta": {
+    "code": "41703 220 865 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5890,
+   "title": "Айылный аймак Барпы",
+   "terms": [
+    189,
+    196
+   ],
+   "meta": {
+    "code": "41703 220 812 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5889,
+   "title": "Айылный аймак Багыш",
+   "terms": [
+    189,
+    196
+   ],
+   "meta": {
+    "code": "41703 220 840 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5886,
+   "title": "Айылный аймак Шумкар-Уя",
+   "terms": [
+    198,
+    199
+   ],
+   "meta": {
+    "code": "41707 232 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "37",
+    "construction_equipment_quantity": "12",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5885,
+   "title": "Айылный аймак Шекер",
+   "terms": [
+    198,
+    202
+   ],
+   "meta": {
+    "code": "41707 215 828 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5884,
+   "title": "Айылный аймак Чон-Алыш",
+   "terms": [
+    198,
+    199
+   ],
+   "meta": {
+    "code": "41707 232 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5883,
+   "title": "Айылный аймак Чолпонбай",
+   "terms": [
+    198,
+    202
+   ],
+   "meta": {
+    "code": "41707 215 823 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5882,
+   "title": "Айылный аймак Уч-Коргон",
+   "terms": [
+    198,
+    201
+   ],
+   "meta": {
+    "code": "41707 225 815 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5880,
+   "title": "Айылный аймак Семетей",
+   "terms": [
+    198,
+    201
+   ],
+   "meta": {
+    "code": "41707 225 810 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5879,
+   "title": "Айылный аймак Кыргызстан",
+   "terms": [
+    198,
+    201
+   ],
+   "meta": {
+    "code": "41707 225 805 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5878,
+   "title": "Айылный аймак Кумуштак",
+   "terms": [
+    198,
+    200
+   ],
+   "meta": {
+    "code": "41707 220 808 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5877,
+   "title": "Айылный аймак Каракол",
+   "terms": [
+    198,
+    199
+   ],
+   "meta": {
+    "code": "41707 232 804 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5876,
+   "title": "Айылный аймак Кен-Кол",
+   "terms": [
+    198,
+    199
+   ],
+   "meta": {
+    "code": "41707 232 815 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5875,
+   "title": "Айылный аймак Кара-Буура",
+   "terms": [
+    198,
+    202
+   ],
+   "meta": {
+    "code": "41707 215 818 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5874,
+   "title": "Айылный аймак Биримдик",
+   "terms": [
+    198,
+    200
+   ],
+   "meta": {
+    "code": "41707 220 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5873,
+   "title": "Айылный аймак Беш-Таш",
+   "terms": [
+    198,
+    199
+   ],
+   "meta": {
+    "code": "41707 232 810 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5871,
+   "title": "Айылный аймак Бакай-Ата",
+   "terms": [
+    198,
+    200
+   ],
+   "meta": {
+    "code": "41707 220 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5870,
+   "title": "Айылный аймак Аманбаев",
+   "terms": [
+    198,
+    202
+   ],
+   "meta": {
+    "code": "41707 215 807 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5869,
+   "title": "Айылный аймак Акназаров",
+   "terms": [
+    198,
+    200
+   ],
+   "meta": {
+    "code": "41707 220 813 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5868,
+   "title": "Айылный аймак Учкун",
+   "terms": [
+    212,
+    215
+   ],
+   "meta": {
+    "code": "41704 245 835 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "11.8",
+    "construction_equipment_quantity": "4",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5866,
+   "title": "Айылный аймак Кок-Джар",
+   "terms": [
+    181,
+    187
+   ],
+   "meta": {
+    "code": "41706 242 839 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5865,
+   "title": "Айылный аймак Кара-Таш",
+   "terms": [
+    181,
+    187
+   ],
+   "meta": {
+    "code": "41706 242 812 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5864,
+   "title": "Айылный аймак Бель",
+   "terms": [
+    181,
+    187
+   ],
+   "meta": {
+    "code": "41706 242 808 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.2",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5862,
+   "title": "Айылный аймак Тоолос",
+   "terms": [
+    181,
+    187
+   ],
+   "meta": {
+    "code": "41706 242 845 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5861,
+   "title": "Айылный аймак Н. Исанов",
+   "terms": [
+    181,
+    187
+   ],
+   "meta": {
+    "code": "41706 242 836 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5860,
+   "title": "Айылный аймак Кыргыз-Ата",
+   "terms": [
+    181,
+    187
+   ],
+   "meta": {
+    "code": "41706 242 829 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5859,
+   "title": "Айылный аймак Кок-Бель",
+   "terms": [
+    181,
+    187
+   ],
+   "meta": {
+    "code": "41706 242 838 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5858,
+   "title": "Айылный аймак Кенеш",
+   "terms": [
+    181,
+    187
+   ],
+   "meta": {
+    "code": "41706 242 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5857,
+   "title": "Айылный аймак Джаны-Ноокат",
+   "terms": [
+    181,
+    187
+   ],
+   "meta": {
+    "code": "41706 242 814 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5856,
+   "title": "Айылный аймак Гулистан",
+   "terms": [
+    181,
+    187
+   ],
+   "meta": {
+    "code": "41706 242 811 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5854,
+   "title": "Айылный аймак Т. Кулатов",
+   "terms": [
+    181,
+    187
+   ],
+   "meta": {
+    "code": "41706 242 813 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5853,
+   "title": "Айылный аймак Т. Зулпуев",
+   "terms": [
+    181,
+    187
+   ],
+   "meta": {
+    "code": "41706 242 832 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5852,
+   "title": "Айылный аймак Савай",
+   "terms": [
+    181,
+    186
+   ],
+   "meta": {
+    "code": "41706 226 850 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5851,
+   "title": "Айылный аймак Ала-Тоо",
+   "terms": [
+    181,
+    186
+   ],
+   "meta": {
+    "code": "41706 226 816 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5850,
+   "title": "Айылный аймак Джоош",
+   "terms": [
+    181,
+    186
+   ],
+   "meta": {
+    "code": "41706 226 807 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5849,
+   "title": "Айылный аймак Ынтымак",
+   "terms": [
+    181,
+    186
+   ],
+   "meta": {
+    "code": "41706 226 806 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5848,
+   "title": "Айыльный аймак Папан",
+   "terms": [
+    181,
+    186
+   ],
+   "meta": {
+    "code": "41706 226 842 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5847,
+   "title": "Айылный аймак Манас",
+   "terms": [
+    181,
+    186
+   ],
+   "meta": {
+    "code": "41706 226 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5844,
+   "title": "Айылный аймак Мады",
+   "terms": [
+    181,
+    186
+   ],
+   "meta": {
+    "code": "41706 226 822 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5843,
+   "title": "Айылный аймак Датка",
+   "terms": [
+    181,
+    186
+   ],
+   "meta": {
+    "code": "41706 226 855 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5842,
+   "title": "Айылный аймак Баш-Булак",
+   "terms": [
+    181,
+    186
+   ],
+   "meta": {
+    "code": "41706 226 812 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5841,
+   "title": "Айылный аймак Отуз-Адыр",
+   "terms": [
+    181,
+    186
+   ],
+   "meta": {
+    "code": "41706 226 835 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5839,
+   "title": "Айылный аймак Ой-Тал",
+   "terms": [
+    181,
+    184
+   ],
+   "meta": {
+    "code": "41706 246 835 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5838,
+   "title": "Айылный аймак Кара-Кочкор",
+   "terms": [
+    181,
+    184
+   ],
+   "meta": {
+    "code": "41706 246 818 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5837,
+   "title": "Айылный аймак Кара-Гуз",
+   "terms": [
+    181,
+    184
+   ],
+   "meta": {
+    "code": "41706 246 812 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5836,
+   "title": "Айылный аймак Алайку",
+   "terms": [
+    181,
+    184
+   ],
+   "meta": {
+    "code": "41706 246 804 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5835,
+   "title": "Айылный аймак Кара-Кульджа",
+   "terms": [
+    181,
+    184
+   ],
+   "meta": {
+    "code": "41706 246 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "11.3",
+    "construction_equipment_quantity": "1",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5834,
+   "title": "Айылный аймак Рыспай Абдыкадыров",
+   "terms": [
+    181,
+    184
+   ],
+   "meta": {
+    "code": "41706 246 840 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5833,
+   "title": "Айылный аймак С.Юсуповой",
+   "terms": [
+    181,
+    188
+   ],
+   "meta": {
+    "code": "41706 211 809 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5832,
+   "title": "Айылный аймак Тоо-Моюн",
+   "terms": [
+    181,
+    188
+   ],
+   "meta": {
+    "code": "41706 211 829 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5831,
+   "title": "Айылный аймак Керме-Тоо",
+   "terms": [
+    181,
+    188
+   ],
+   "meta": {
+    "code": "41706 211 815 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5830,
+   "title": "Айылный аймак Чек-Абад",
+   "terms": [
+    181,
+    188
+   ],
+   "meta": {
+    "code": "41706 211 835 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5829,
+   "title": "Айылный аймак Достук",
+   "terms": [
+    181,
+    188
+   ],
+   "meta": {
+    "code": "41706 211 807 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5828,
+   "title": "Айылный аймак Добо-Коргон",
+   "terms": [
+    181,
+    188
+   ],
+   "meta": {
+    "code": "41706 211 823 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5827,
+   "title": "Айылный аймак Уч-Добо-Алай",
+   "terms": [
+    181,
+    183
+   ],
+   "meta": {
+    "code": "41706 207 804 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5826,
+   "title": "Айылный аймак Тилектеш",
+   "terms": [
+    181,
+    183
+   ],
+   "meta": {
+    "code": "41706 207 814 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5825,
+   "title": "Айылный аймак Джаны-Алай",
+   "terms": [
+    181,
+    183
+   ],
+   "meta": {
+    "code": "41706 207 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5824,
+   "title": "Айылный аймак Жибек-Жолу",
+   "terms": [
+    181,
+    183
+   ],
+   "meta": {
+    "code": "41706 207 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5823,
+   "title": "Айылный аймак Курманжан Датка",
+   "terms": [
+    181,
+    183
+   ],
+   "meta": {
+    "code": "41706 207 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5821,
+   "title": "Айылный аймак Памир-Алай",
+   "terms": [
+    181,
+    183
+   ],
+   "meta": {
+    "code": "41706 207 835 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "18.6",
+    "construction_equipment_quantity": "3",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5820,
+   "title": "Айылный аймак Чон-Алай",
+   "terms": [
+    181,
+    182
+   ],
+   "meta": {
+    "code": "41706 259 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "30.5",
+    "construction_equipment_quantity": "3",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5819,
+   "title": "Айылный аймак Кашка-Суу",
+   "terms": [
+    181,
+    182
+   ],
+   "meta": {
+    "code": "41706 259 824 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5818,
+   "title": "Айылный аймак Жекенди",
+   "terms": [
+    181,
+    182
+   ],
+   "meta": {
+    "code": "41706 259 816 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5813,
+   "title": "Айылный аймак Гульчо",
+   "terms": [
+    181,
+    183
+   ],
+   "meta": {
+    "code": "41706 207 809 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "17.9",
+    "construction_equipment_quantity": "4",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5810,
+   "title": "Айылный аймак Баш-Добо",
+   "terms": [
+    181,
+    185
+   ],
+   "meta": {
+    "code": "41706 255 808 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "5.2",
+    "construction_equipment_quantity": "1",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5809,
+   "title": "Айылный аймак Ылай-Талаа",
+   "terms": [
+    181,
+    184
+   ],
+   "meta": {
+    "code": "41706 246 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "3.2",
+    "construction_equipment_quantity": "1",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5808,
+   "title": "Айылный аймак Ж. Абдрахманов",
+   "terms": [
+    218,
+    220
+   ],
+   "meta": {
+    "code": "41702 215 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "9.2",
+    "construction_equipment_quantity": "2",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5805,
+   "title": "Айылный аймак Кун-Чыгыш",
+   "terms": [
+    218,
+    219
+   ],
+   "meta": {
+    "code": "41702 220 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "9.8",
+    "construction_equipment_quantity": "3",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5803,
+   "title": "Айылный аймак Б. Мамбетов",
+   "terms": [
+    218,
+    219
+   ],
+   "meta": {
+    "code": "41702 220 815 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5802,
+   "title": "Айылный аймак Ак-Терек",
+   "terms": [
+    218,
+    219
+   ],
+   "meta": {
+    "code": "41702 220 810 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5801,
+   "title": "Айылный аймак Шайыбек Ата",
+   "terms": [
+    218,
+    220
+   ],
+   "meta": {
+    "code": "41702 215 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5800,
+   "title": "Айылный аймак Тору-Айгыр-Тамчы",
+   "terms": [
+    218,
+    220
+   ],
+   "meta": {
+    "code": "41702 215 815 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "18.1",
+    "construction_equipment_quantity": "4",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5799,
+   "title": "Айылный аймак Садыр Аке",
+   "terms": [
+    218,
+    220
+   ],
+   "meta": {
+    "code": "41702 215 810 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5797,
+   "title": "Айылный аймак Оргочор",
+   "terms": [
+    218,
+    223
+   ],
+   "meta": {
+    "code": "41702 210 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5789,
+   "title": "Айылный аймак Хан-Тенири",
+   "terms": [
+    218,
+    222
+   ],
+   "meta": {
+    "code": "41702 205 810 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5788,
+   "title": "Айылный аймак Кыдыр Аке",
+   "terms": [
+    218,
+    222
+   ],
+   "meta": {
+    "code": "41702 205 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5787,
+   "title": "Айылный аймак Каракол",
+   "terms": [
+    218,
+    222
+   ],
+   "meta": {
+    "code": "41702 205 805 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5785,
+   "title": "Айылный аймак Алтын-Арашан",
+   "terms": [
+    218,
+    222
+   ],
+   "meta": {
+    "code": "41702 205 815 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5784,
+   "title": "Айылный аймак Джети-Огуз",
+   "terms": [
+    218,
+    223
+   ],
+   "meta": {
+    "code": "41702 210 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "5.9",
+    "construction_equipment_quantity": "2",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5783,
+   "title": "Айылный аймак Улахол",
+   "terms": [
+    218,
+    219
+   ],
+   "meta": {
+    "code": "41702 220 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "22.5",
+    "construction_equipment_quantity": "4",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5782,
+   "title": "Айылный аймак Джаргылчак",
+   "terms": [
+    218,
+    223
+   ],
+   "meta": {
+    "code": "41702 210 815 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "16.6",
+    "construction_equipment_quantity": "4",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5780,
+   "title": "Айылный аймак Барскоон",
+   "terms": [
+    218,
+    223
+   ],
+   "meta": {
+    "code": "41702 210 810 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "20.9",
+    "construction_equipment_quantity": "7",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5779,
+   "title": "Айылный аймак Кызыл-Суу",
+   "terms": [
+    218,
+    223
+   ],
+   "meta": {
+    "code": "41702 210 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "43",
+    "construction_equipment_quantity": "18",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5778,
+   "title": "Айылный аймак Садыр Аке",
+   "terms": [
+    218,
+    220
+   ],
+   "meta": {
+    "code": "41702 215 810 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "11.8",
+    "construction_equipment_quantity": "3",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5777,
+   "title": "Айылный аймак Чуй",
+   "terms": [
+    203,
+    205
+   ],
+   "meta": {
+    "code": "41708 223 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5776,
+   "title": "Айылный аймак С. Ибраимов",
+   "terms": [
+    203,
+    205
+   ],
+   "meta": {
+    "code": "41708 223 815 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5775,
+   "title": "Айылный аймак Онбир Джылга",
+   "terms": [
+    203,
+    205
+   ],
+   "meta": {
+    "code": "41708 223 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.6",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5773,
+   "title": "Айылный аймак Бурана",
+   "terms": [
+    203,
+    205
+   ],
+   "meta": {
+    "code": "41708 223 804 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5772,
+   "title": "Айылный аймак Биримдик",
+   "terms": [
+    203,
+    205
+   ],
+   "meta": {
+    "code": "41708 223 810 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5771,
+   "title": "Айылный аймак Сокулук",
+   "terms": [
+    203,
+    208
+   ],
+   "meta": {
+    "code": "41708 222 840 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5770,
+   "title": "Айылный аймак Сары-Озон",
+   "terms": [
+    203,
+    208
+   ],
+   "meta": {
+    "code": "41708 222 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5769,
+   "title": "Айылный аймак Нижний-Чуй",
+   "terms": [
+    203,
+    208
+   ],
+   "meta": {
+    "code": "41708 222 835 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5768,
+   "title": "Айылный аймак Манас",
+   "terms": [
+    203,
+    208
+   ],
+   "meta": {
+    "code": "41708 222 805 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "20",
+    "construction_equipment_quantity": "6",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5767,
+   "title": "Айылный аймак Кунтуу",
+   "terms": [
+    203,
+    208
+   ],
+   "meta": {
+    "code": "41708 222 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5766,
+   "title": "Айылный аймак Кожомкул",
+   "terms": [
+    203,
+    208
+   ],
+   "meta": {
+    "code": "41708 222 810 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "9.9",
+    "construction_equipment_quantity": "3",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5765,
+   "title": "Айылный аймак им. З. Кайназаровой",
+   "terms": [
+    203,
+    208
+   ],
+   "meta": {
+    "code": "41708 222 845 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.6",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5764,
+   "title": "Айылный аймак Джаны-Пахта",
+   "terms": [
+    203,
+    208
+   ],
+   "meta": {
+    "code": "41708 222 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5763,
+   "title": "Айылный аймак Гавриловка",
+   "terms": [
+    203,
+    208
+   ],
+   "meta": {
+    "code": "41708 222 815 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5762,
+   "title": "Айылный аймак Фрунзе",
+   "terms": [
+    203,
+    211
+   ],
+   "meta": {
+    "code": "41708 219 827 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5761,
+   "title": "Айылный аймак Орто-Кайынды",
+   "terms": [
+    203,
+    211
+   ],
+   "meta": {
+    "code": "41708 219 811 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5759,
+   "title": "Айылный аймак Курама",
+   "terms": [
+    203,
+    211
+   ],
+   "meta": {
+    "code": "41708 219 822 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5758,
+   "title": "Айылный аймак Торт-Гуль",
+   "terms": [
+    203,
+    209
+   ],
+   "meta": {
+    "code": "41708 217 814 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5756,
+   "title": "Айылный аймак Толок",
+   "terms": [
+    203,
+    209
+   ],
+   "meta": {
+    "code": "41708 217 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5755,
+   "title": "Айылный аймак Нарзан",
+   "terms": [
+    203,
+    209
+   ],
+   "meta": {
+    "code": "41708 217 809 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5754,
+   "title": "Айылный аймак Мин-Булак",
+   "terms": [
+    203,
+    209
+   ],
+   "meta": {
+    "code": "41708 217 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5751,
+   "title": "Айылный аймак Ак-Суу",
+   "terms": [
+    203,
+    209
+   ],
+   "meta": {
+    "code": "41708 217 804 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "6.5",
+    "construction_equipment_quantity": "1",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5750,
+   "title": "Айылный аймак Чым-Коргон",
+   "terms": [
+    203,
+    204
+   ],
+   "meta": {
+    "code": "41708 213 817 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5749,
+   "title": "Айылный аймак Чон-Кемин",
+   "terms": [
+    203,
+    204
+   ],
+   "meta": {
+    "code": "41708 213 822 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5747,
+   "title": "Айылный аймак Кызыл-Октябрь",
+   "terms": [
+    203,
+    204
+   ],
+   "meta": {
+    "code": "41708 213 812 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5746,
+   "title": "Айылный аймак Кичи-Кемин",
+   "terms": [
+    203,
+    204
+   ],
+   "meta": {
+    "code": "41708 213 806 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5745,
+   "title": "Айылный аймак Ынтымак",
+   "terms": [
+    203,
+    210
+   ],
+   "meta": {
+    "code": "41708 209 821 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5744,
+   "title": "Айылный аймак Талды-Булак",
+   "terms": [
+    203,
+    210
+   ],
+   "meta": {
+    "code": "41708 209 840 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5743,
+   "title": "Айылный аймак Суусамыр",
+   "terms": [
+    203,
+    210
+   ],
+   "meta": {
+    "code": "41708 209 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5742,
+   "title": "Айылный аймак Сары-Коо",
+   "terms": [
+    203,
+    210
+   ],
+   "meta": {
+    "code": "41708 209 838 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5741,
+   "title": "Айылный аймак Жайыл",
+   "terms": [
+    203,
+    210
+   ],
+   "meta": {
+    "code": "41708 209 811 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5740,
+   "title": "Айылный аймак Ак-Башат",
+   "terms": [
+    203,
+    210
+   ],
+   "meta": {
+    "code": "41708 209 816 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5739,
+   "title": "Айылный аймак Таш-Мойнок",
+   "terms": [
+    203,
+    207
+   ],
+   "meta": {
+    "code": "41708 203 835 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "18.3",
+    "construction_equipment_quantity": "3",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5738,
+   "title": "Айылный аймак С. Чокморов",
+   "terms": [
+    203,
+    207
+   ],
+   "meta": {
+    "code": "41708 203 805 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "11.2",
+    "construction_equipment_quantity": "2",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5737,
+   "title": "Айылный аймак Кара-Джыгач",
+   "terms": [
+    203,
+    207
+   ],
+   "meta": {
+    "code": "41708 203 820 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5735,
+   "title": "Айылный аймак Достук",
+   "terms": [
+    203,
+    207
+   ],
+   "meta": {
+    "code": "41708 203 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5734,
+   "title": "Айылный аймак Байтик Баатыр",
+   "terms": [
+    203,
+    207
+   ],
+   "meta": {
+    "code": "41708 203 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5733,
+   "title": "Айылный аймак Арашан",
+   "terms": [
+    203,
+    207
+   ],
+   "meta": {
+    "code": "41708 203 809 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "27.7",
+    "construction_equipment_quantity": "7",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5732,
+   "title": "Айылный аймак А. Сыдыков",
+   "terms": [
+    203,
+    207
+   ],
+   "meta": {
+    "code": "41708 203 814 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5731,
+   "title": "Айылный аймак Курпулдок",
+   "terms": [
+    203,
+    211
+   ],
+   "meta": {
+    "code": "41708 219 816 00 0",
+    "agriculture_leasing_amount": "2.9",
+    "agriculture_equipment_quantity": "4",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5730,
+   "title": "Айылный аймак Фрунзе",
+   "terms": [
+    203,
+    208
+   ],
+   "meta": {
+    "code": "41708 219 827 00 0",
+    "agriculture_leasing_amount": "44.7",
+    "agriculture_equipment_quantity": "45",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5727,
+   "title": "Айылный аймак Кунтуу",
+   "terms": [
+    203,
+    208
+   ],
+   "meta": {
+    "code": "41708 222 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "22",
+    "construction_equipment_quantity": "5",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5721,
+   "title": "Кадамджай",
+   "terms": [
+    79,
+    179
+   ],
+   "meta": {
+    "code": "41705 258 610 02 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "8",
+    "transport_equipment_quantity": "3",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5717,
+   "title": "Айылный аймак Ак-Сай",
+   "terms": [
+    79,
+    82
+   ],
+   "meta": {
+    "code": "41705 214 835 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5716,
+   "title": "Айылный аймак Ак-Суу",
+   "terms": [
+    79,
+    175
+   ],
+   "meta": {
+    "code": "41705 236 802 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5715,
+   "title": "Айылный аймак Ак-Татыр",
+   "terms": [
+    79,
+    82
+   ],
+   "meta": {
+    "code": "41705 214 812 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5714,
+   "title": "Айылный аймак Ак-Турпак",
+   "terms": [
+    79,
+    179
+   ],
+   "meta": {
+    "code": "41705 258 804 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5713,
+   "title": "Айылный аймак Алтын-Бешик",
+   "terms": [
+    79,
+    82
+   ],
+   "meta": {
+    "code": "41705 214 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5712,
+   "title": "Айыльный аймак Бирлик",
+   "terms": [
+    79,
+    179
+   ],
+   "meta": {
+    "code": "41705 258 812 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5711,
+   "title": "Айылный аймак Джаны-Жер",
+   "terms": [
+    79,
+    175
+   ],
+   "meta": {
+    "code": "41705 236 808 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5709,
+   "title": "Айылный аймак Исхак-Полотхан",
+   "terms": [
+    79,
+    179
+   ],
+   "meta": {
+    "code": "41705 258 840 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5708,
+   "title": "Айылный аймак Кара-Бак",
+   "terms": [
+    79,
+    82
+   ],
+   "meta": {
+    "code": "41705 214 840 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5707,
+   "title": "Айылный аймак Кен-Талаа",
+   "terms": [
+    79,
+    175
+   ],
+   "meta": {
+    "code": "41705 236 804 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.6",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5706,
+   "title": "Айылный аймак Кулунду",
+   "terms": [
+    79,
+    175
+   ],
+   "meta": {
+    "code": "41705 236 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5705,
+   "title": "Айылный аймак Лейлек",
+   "terms": [
+    79,
+    175
+   ],
+   "meta": {
+    "code": "41705 236 816 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.6",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5704,
+   "title": "Айылный аймак Майдан",
+   "terms": [
+    79,
+    179
+   ],
+   "meta": {
+    "code": "41705 258 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5703,
+   "title": "Айылный аймак А. Масалиев",
+   "terms": [
+    79,
+    179
+   ],
+   "meta": {
+    "code": "41705 258 819 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5702,
+   "title": "Айылный аймак Молдо Нияз",
+   "terms": [
+    79,
+    179
+   ],
+   "meta": {
+    "code": "41705 258 808 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5701,
+   "title": "Айылный аймак Орозбеков",
+   "terms": [
+    79,
+    179
+   ],
+   "meta": {
+    "code": "41705 258 830 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5700,
+   "title": "Айылный аймак Самаркандек",
+   "terms": [
+    79,
+    82
+   ],
+   "meta": {
+    "code": "41705 214 815 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1.3",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5699,
+   "title": "Айылный аймак Сумбула",
+   "terms": [
+    79,
+    175
+   ],
+   "meta": {
+    "code": "41705 236 836 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5698,
+   "title": "Айылный аймак Суу-Башы",
+   "terms": [
+    79,
+    82
+   ],
+   "meta": {
+    "code": "41705 214 825 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5697,
+   "title": "Айылный аймак Тогуз-Булак",
+   "terms": [
+    79,
+    175
+   ],
+   "meta": {
+    "code": "41705 236 842 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5693,
+   "title": "Айылный аймак Уч-Коргон",
+   "terms": [
+    79,
+    179
+   ],
+   "meta": {
+    "code": "41705 258 835 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "1",
+    "transport_equipment_quantity": "1",
+    "construction_leasing_amount": "0",
+    "construction_equipment_quantity": "0",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  },
+  {
+   "id": 5691,
+   "title": "Айылный аймак Исхак-Полотхан",
+   "terms": [
+    79,
+    179
+   ],
+   "meta": {
+    "code": "41705 258 840 00 0",
+    "agriculture_leasing_amount": "0",
+    "agriculture_equipment_quantity": "0",
+    "processing_leasing_amount": "0",
+    "processing_equipment_quantity": "0",
+    "transport_leasing_amount": "0",
+    "transport_equipment_quantity": "0",
+    "construction_leasing_amount": "1.7",
+    "construction_equipment_quantity": "1",
+    "industry_leasing_amount": "0",
+    "industry_equipment_quantity": "0",
+    "energy_leasing_amount": "0",
+    "energy_equipment_quantity": "0",
+    "education_leasing_amount": "0",
+    "education_equipment_quantity": "0",
+    "healthcare_leasing_amount": "0",
+    "healthcare_equipment_quantity": "0"
+   }
+  }
+ ]
+}

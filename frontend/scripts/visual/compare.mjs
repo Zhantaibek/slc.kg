@@ -85,10 +85,12 @@ function pad(png, w, h) {
 
 const browser = await chromium.launch();
 const report = [];
-for (const p of paths) {
+for (const arg of paths) {
+  // "legacyPath=nextPath" compares pages served at different addresses (e.g. the 404 page).
+  const [p, np = p] = arg.split('=');
   const name = p.replace(/^\/|\/$/g, '').replace(/[^\w-]+/g, '_') || 'root';
   for (const vp of WIDTHS) {
-    const [a, b] = [await shoot(browser, LEGACY + p, vp, false), await shoot(browser, NEXT + p, vp, true)];
+    const [a, b] = [await shoot(browser, LEGACY + p, vp, false), await shoot(browser, NEXT + np, vp, true)];
     const w = Math.max(a.png.width, b.png.width), h = Math.max(a.png.height, b.png.height);
     const A = pad(a.png, w, h), B = pad(b.png, w, h);
     const diff = new PNG({ width: w, height: h });

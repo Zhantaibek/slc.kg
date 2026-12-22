@@ -146,7 +146,8 @@ for (const n of elements(pageWrap)) {
 const tsx = (name, jsx) =>
   `${GEN_HEADER}// @ts-nocheck\n\nexport default function ${name}() {\n  return (\n    ${jsx}\n  );\n}\n`;
 
-// Content: each builder section becomes its own component
+// Content: each builder section becomes its own component; the `replace` prop swaps one for a
+// rewritten component: <Content replace={{ Section06: <ProjectsSection … /> }} />
 const sectionFiles = [];
 const contentConverter = createConverter({
   rewriteUrl, onScript, report, serialize: serializeOuter,
@@ -157,7 +158,7 @@ const contentConverter = createConverter({
       const jsx = conv.convert({ ...node }, '    ', {}).replace(/^/, '');
       copyAssetsInText(serializeOuter(node));
       sectionFiles.push({ name, jsx });
-      return `<${name} />`;
+      return `{replace.${name} ?? <${name} />}`;
     }
     return undefined;
   },
@@ -174,7 +175,7 @@ for (const [name, node] of Object.entries(regions)) {
   const jsx = contentConverter.convert(node, '    ');
   if (name === 'Content') {
     const imports = sectionFiles.map((s) => `import ${s.name} from './sections/${s.name}';`).join('\n');
-    write(`${name}.tsx`, `${GEN_HEADER}// @ts-nocheck\n${imports}\n\nexport default function ${name}() {\n  return (\n    ${jsx}\n  );\n}\n`);
+    write(`${name}.tsx`, `${GEN_HEADER}// @ts-nocheck\n${imports}\n\nexport default function ${name}({ replace = {} }) {\n  return (\n    ${jsx}\n  );\n}\n`);
   } else {
     write(`${name}.tsx`, tsx(name, jsx));
   }

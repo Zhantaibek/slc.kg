@@ -322,6 +322,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ====== initial country stats ======
   function loadKyrgyzstanStats() {
+    // slc.kg Next.js: the two-column layout is built on a 150 ms timer (forceTwoColumnLayout). The slow
+    // WordPress AJAX always answered after it; a fast answer came first, so the map was fitted to the
+    // full-width container and the report date line was skipped. Wait for the layout (as before, ~3 s max).
+    if (!document.querySelector('.kmap-map-col') && (loadKyrgyzstanStats.tries = (loadKyrgyzstanStats.tries || 0) + 1) <= 22) {
+      setTimeout(loadKyrgyzstanStats, 150);
+      return;
+    }
     fetch(`${kmapData.ajaxurl}?action=kmap_get_stats&level=country&name=Кыргызстан&code=`)
       .then(r => r.json())
       .then(data => {

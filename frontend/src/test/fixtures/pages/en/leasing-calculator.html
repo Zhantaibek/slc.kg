@@ -1,0 +1,127 @@
+<div class="bt_bb_wrapper" data-templates-time=""><section data-bb-version="4.9.1" id="bt_bb_section6b0e6d61e6b12" class="bt_bb_section bt_bb_layout_boxed_1200"  data-bt-override-class="null"><div class="bt_bb_port"><div class="bt_bb_cell"><div class="bt_bb_cell_inner"><div class="bt_bb_row "  data-bt-override-class="{}"><div class="bt_bb_row_holder" ><div data-bb-version="4.9.1"  class="bt_bb_column col-xxl-12 col-xl-12 col-xs-12 col-sm-12 col-md-12 col-lg-12 bt_bb_vertical_align_top bt_bb_align_left bt_bb_padding_normal" style="; --column-width:12;" data-width="12" data-bt-override-class="{}"><div class="bt_bb_column_content"><div class="bt_bb_column_content_inner"><div data-bb-version="5.4.2" class="bt_bb_separator bt_bb_border_style_none bt_bb_top_spacing_small bt_bb_bottom_spacing_small" data-bt-override-class="{&quot;bt_bb_top_spacing_&quot;:{&quot;current_class&quot;:&quot;bt_bb_top_spacing_small&quot;,&quot;def&quot;:&quot;small&quot;},&quot;bt_bb_bottom_spacing_&quot;:{&quot;current_class&quot;:&quot;bt_bb_bottom_spacing_small&quot;,&quot;def&quot;:&quot;small&quot;}}"></div><div data-bb-version="5.4.2" class="bt_bb_shortcode">        <div class="lc-wrap" id="lc-root" data-mode="diff" aria-live="polite"
+             data-lang="en"
+             data-i18n="{&quot;title&quot;:&quot;Online Leasing Calculator&quot;,&quot;enterParams&quot;:&quot;Please enter parameters to calculate leasing&quot;,&quot;download&quot;:&quot;Download schedule&quot;,&quot;scheduleTitle&quot;:&quot;Payment Schedule&quot;,&quot;switchToastAnnuity&quot;:&quot;Annuity mode enabled&quot;,&quot;switchToastDiff&quot;:&quot;Differential mode enabled&quot;,&quot;cost&quot;:&quot;Asset cost (KGS)&quot;,&quot;costPH&quot;:&quot;e.g., 2,500,000&quot;,&quot;dp&quot;:&quot;Down payment&quot;,&quot;dpAmount&quot;:&quot;Amount (KGS)&quot;,&quot;dpPercent&quot;:&quot;Percent (%)&quot;,&quot;rate&quot;:&quot;Annual interest rate (%)&quot;,&quot;term&quot;:&quot;Lease term (months)&quot;,&quot;freq&quot;:&quot;Payment frequency&quot;,&quot;monthly&quot;:&quot;Monthly&quot;,&quot;quarterly&quot;:&quot;Quarterly&quot;,&quot;loanAmount&quot;:&quot;Lease amount&quot;,&quot;payMonthly&quot;:&quot;Monthly payment&quot;,&quot;tip&quot;:&quot;At the beginning payments are higher... Each next payment decreases.&quot;,&quot;max&quot;:&quot;Maximum:&quot;,&quot;min&quot;:&quot;Minimum:&quot;,&quot;fixed&quot;:&quot;Payment:&quot;,&quot;total&quot;:&quot;Total payable&quot;,&quot;totalTip&quot;:&quot;Total equals the sum of all lease payments excluding the down payment&quot;,&quot;showSchedule&quot;:&quot;Show schedule&quot;,&quot;secret&quot;:&quot;Secret toggle: Ctrl + Alt + L&quot;,&quot;modeDiffBadge&quot;:&quot;Mode: Differential&quot;,&quot;close&quot;:&quot;Close&quot;,&quot;thPeriodM&quot;:&quot;Month&quot;,&quot;thPeriodQ&quot;:&quot;Quarter&quot;,&quot;thBalance&quot;:&quot;Outstanding principal&quot;,&quot;thPrincipal&quot;:&quot;Principal payment&quot;,&quot;thInterest&quot;:&quot;Interest payment&quot;,&quot;thPayM&quot;:&quot;Monthly payment&quot;,&quot;thPayQ&quot;:&quot;Quarterly payment&quot;,&quot;tfootTotal&quot;:&quot;Total&quot;,&quot;xlsTitle&quot;:&quot;Payment Schedule&quot;,&quot;currency&quot;:&quot;KGS&quot;,&quot;locale&quot;:&quot;en-US&quot;,&quot;exportFile&quot;:&quot;Schedule_&quot;}">
+            <div class="lc-title">🔄 Online Leasing Calculator</div>
+
+            <div class="lc-grid">
+                <div class="lc-col lc-col-inputs">
+                    <section class="lc-box">
+                        <div class="lc-box-title">💵 Asset cost (KGS)</div>
+                        <div class="lc-field-row">
+                            <input id="lc-cost" class="lc-input number" type="text" inputmode="numeric"
+                                   placeholder="e.g., 2,500,000"
+                                   aria-label="Asset cost (KGS)"
+                                   value="500000">
+                        </div>
+                    </section>
+
+                    <section class="lc-box">
+                        <div class="lc-box-title">💰 Down payment</div>
+                        <div class="lc-grid-2">
+                            <div>
+                                <label class="lc-label">Amount (KGS)</label>
+                                <input id="lc-dp-amount" class="lc-input number" type="text" inputmode="numeric" placeholder="0"
+                                       aria-label="Amount (KGS)"
+                                       value="50000">
+                            </div>
+                            <div>
+                                <label class="lc-label">Percent (%)</label>
+                                <input id="lc-dp-percent" class="lc-input number" type="text" inputmode="decimal" placeholder="0"
+                                       aria-label="Percent (%)"
+                                       value="10">
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="lc-box">
+                        <div class="lc-box-title">📈 Annual interest rate (%)</div>
+                        <div class="lc-field-row">
+                            <input id="lc-rate" class="lc-input number" type="text" inputmode="decimal" aria-label="Annual interest rate (%)" value="11">
+                        </div>
+                    </section>
+
+                    <section class="lc-box">
+                        <div class="lc-box-title">📅 Lease term (months)</div>
+                        <div class="lc-field-row">
+                            <input id="lc-term" class="lc-input number" type="text" inputmode="numeric" aria-label="Lease term (months)" value="12">
+                        </div>
+                    </section>
+
+                    <section class="lc-box">
+                        <div class="lc-box-title">🔄 Payment frequency</div>
+                        <select id="lc-frequency" class="lc-select" aria-label="Payment frequency">
+                            <option value="monthly">Monthly</option>
+                            <option value="quarterly">Quarterly</option>
+                        </select>
+                    </section>
+                </div>
+
+                <div class="lc-col lc-col-results">
+                    <section class="lc-box" id="lc-placeholder">
+                        <div class="lc-empty">Please enter parameters to calculate leasing</div>
+                    </section>
+
+                    <section class="lc-box lc-hidden" id="lc-results">
+                        <div class="lc-row">
+                            <div class="lc-res-title">Lease amount</div>
+                            <div class="lc-res-value" id="lc-loan-amount">—</div>
+                        </div>
+
+                        <div class="lc-row" id="lc-payment-block">
+                            <div class="lc-res-title">
+                                <span id="lc-payment-title">Monthly payment</span>
+                                <span class="lc-tip" title="At the beginning payments are higher... Each next payment decreases.">ⓘ</span>
+                            </div>
+                            <div class="lc-payment-values">
+                                <div class="lc-pay-pair lc-diff-only">
+                                    <span class="lc-pay-label">Maximum:</span>
+                                    <span class="lc-res-value" id="lc-pay-max">—</span>
+                                </div>
+                                <div class="lc-pay-pair lc-diff-only">
+                                    <span class="lc-pay-label">Minimum:</span>
+                                    <span class="lc-res-value" id="lc-pay-min">—</span>
+                                </div>
+                                <div class="lc-pay-pair lc-annuity-only lc-hidden">
+                                    <span class="lc-pay-label">Payment:</span>
+                                    <span class="lc-res-value" id="lc-pay-fixed">—</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lc-row">
+                            <div class="lc-res-title">
+                                Total payable                                <span class="lc-tip" title="Total equals the sum of all lease payments excluding the down payment">ⓘ</span>
+                            </div>
+                            <div class="lc-res-value" id="lc-total">—</div>
+                        </div>
+
+                        <div class="lc-actions">
+                            <button type="button" class="lc-btn" id="lc-open-schedule">📋 Show schedule</button>
+                        </div>
+                        <div class="lc-mode-badge" id="lc-mode-badge" title="Secret toggle: Ctrl + Alt + L">Mode: Differential</div>
+                    </section>
+                </div>
+            </div>
+
+            <div class="lc-modal" id="lc-modal" aria-hidden="true" role="dialog" aria-labelledby="lc-modal-title">
+                <div class="lc-modal-content">
+                    <button class="lc-modal-close" id="lc-modal-close" aria-label="Close">×</button>
+                    <div class="lc-modal-header" id="lc-modal-title">📋 Payment Schedule</div>
+                    <div class="lc-modal-body">
+                        <div class="lc-table-wrap">
+                            <table class="lc-table" id="lc-table">
+                                <thead id="lc-thead"></thead>
+                                <tbody id="lc-tbody"></tbody>
+                                <tfoot id="lc-tfoot"></tfoot>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="lc-modal-footer">
+                        <button type="button" class="lc-btn ghost" id="lc-export">💾 Download schedule</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lc-toast" id="lc-toast" aria-live="assertive"></div>
+        </div>
+        </div><div data-bb-version="5.4.2" class="bt_bb_separator bt_bb_border_style_none bt_bb_top_spacing_small bt_bb_bottom_spacing_small" data-bt-override-class="{&quot;bt_bb_top_spacing_&quot;:{&quot;current_class&quot;:&quot;bt_bb_top_spacing_small&quot;,&quot;def&quot;:&quot;small&quot;},&quot;bt_bb_bottom_spacing_&quot;:{&quot;current_class&quot;:&quot;bt_bb_bottom_spacing_small&quot;,&quot;def&quot;:&quot;small&quot;}}"></div></div></div></div></div></div></div><!-- cell_inner --></div><!-- cell --></div><!-- port --></section></div>

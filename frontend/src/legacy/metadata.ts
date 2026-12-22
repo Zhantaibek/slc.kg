@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { feedLinks } from '@/lib/feeds';
 
 type LegacyMeta = {
   title: string;
@@ -15,6 +16,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://slc.kg';
 /** Maps the Yoast SEO tags captured from WordPress to the Next.js Metadata API. */
 export function legacyMetadata(meta: LegacyMeta): Metadata {
   const og = meta.openGraph;
+  const rss = meta.canonical ? feedLinks(meta.canonical) : [];
   // Polylang uses "kir" for Kyrgyz; the standard language tag is "ky".
   const languages = Object.fromEntries(
     Object.entries(meta.alternates).map(([lang, href]) => [lang === 'kir' ? 'ky' : lang, href]),
@@ -24,7 +26,12 @@ export function legacyMetadata(meta: LegacyMeta): Metadata {
     title: meta.title,
     description: meta.description || undefined,
     robots: meta.robots || undefined,
-    alternates: { canonical: meta.canonical || undefined, languages },
+    alternates: {
+      canonical: meta.canonical || undefined,
+      languages,
+      // RSS links WordPress puts in <head> (site, comments, and post/category/tag feed).
+      types: rss.length ? { 'application/rss+xml': rss.map(({ title, href }) => ({ title, url: href })) } : undefined,
+    },
     openGraph: {
       locale: og.locale,
       type: (og.type as 'website') ?? 'website',

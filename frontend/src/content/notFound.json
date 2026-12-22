@@ -1,0 +1,143 @@
+{
+ "ky": {
+  "head": {
+   "meta": {
+    "title": "Страница не найдена - ОАО ГЛК",
+    "description": "",
+    "robots": "noindex, follow",
+    "canonical": "",
+    "alternates": {},
+    "openGraph": {
+     "locale": "en_US",
+     "title": "Страница не найдена - ОАО ГЛК",
+     "site_name": "ОАО ГЛК"
+    },
+    "twitter": {}
+   },
+   "jsonLd": [
+    "{\n\t    \"@context\": \"https://schema.org\",\n\t    \"@graph\": [\n\t        {\n\t            \"@type\": \"WebSite\",\n\t            \"@id\": \"https://slc.kg/#website\",\n\t            \"url\": \"https://slc.kg/\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"description\": \"Государственная лизинговая компания\",\n\t            \"publisher\": {\n\t                \"@id\": \"https://slc.kg/#organization\"\n\t            },\n\t            \"potentialAction\": [\n\t                {\n\t                    \"@type\": \"SearchAction\",\n\t                    \"target\": {\n\t                        \"@type\": \"EntryPoint\",\n\t                        \"urlTemplate\": \"https://slc.kg/?s={search_term_string}\"\n\t                    },\n\t                    \"query-input\": {\n\t                        \"@type\": \"PropertyValueSpecification\",\n\t                        \"valueRequired\": true,\n\t                        \"valueName\": \"search_term_string\"\n\t                    }\n\t                }\n\t            ],\n\t            \"inLanguage\": \"ky-KG\"\n\t        },\n\t        {\n\t            \"@type\": \"Organization\",\n\t            \"@id\": \"https://slc.kg/#organization\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"url\": \"https://slc.kg/\",\n\t            \"logo\": {\n\t                \"@type\": \"ImageObject\",\n\t                \"inLanguage\": \"ky-KG\",\n\t                \"@id\": \"https://slc.kg/#/schema/logo/image/\",\n\t                \"url\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"contentUrl\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"width\": 1634,\n\t                \"height\": 418,\n\t                \"caption\": \"ОАО ГЛК\"\n\t            },\n\t            \"image\": {\n\t                \"@id\": \"https://slc.kg/#/schema/logo/image/\"\n\t            }\n\t        }\n\t    ]\n\t}"
+   ],
+   "htmlAttrs": {
+    "lang": "kir",
+    "data-bt-theme": "Avantage 2.5.7"
+   },
+   "bodyClass": "error404 wp-theme-avantage bt_bb_plugin_active bt_bb_fe_preview_toggle btHeadingStyle_default btHasAltLogo btMenuVerticalLeftEnabled btStickyEnabled btHideMenu btLightSkin btBelowMenu noBodyPreloader btHardRoundedButtons btAccentLightHeader btNoSidebar btShopSaleTagDesignRound elementor-default elementor-kit-6023",
+   "pageWrapAttrs": {
+    "className": "btPageWrap",
+    "id": "top"
+   },
+   "langLinks": [
+    {
+     "hreflang": "ky",
+     "href": "/",
+     "current": true
+    },
+    {
+     "hreflang": "en",
+     "href": "/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/",
+     "current": false
+    },
+    {
+     "hreflang": "ru",
+     "href": "/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/",
+     "current": false
+    }
+   ]
+  },
+  "contentArea": "<div class=\"btContentWrap btClear\">\n\t\t\t\t<div class=\"btContentHolder\">\n\t\t\t\n\t\t\t<div class=\"btContent\">\n\t\t\t        <section class=\"btErrorPage gutter bt_bb_section bt_bb_top_spacing_large bt_bb_bottom_spacing_large bt_bb_layout_boxed_1200 bt_bb_vertical_align_top bt_bb_background_image bt_bb_background_overlay_light_solid\"  style=\"background-image: url('https://glk.quantex.kg/wp-content/uploads/2020/04/bgn-404.jpg')\">\r\n                <div class=\"bt_bb_port\">\r\n                        <div class=\"bt_bb_cell\">\r\n                                <div class=\"bt_bb_cell_inner\">\r\n                                        <div class=\"bt_bb_row\" data-structure=\"12\">\r\n                                                <div class=\"bt_bb_column col-md-12 col-ms-12 bt_bb_align_center bt_bb_vertical_align_top bt_bb_animation_fade_in animate bt_bb_padding_normal animated\" data-width=\"12\">\r\n                                                        <div class=\"bt_bb_column_content\">\r\n                                                                <header class=\"bt_bb_headline bt_bb_dash_top bt_bb_superheadline bt_bb_superheadline_outside bt_bb_subheadline bt_bb_size_huge\" data-bt-override-class=\"{}\"><div class=\"bt_bb_headline_superheadline_outside\"><span class=\"bt_bb_headline_superheadline\">We are sorry, page not found.</span></div><h2 class=\"bt_bb_headline_tag\"><span class=\"bt_bb_headline_content\"><span>Error 404.</span></span></h2><div class=\"bt_bb_headline_subheadline\"><a href=\"/\">Back to homepage</a></div></header>                                                        </div>\r\n                                                </div>\r\n                                        </div>\r\n                                </div>\r\n                        </div>\r\n                </div>\r\n        </section>\r\n\t\t</div>\r\n \r\n\t</div>\r\n</div>"
+ },
+ "ru": {
+  "head": {
+   "meta": {
+    "title": "Страница не найдена - ОАО ГЛК",
+    "description": "",
+    "robots": "noindex, follow",
+    "canonical": "",
+    "alternates": {},
+    "openGraph": {
+     "locale": "ru_RU",
+     "title": "Страница не найдена - ОАО ГЛК",
+     "site_name": "ОАО ГЛК"
+    },
+    "twitter": {}
+   },
+   "jsonLd": [
+    "{\n\t    \"@context\": \"https://schema.org\",\n\t    \"@graph\": [\n\t        {\n\t            \"@type\": \"WebSite\",\n\t            \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#website\",\n\t            \"url\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"description\": \"Государственная лизинговая компания\",\n\t            \"publisher\": {\n\t                \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#organization\"\n\t            },\n\t            \"potentialAction\": [\n\t                {\n\t                    \"@type\": \"SearchAction\",\n\t                    \"target\": {\n\t                        \"@type\": \"EntryPoint\",\n\t                        \"urlTemplate\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/?s={search_term_string}\"\n\t                    },\n\t                    \"query-input\": {\n\t                        \"@type\": \"PropertyValueSpecification\",\n\t                        \"valueRequired\": true,\n\t                        \"valueName\": \"search_term_string\"\n\t                    }\n\t                }\n\t            ],\n\t            \"inLanguage\": \"ru-RU\"\n\t        },\n\t        {\n\t            \"@type\": \"Organization\",\n\t            \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#organization\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"url\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/\",\n\t            \"logo\": {\n\t                \"@type\": \"ImageObject\",\n\t                \"inLanguage\": \"ru-RU\",\n\t                \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#/schema/logo/image/\",\n\t                \"url\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"contentUrl\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"width\": 1634,\n\t                \"height\": 418,\n\t                \"caption\": \"ОАО ГЛК\"\n\t            },\n\t            \"image\": {\n\t                \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#/schema/logo/image/\"\n\t            }\n\t        }\n\t    ]\n\t}"
+   ],
+   "htmlAttrs": {
+    "lang": "ru-RU",
+    "data-bt-theme": "Avantage 2.5.7"
+   },
+   "bodyClass": "error404 wp-theme-avantage bt_bb_plugin_active bt_bb_fe_preview_toggle btHeadingStyle_default btHasAltLogo btMenuVerticalLeftEnabled btStickyEnabled btHideMenu btLightSkin btBelowMenu noBodyPreloader btHardRoundedButtons btAccentLightHeader btNoSidebar btShopSaleTagDesignRound elementor-default elementor-kit-6023",
+   "pageWrapAttrs": {
+    "className": "btPageWrap",
+    "id": "top"
+   },
+   "langLinks": [
+    {
+     "hreflang": "ky",
+     "href": "/",
+     "current": false
+    },
+    {
+     "hreflang": "en",
+     "href": "/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/",
+     "current": false
+    },
+    {
+     "hreflang": "ru",
+     "href": "/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/",
+     "current": true
+    }
+   ]
+  },
+  "contentArea": "<div class=\"btContentWrap btClear\">\n\t\t\t\t<div class=\"btContentHolder\">\n\t\t\t\n\t\t\t<div class=\"btContent\">\n\t\t\t        <section class=\"btErrorPage gutter bt_bb_section bt_bb_top_spacing_large bt_bb_bottom_spacing_large bt_bb_layout_boxed_1200 bt_bb_vertical_align_top bt_bb_background_image bt_bb_background_overlay_light_solid\"  style=\"background-image: url('https://glk.quantex.kg/wp-content/uploads/2020/04/bgn-404.jpg')\">\r\n                <div class=\"bt_bb_port\">\r\n                        <div class=\"bt_bb_cell\">\r\n                                <div class=\"bt_bb_cell_inner\">\r\n                                        <div class=\"bt_bb_row\" data-structure=\"12\">\r\n                                                <div class=\"bt_bb_column col-md-12 col-ms-12 bt_bb_align_center bt_bb_vertical_align_top bt_bb_animation_fade_in animate bt_bb_padding_normal animated\" data-width=\"12\">\r\n                                                        <div class=\"bt_bb_column_content\">\r\n                                                                <header class=\"bt_bb_headline bt_bb_dash_top bt_bb_superheadline bt_bb_superheadline_outside bt_bb_subheadline bt_bb_size_huge\" data-bt-override-class=\"{}\"><div class=\"bt_bb_headline_superheadline_outside\"><span class=\"bt_bb_headline_superheadline\">Извините, страница не найдена.</span></div><h2 class=\"bt_bb_headline_tag\"><span class=\"bt_bb_headline_content\"><span>Ошибка 404.</span></span></h2><div class=\"bt_bb_headline_subheadline\"><a href=\"/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/\">Вернуться на главную страницу</a></div></header>                                                        </div>\r\n                                                </div>\r\n                                        </div>\r\n                                </div>\r\n                        </div>\r\n                </div>\r\n        </section>\r\n\t\t</div>\r\n \r\n\t</div>\r\n</div>"
+ },
+ "en": {
+  "head": {
+   "meta": {
+    "title": "Страница не найдена - ОАО ГЛК",
+    "description": "",
+    "robots": "noindex, follow",
+    "canonical": "",
+    "alternates": {},
+    "openGraph": {
+     "locale": "en_US",
+     "title": "Страница не найдена - ОАО ГЛК",
+     "site_name": "ОАО ГЛК"
+    },
+    "twitter": {}
+   },
+   "jsonLd": [
+    "{\n\t    \"@context\": \"https://schema.org\",\n\t    \"@graph\": [\n\t        {\n\t            \"@type\": \"WebSite\",\n\t            \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#website\",\n\t            \"url\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"description\": \"Государственная лизинговая компания\",\n\t            \"publisher\": {\n\t                \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#organization\"\n\t            },\n\t            \"potentialAction\": [\n\t                {\n\t                    \"@type\": \"SearchAction\",\n\t                    \"target\": {\n\t                        \"@type\": \"EntryPoint\",\n\t                        \"urlTemplate\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/?s={search_term_string}\"\n\t                    },\n\t                    \"query-input\": {\n\t                        \"@type\": \"PropertyValueSpecification\",\n\t                        \"valueRequired\": true,\n\t                        \"valueName\": \"search_term_string\"\n\t                    }\n\t                }\n\t            ],\n\t            \"inLanguage\": \"en-US\"\n\t        },\n\t        {\n\t            \"@type\": \"Organization\",\n\t            \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#organization\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"url\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/\",\n\t            \"logo\": {\n\t                \"@type\": \"ImageObject\",\n\t                \"inLanguage\": \"en-US\",\n\t                \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#/schema/logo/image/\",\n\t                \"url\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"contentUrl\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"width\": 1634,\n\t                \"height\": 418,\n\t                \"caption\": \"ОАО ГЛК\"\n\t            },\n\t            \"image\": {\n\t                \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#/schema/logo/image/\"\n\t            }\n\t        }\n\t    ]\n\t}"
+   ],
+   "htmlAttrs": {
+    "lang": "en-US",
+    "data-bt-theme": "Avantage 2.5.7"
+   },
+   "bodyClass": "error404 wp-theme-avantage bt_bb_plugin_active bt_bb_fe_preview_toggle btHeadingStyle_default btHasAltLogo btMenuVerticalLeftEnabled btStickyEnabled btHideMenu btLightSkin btBelowMenu noBodyPreloader btHardRoundedButtons btAccentLightHeader btNoSidebar btShopSaleTagDesignRound elementor-default elementor-kit-6023",
+   "pageWrapAttrs": {
+    "className": "btPageWrap",
+    "id": "top"
+   },
+   "langLinks": [
+    {
+     "hreflang": "ky",
+     "href": "/",
+     "current": false
+    },
+    {
+     "hreflang": "en",
+     "href": "/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/",
+     "current": true
+    },
+    {
+     "hreflang": "ru",
+     "href": "/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/",
+     "current": false
+    }
+   ]
+  },
+  "contentArea": "<div class=\"btContentWrap btClear\">\n\t\t\t\t<div class=\"btContentHolder\">\n\t\t\t\n\t\t\t<div class=\"btContent\">\n\t\t\t        <section class=\"btErrorPage gutter bt_bb_section bt_bb_top_spacing_large bt_bb_bottom_spacing_large bt_bb_layout_boxed_1200 bt_bb_vertical_align_top bt_bb_background_image bt_bb_background_overlay_light_solid\"  style=\"background-image: url('https://glk.quantex.kg/wp-content/uploads/2020/04/bgn-404.jpg')\">\r\n                <div class=\"bt_bb_port\">\r\n                        <div class=\"bt_bb_cell\">\r\n                                <div class=\"bt_bb_cell_inner\">\r\n                                        <div class=\"bt_bb_row\" data-structure=\"12\">\r\n                                                <div class=\"bt_bb_column col-md-12 col-ms-12 bt_bb_align_center bt_bb_vertical_align_top bt_bb_animation_fade_in animate bt_bb_padding_normal animated\" data-width=\"12\">\r\n                                                        <div class=\"bt_bb_column_content\">\r\n                                                                <header class=\"bt_bb_headline bt_bb_dash_top bt_bb_superheadline bt_bb_superheadline_outside bt_bb_subheadline bt_bb_size_huge\" data-bt-override-class=\"{}\"><div class=\"bt_bb_headline_superheadline_outside\"><span class=\"bt_bb_headline_superheadline\">We are sorry, page not found.</span></div><h2 class=\"bt_bb_headline_tag\"><span class=\"bt_bb_headline_content\"><span>Error 404.</span></span></h2><div class=\"bt_bb_headline_subheadline\"><a href=\"/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/\">Back to homepage</a></div></header>                                                        </div>\r\n                                                </div>\r\n                                        </div>\r\n                                </div>\r\n                        </div>\r\n                </div>\r\n        </section>\r\n\t\t</div>\r\n \r\n\t</div>\r\n</div>"
+ }
+}

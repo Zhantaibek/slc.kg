@@ -1,0 +1,326 @@
+{
+ "wpId": 4121,
+ "url": "/en/career/",
+ "head": {
+  "contentPrefix": "\n\t\t<section class=\"bt_bb_section gutter bt_bb_vertical_align_top btPageHeadline bt_bb_background_image bt_bb_background_overlay_light_solid bt_bb_parallax btLightSkin \" style=\"background-image:url(/wp-content/uploads/2025/10/20251005_1430_-odern-ffice-legance_simple_compose_01k6t24ecbf4c91m38cyttsw5c-2.jpg)\" data-parallax=\"0.8\" data-parallax-offset=\"-300\"><div class=\"bt_bb_port port\"><div class=\"bt_bb_cell\"><div class=\"bt_bb_cell_inner\"><div class = \"bt_bb_row\"><div class=\"bt_bb_column\"><div class=\"bt_bb_column_content\"><header class=\"bt_bb_headline bt_bb_dash_top bt_bb_superheadline bt_bb_superheadline_outside bt_bb_size_large\" data-bt-override-class=\"{}\"><div class=\"bt_bb_headline_superheadline_outside\"><span class=\"bt_bb_headline_superheadline\"><span class=\"btBreadCrumbs\"><span><a href=\"/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/\">Home</a></span></span></span></div><h1 class=\"bt_bb_headline_tag\"><span class=\"bt_bb_headline_content\"><span>Career</span></span></h1></header></div><!-- /rowItemContent --></div><!-- /rowItem --></div><!-- /boldRow --></div><!-- boldCellInner --></div><!-- boldCell --></div><!-- port --></section>\t\t",
+  "meta": {
+   "title": "Career - ОАО ГЛК",
+   "description": "",
+   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "canonical": "/en/career/",
+   "alternates": {
+    "kir": "/%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8f%d0%b4%d0%b0%d0%b3%d1%8b-%d0%bc%d0%b0%d0%bd%d1%81%d0%b0%d0%bf/",
+    "en": "/en/career/",
+    "ru": "/ru/%d0%ba%d0%b0%d1%80%d1%8c%d0%b5%d1%80%d0%b0-%d0%b2-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/"
+   },
+   "openGraph": {
+    "locale": "en_US",
+    "locale:alternate": "ru_RU",
+    "type": "article",
+    "title": "Career - ОАО ГЛК",
+    "url": "https://slc.kg/en/career/",
+    "site_name": "ОАО ГЛК",
+    "image": "https://slc.kg/wp-content/uploads/2025/10/20251005_1430_-odern-ffice-legance_simple_compose_01k6t24ecbf4c91m38cyttsw5c-2.jpg",
+    "image:width": "1536",
+    "image:height": "1024",
+    "image:type": "image/jpeg"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "label1": "Est. reading time",
+    "data1": "4 minutes"
+   }
+  },
+  "jsonLd": [
+   "{\n\t    \"@context\": \"https://schema.org\",\n\t    \"@graph\": [\n\t        {\n\t            \"@type\": \"WebPage\",\n\t            \"@id\": \"https://slc.kg/en/career/\",\n\t            \"url\": \"https://slc.kg/en/career/\",\n\t            \"name\": \"Career - ОАО ГЛК\",\n\t            \"isPartOf\": {\n\t                \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#website\"\n\t            },\n\t            \"primaryImageOfPage\": {\n\t                \"@id\": \"https://slc.kg/en/career/#primaryimage\"\n\t            },\n\t            \"image\": {\n\t                \"@id\": \"https://slc.kg/en/career/#primaryimage\"\n\t            },\n\t            \"thumbnailUrl\": \"https://slc.kg/wp-content/uploads/2025/10/20251005_1430_-odern-ffice-legance_simple_compose_01k6t24ecbf4c91m38cyttsw5c-2.jpg\",\n\t            \"datePublished\": \"2025-09-19T07:43:43+00:00\",\n\t            \"dateModified\": \"2026-08-12T11:37:48+00:00\",\n\t            \"breadcrumb\": {\n\t                \"@id\": \"https://slc.kg/en/career/#breadcrumb\"\n\t            },\n\t            \"inLanguage\": \"en-US\",\n\t            \"potentialAction\": [\n\t                {\n\t                    \"@type\": \"ReadAction\",\n\t                    \"target\": [\n\t                        \"https://slc.kg/en/career/\"\n\t                    ]\n\t                }\n\t            ]\n\t        },\n\t        {\n\t            \"@type\": \"ImageObject\",\n\t            \"inLanguage\": \"en-US\",\n\t            \"@id\": \"https://slc.kg/en/career/#primaryimage\",\n\t            \"url\": \"https://slc.kg/wp-content/uploads/2025/10/20251005_1430_-odern-ffice-legance_simple_compose_01k6t24ecbf4c91m38cyttsw5c-2.jpg\",\n\t            \"contentUrl\": \"https://slc.kg/wp-content/uploads/2025/10/20251005_1430_-odern-ffice-legance_simple_compose_01k6t24ecbf4c91m38cyttsw5c-2.jpg\",\n\t            \"width\": 1536,\n\t            \"height\": 1024\n\t        },\n\t        {\n\t            \"@type\": \"BreadcrumbList\",\n\t            \"@id\": \"https://slc.kg/en/career/#breadcrumb\",\n\t            \"itemListElement\": [\n\t                {\n\t                    \"@type\": \"ListItem\",\n\t                    \"position\": 1,\n\t                    \"name\": \"Главная страница\",\n\t                    \"item\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/\"\n\t                },\n\t                {\n\t                    \"@type\": \"ListItem\",\n\t                    \"position\": 2,\n\t                    \"name\": \"Career\"\n\t                }\n\t            ]\n\t        },\n\t        {\n\t            \"@type\": \"WebSite\",\n\t            \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#website\",\n\t            \"url\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"description\": \"Государственная лизинговая компания\",\n\t            \"publisher\": {\n\t                \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#organization\"\n\t            },\n\t            \"potentialAction\": [\n\t                {\n\t                    \"@type\": \"SearchAction\",\n\t                    \"target\": {\n\t                        \"@type\": \"EntryPoint\",\n\t                        \"urlTemplate\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/?s={search_term_string}\"\n\t                    },\n\t                    \"query-input\": {\n\t                        \"@type\": \"PropertyValueSpecification\",\n\t                        \"valueRequired\": true,\n\t                        \"valueName\": \"search_term_string\"\n\t                    }\n\t                }\n\t            ],\n\t            \"inLanguage\": \"en-US\"\n\t        },\n\t        {\n\t            \"@type\": \"Organization\",\n\t            \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#organization\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"url\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/\",\n\t            \"logo\": {\n\t                \"@type\": \"ImageObject\",\n\t                \"inLanguage\": \"en-US\",\n\t                \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#/schema/logo/image/\",\n\t                \"url\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"contentUrl\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"width\": 1634,\n\t                \"height\": 418,\n\t                \"caption\": \"ОАО ГЛК\"\n\t            },\n\t            \"image\": {\n\t                \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#/schema/logo/image/\"\n\t            }\n\t        }\n\t    ]\n\t}"
+  ],
+  "htmlAttrs": {
+   "lang": "en-US",
+   "data-bt-theme": "Avantage 2.5.7"
+  },
+  "bodyClass": "wp-singular page-template-default page page-id-4121 wp-theme-avantage bt_bb_plugin_active bt_bb_fe_preview_toggle btHeadingStyle_default btHasAltLogo btMenuVerticalLeftEnabled btStickyEnabled btHideMenu btLightSkin btBelowMenu noBodyPreloader btHardRoundedButtons btAccentLightHeader btNoSidebar btShopSaleTagDesignRound elementor-default elementor-kit-6023",
+  "pageWrapAttrs": {
+   "className": "btPageWrap",
+   "id": "top"
+  },
+  "langLinks": [
+   {
+    "hreflang": "ky",
+    "href": "/%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8f%d0%b4%d0%b0%d0%b3%d1%8b-%d0%bc%d0%b0%d0%bd%d1%81%d0%b0%d0%bf/",
+    "current": false
+   },
+   {
+    "hreflang": "en",
+    "href": "/en/career/",
+    "current": true
+   },
+   {
+    "hreflang": "ru",
+    "href": "/ru/%d0%ba%d0%b0%d1%80%d1%8c%d0%b5%d1%80%d0%b0-%d0%b2-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/",
+    "current": false
+   }
+  ]
+ },
+ "content": [
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "bb_version": "5.4.2",
+    "show_boxed_content": "no"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "order": "0",
+        "lazy_load": "yes",
+        "bb_version": "5.4.2",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/1",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "bb_version": "5.4.2",
+          "top_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "right",
+    "allow_content_outside": "no",
+    "top_spacing": "",
+    "bottom_spacing": "large",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "1793",
+    "background_overlay": "",
+    "background_position": "right 85%",
+    "background_size": "auto",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": ""
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "column_gap": "",
+      "responsive": "",
+      "publish_datetime": "",
+      "expiry_datetime": "",
+      "el_id": "",
+      "el_class": "",
+      "el_style": ""
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/1",
+        "align": "left",
+        "vertical_align": "middle",
+        "animation": "fade_in",
+        "padding": "double",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "middle",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "1.0",
+          "background_image": "",
+          "inline_css_style": "width: 17px; height: 17px; border-radius: 50%;",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin-right: 6.7vw; ",
+          "background_color": "#ccb892"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "bottom",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "1.0",
+          "background_image": "",
+          "inline_css_style": "width: 50px; height: 50px; border-radius: 50%; box-shadow: 0 0 0 4px #ccb892 inset;",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin-right: 5em; margin-bottom: em;",
+          "background_color": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<b>Our</b>\r\n<u>Vacancies</u> ",
+          "subheadline": "Join our team and become part of a project that is changing the world. We offer interesting challenges, a friendly team, and opportunities for career growth.",
+          "html_tag": "h2",
+          "size": "extralarge,;,,;,,;,,;,,;,,;,",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "dash": "top",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2",
+          "ai_prompt": "eyJrZXl3b3JkcyI6IiIsInRvbmUiOiIiLCJtb2RlIjoiZ2VuZXJhdGUiLCJsYW5ndWFnZSI6IiIsImxlbmd0aCI6IltcIlwiLFwiXCIsXCJcIl0ifQ==",
+          "font_load_extension": "",
+          "text_transform": "",
+          "superheadline_font_weight": "",
+          "superheadline_text_transform": "",
+          "subheadline_font_weight": "",
+          "subheadline_text_transform": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_accordion",
+         "atts": {
+          "color_scheme": "",
+          "style": "simple",
+          "shape": "square",
+          "closed": "closed",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "row_width": "default",
+      "bb_version": "5.4.2"
+     },
+     "children": []
+    }
+   ]
+  }
+ ]
+}

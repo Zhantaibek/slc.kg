@@ -1,0 +1,567 @@
+{
+ "wpId": 4050,
+ "url": "/en/%d0%b3%d0%be%d1%81%d0%bb%d0%b8%d0%b7%d0%b8%d0%bd%d0%b3/",
+ "head": {
+  "contentPrefix": "\n\t\t\t\t",
+  "meta": {
+   "title": "Gosleasing - ОАО ГЛК",
+   "description": "",
+   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "canonical": "/en/гослизинг/",
+   "alternates": {
+    "kir": "/%d0%ba%d0%b0%d1%82%d1%82%d0%b0%d0%bb%d1%83%d1%83/",
+    "en": "/en/%d0%b3%d0%be%d1%81%d0%bb%d0%b8%d0%b7%d0%b8%d0%bd%d0%b3/",
+    "ru": "/ru/gos-lizing/"
+   },
+   "openGraph": {
+    "locale": "en_US",
+    "locale:alternate": "ru_RU",
+    "type": "article",
+    "title": "Gosleasing - ОАО ГЛК",
+    "url": "https://slc.kg/en/гослизинг/",
+    "site_name": "ОАО ГЛК"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "label1": "Est. reading time",
+    "data1": "3 minutes"
+   }
+  },
+  "jsonLd": [
+   "{\n\t    \"@context\": \"https://schema.org\",\n\t    \"@graph\": [\n\t        {\n\t            \"@type\": \"WebPage\",\n\t            \"@id\": \"https://slc.kg/en/%d0%b3%d0%be%d1%81%d0%bb%d0%b8%d0%b7%d0%b8%d0%bd%d0%b3/\",\n\t            \"url\": \"https://slc.kg/en/%d0%b3%d0%be%d1%81%d0%bb%d0%b8%d0%b7%d0%b8%d0%bd%d0%b3/\",\n\t            \"name\": \"Gosleasing - ОАО ГЛК\",\n\t            \"isPartOf\": {\n\t                \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#website\"\n\t            },\n\t            \"datePublished\": \"2025-09-19T06:36:30+00:00\",\n\t            \"dateModified\": \"2026-01-19T07:39:58+00:00\",\n\t            \"breadcrumb\": {\n\t                \"@id\": \"https://slc.kg/en/%d0%b3%d0%be%d1%81%d0%bb%d0%b8%d0%b7%d0%b8%d0%bd%d0%b3/#breadcrumb\"\n\t            },\n\t            \"inLanguage\": \"en-US\",\n\t            \"potentialAction\": [\n\t                {\n\t                    \"@type\": \"ReadAction\",\n\t                    \"target\": [\n\t                        \"https://slc.kg/en/%d0%b3%d0%be%d1%81%d0%bb%d0%b8%d0%b7%d0%b8%d0%bd%d0%b3/\"\n\t                    ]\n\t                }\n\t            ]\n\t        },\n\t        {\n\t            \"@type\": \"BreadcrumbList\",\n\t            \"@id\": \"https://slc.kg/en/%d0%b3%d0%be%d1%81%d0%bb%d0%b8%d0%b7%d0%b8%d0%bd%d0%b3/#breadcrumb\",\n\t            \"itemListElement\": [\n\t                {\n\t                    \"@type\": \"ListItem\",\n\t                    \"position\": 1,\n\t                    \"name\": \"Главная страница\",\n\t                    \"item\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/\"\n\t                },\n\t                {\n\t                    \"@type\": \"ListItem\",\n\t                    \"position\": 2,\n\t                    \"name\": \"Gosleasing\"\n\t                }\n\t            ]\n\t        },\n\t        {\n\t            \"@type\": \"WebSite\",\n\t            \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#website\",\n\t            \"url\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"description\": \"Государственная лизинговая компания\",\n\t            \"publisher\": {\n\t                \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#organization\"\n\t            },\n\t            \"potentialAction\": [\n\t                {\n\t                    \"@type\": \"SearchAction\",\n\t                    \"target\": {\n\t                        \"@type\": \"EntryPoint\",\n\t                        \"urlTemplate\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/?s={search_term_string}\"\n\t                    },\n\t                    \"query-input\": {\n\t                        \"@type\": \"PropertyValueSpecification\",\n\t                        \"valueRequired\": true,\n\t                        \"valueName\": \"search_term_string\"\n\t                    }\n\t                }\n\t            ],\n\t            \"inLanguage\": \"en-US\"\n\t        },\n\t        {\n\t            \"@type\": \"Organization\",\n\t            \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#organization\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"url\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/\",\n\t            \"logo\": {\n\t                \"@type\": \"ImageObject\",\n\t                \"inLanguage\": \"en-US\",\n\t                \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#/schema/logo/image/\",\n\t                \"url\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"contentUrl\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"width\": 1634,\n\t                \"height\": 418,\n\t                \"caption\": \"ОАО ГЛК\"\n\t            },\n\t            \"image\": {\n\t                \"@id\": \"https://slc.kg/en/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-english/#/schema/logo/image/\"\n\t            }\n\t        }\n\t    ]\n\t}"
+  ],
+  "htmlAttrs": {
+   "lang": "en-US",
+   "data-bt-theme": "Avantage 2.5.7"
+  },
+  "bodyClass": "wp-singular page-template-default page page-id-4050 wp-theme-avantage bt_bb_plugin_active bt_bb_fe_preview_toggle btHeadingStyle_default btHasAltLogo btMenuVerticalLeftEnabled btStickyEnabled btHideMenu btHideHeadline btLightSkin btBelowMenu noBodyPreloader btHardRoundedButtons btAccentLightHeader btNoSidebar btShopSaleTagDesignRound elementor-default elementor-kit-6023",
+  "pageWrapAttrs": {
+   "className": "btPageWrap",
+   "id": "top"
+  },
+  "langLinks": [
+   {
+    "hreflang": "ky",
+    "href": "/%d0%ba%d0%b0%d1%82%d1%82%d0%b0%d0%bb%d1%83%d1%83/",
+    "current": false
+   },
+   {
+    "hreflang": "en",
+    "href": "/en/%d0%b3%d0%be%d1%81%d0%bb%d0%b8%d0%b7%d0%b8%d0%bd%d0%b3/",
+    "current": true
+   },
+   {
+    "hreflang": "ru",
+    "href": "/ru/gos-lizing/",
+    "current": false
+   }
+  ]
+ },
+ "content": [
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "left",
+    "allow_content_outside": "no",
+    "top_spacing": "",
+    "bottom_spacing": "",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "dark-skin",
+    "background_color": "#18407c",
+    "background_image": "",
+    "background_overlay": "",
+    "background_position": "",
+    "background_size": "",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "2855",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": ""
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "5/12",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in",
+        "padding": "double",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "z-index: 2;",
+        "align_to_edge_column": "no"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "medium",
+          "bottom_spacing": "large",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "State leasing",
+          "headline": "Product <b>Green Leasing</b>",
+          "subheadline": "What you can get:\n• Electric and hybrid vehicles (except passenger cars)\n• Electric buses, trolleybuses, electric trucks\n• Low-emission municipal and specialized vehicles\n• Energy-efficient agricultural equipment\n• High-efficiency industrial and manufacturing equipment\n• Renewable energy equipment (solar panels, energy storage systems, etc.)",
+          "html_tag": "h2",
+          "size": "large,;,,;,,;,,;,,;,,;,",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "dash": "top",
+          "color_scheme": "",
+          "color": "",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "supertitle_position": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2",
+          "ai_prompt": "eyJrZXl3b3JkcyI6IiIsInRvbmUiOiIiLCJtb2RlIjoiZ2VuZXJhdGUiLCJsYW5ndWFnZSI6IiIsImxlbmd0aCI6IltcIlwiLFwiXCIsXCJcIl0ifQ==",
+          "font_load_extension": "",
+          "text_transform": "",
+          "superheadline_font_weight": "",
+          "superheadline_text_transform": "",
+          "subheadline_font_weight": "",
+          "subheadline_text_transform": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "large",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "7/12",
+        "align": "left",
+        "vertical_align": "bottom",
+        "animation": "no_animation",
+        "padding": "normal",
+        "background_image": "5371",
+        "inner_background_image": "",
+        "background_color": "#ffffff",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "both",
+        "bb_version": "5.4.2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "bottom",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "1.0",
+          "background_image": "",
+          "inline_css_style": "width: 124px; height: 124px; border-radius: 50%; box-shadow: 0 0 0 4px #ccb892 inset;",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin-right: 12em; margin-bottom: 12em;",
+          "background_color": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "no",
+    "allow_content_outside": "no",
+    "top_spacing": "large",
+    "bottom_spacing": "large",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "293",
+    "background_overlay": "",
+    "background_position": "",
+    "background_size": "",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": ""
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "width": "1/2",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "lazy_load": "no",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "highlight": "no",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "About leasing",
+          "headline": "",
+          "subheadline": "",
+          "html_tag": "h2",
+          "size": "extralarge,;,,;,,;,,;,,;,,;,",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "dash": "top",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2",
+          "ai_prompt": "eyJrZXl3b3JkcyI6IiIsInRvbmUiOiIiLCJtb2RlIjoiZ2VuZXJhdGUiLCJsYW5ndWFnZSI6IiIsImxlbmd0aCI6IltcIlwiLFwiXCIsXCJcIl0ifQ==",
+          "font_load_extension": "",
+          "text_transform": "",
+          "superheadline_font_weight": "",
+          "superheadline_text_transform": "",
+          "subheadline_font_weight": "",
+          "subheadline_text_transform": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in zoom_out",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": ""
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "lazy_load": "no",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "highlight": "no",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no",
+        "width_xl": "1/3",
+        "width_lg": "1/3",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_text",
+         "atts": {},
+         "children": [
+          "<p>Lease Terms</p><p><strong>Leasing Term:</strong><br />— Up to 5 years</p><p><strong>Interest Rate:</strong><br />— 12% per annum<br />— For investment projects, subject to investor approval</p><p><strong>Down Payment:</strong><br />— From 10% for vehicles and equipment<br />— From 30% for high-tech equipment<br />(If no down payment is required, additional collateral is required)</p>"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "lazy_load": "no",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "highlight": "no",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no",
+        "width_xl": "1/3",
+        "width_lg": "1/3",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "15,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "100,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_text",
+         "atts": {},
+         "children": [
+          "<p><strong>Payment schedule:</strong><br />— monthly or quarterly<br />— for seasonal equipment — based on cash flow (at least twice a year)</p><p><strong>Grace period:</strong><br />— for agricultural equipment:<br />• interest — up to 6 months<br />• principal — up to 9 months<br />— for other equipment — up to 6 months</p><p><strong>Fees:</strong><br />— none</p>"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "lazy_load": "no",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "highlight": "no",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no",
+        "width_xl": "1/3",
+        "width_lg": "1/3",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_text",
+         "atts": {},
+         "children": [
+          "<p><strong>Special Conditions</strong><br />• The leased asset is not subleased<br />• Customs costs and insurance are paid by the lessee<br />• Annual technical inspection of the equipment is mandatory<br />• The company has the right to monitor the intended and environmental impact of the equipment's use</p><p>⚠️ Passenger cars are not provided.</p>"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

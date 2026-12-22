@@ -1,0 +1,1277 @@
+{
+ "wpId": 3414,
+ "url": "/ru/%d1%80%d1%83%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/",
+ "head": {
+  "contentPrefix": "\n\t\t<section class=\"bt_bb_section gutter bt_bb_vertical_align_top btPageHeadline bt_bb_background_image bt_bb_background_overlay_light_solid bt_bb_parallax btLightSkin \" style=\"background-image:url(/wp-content/uploads/2025/09/20250924_1510_Modern-Corporate-Conference-Room_simple_compose_01k5xfrxytf69r7nf73rf6jsa4.png)\" data-parallax=\"0.8\" data-parallax-offset=\"-300\"><div class=\"bt_bb_port port\"><div class=\"bt_bb_cell\"><div class=\"bt_bb_cell_inner\"><div class = \"bt_bb_row\"><div class=\"bt_bb_column\"><div class=\"bt_bb_column_content\"><header class=\"bt_bb_headline bt_bb_dash_top bt_bb_superheadline bt_bb_superheadline_outside bt_bb_size_large\" data-bt-override-class=\"{}\"><div class=\"bt_bb_headline_superheadline_outside\"><span class=\"bt_bb_headline_superheadline\"><span class=\"btBreadCrumbs\"><span><a href=\"/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/\">Главная</a></span></span></span></div><h1 class=\"bt_bb_headline_tag\"><span class=\"bt_bb_headline_content\"><span>Наше руководство</span></span></h1></header></div><!-- /rowItemContent --></div><!-- /rowItem --></div><!-- /boldRow --></div><!-- boldCellInner --></div><!-- boldCell --></div><!-- port --></section>\t\t",
+  "meta": {
+   "title": "Наше руководство - ОАО ГЛК",
+   "description": "",
+   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "canonical": "/ru/руководство-компании/",
+   "alternates": {
+    "kir": "/%d0%b1%d0%b8%d0%b7%d0%b4%d0%b8%d0%bd-%d0%b6%d0%b5%d1%82%d0%b5%d0%ba%d1%87%d0%b8%d0%bb%d0%b8%d0%ba/",
+    "en": "/en/our-guide/",
+    "ru": "/ru/%d1%80%d1%83%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/"
+   },
+   "openGraph": {
+    "locale": "ru_RU",
+    "locale:alternate": "en_US",
+    "type": "article",
+    "title": "Наше руководство - ОАО ГЛК",
+    "url": "https://slc.kg/ru/руководство-компании/",
+    "site_name": "ОАО ГЛК",
+    "image": "https://slc.kg/wp-content/uploads/2025/09/20250924_1510_Modern-Corporate-Conference-Room_simple_compose_01k5xfrxytf69r7nf73rf6jsa4.png",
+    "image:width": "1536",
+    "image:height": "1024",
+    "image:type": "image/png"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "label1": "Примерное время для чтения",
+    "data1": "2 минуты"
+   }
+  },
+  "jsonLd": [
+   "{\n\t    \"@context\": \"https://schema.org\",\n\t    \"@graph\": [\n\t        {\n\t            \"@type\": \"WebPage\",\n\t            \"@id\": \"https://slc.kg/ru/%d1%80%d1%83%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/\",\n\t            \"url\": \"https://slc.kg/ru/%d1%80%d1%83%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/\",\n\t            \"name\": \"Наше руководство - ОАО ГЛК\",\n\t            \"isPartOf\": {\n\t                \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#website\"\n\t            },\n\t            \"primaryImageOfPage\": {\n\t                \"@id\": \"https://slc.kg/ru/%d1%80%d1%83%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/#primaryimage\"\n\t            },\n\t            \"image\": {\n\t                \"@id\": \"https://slc.kg/ru/%d1%80%d1%83%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/#primaryimage\"\n\t            },\n\t            \"thumbnailUrl\": \"https://slc.kg/wp-content/uploads/2025/09/20250924_1510_Modern-Corporate-Conference-Room_simple_compose_01k5xfrxytf69r7nf73rf6jsa4.png\",\n\t            \"datePublished\": \"2025-08-19T07:19:44+00:00\",\n\t            \"dateModified\": \"2026-11-13T09:56:56+00:00\",\n\t            \"breadcrumb\": {\n\t                \"@id\": \"https://slc.kg/ru/%d1%80%d1%83%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/#breadcrumb\"\n\t            },\n\t            \"inLanguage\": \"ru-RU\",\n\t            \"potentialAction\": [\n\t                {\n\t                    \"@type\": \"ReadAction\",\n\t                    \"target\": [\n\t                        \"https://slc.kg/ru/%d1%80%d1%83%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/\"\n\t                    ]\n\t                }\n\t            ]\n\t        },\n\t        {\n\t            \"@type\": \"ImageObject\",\n\t            \"inLanguage\": \"ru-RU\",\n\t            \"@id\": \"https://slc.kg/ru/%d1%80%d1%83%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/#primaryimage\",\n\t            \"url\": \"https://slc.kg/wp-content/uploads/2025/09/20250924_1510_Modern-Corporate-Conference-Room_simple_compose_01k5xfrxytf69r7nf73rf6jsa4.png\",\n\t            \"contentUrl\": \"https://slc.kg/wp-content/uploads/2025/09/20250924_1510_Modern-Corporate-Conference-Room_simple_compose_01k5xfrxytf69r7nf73rf6jsa4.png\",\n\t            \"width\": 1536,\n\t            \"height\": 1024\n\t        },\n\t        {\n\t            \"@type\": \"BreadcrumbList\",\n\t            \"@id\": \"https://slc.kg/ru/%d1%80%d1%83%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/#breadcrumb\",\n\t            \"itemListElement\": [\n\t                {\n\t                    \"@type\": \"ListItem\",\n\t                    \"position\": 1,\n\t                    \"name\": \"Главная страница\",\n\t                    \"item\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/\"\n\t                },\n\t                {\n\t                    \"@type\": \"ListItem\",\n\t                    \"position\": 2,\n\t                    \"name\": \"Наше руководство\"\n\t                }\n\t            ]\n\t        },\n\t        {\n\t            \"@type\": \"WebSite\",\n\t            \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#website\",\n\t            \"url\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"description\": \"Государственная лизинговая компания\",\n\t            \"publisher\": {\n\t                \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#organization\"\n\t            },\n\t            \"potentialAction\": [\n\t                {\n\t                    \"@type\": \"SearchAction\",\n\t                    \"target\": {\n\t                        \"@type\": \"EntryPoint\",\n\t                        \"urlTemplate\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/?s={search_term_string}\"\n\t                    },\n\t                    \"query-input\": {\n\t                        \"@type\": \"PropertyValueSpecification\",\n\t                        \"valueRequired\": true,\n\t                        \"valueName\": \"search_term_string\"\n\t                    }\n\t                }\n\t            ],\n\t            \"inLanguage\": \"ru-RU\"\n\t        },\n\t        {\n\t            \"@type\": \"Organization\",\n\t            \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#organization\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"url\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/\",\n\t            \"logo\": {\n\t                \"@type\": \"ImageObject\",\n\t                \"inLanguage\": \"ru-RU\",\n\t                \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#/schema/logo/image/\",\n\t                \"url\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"contentUrl\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"width\": 1634,\n\t                \"height\": 418,\n\t                \"caption\": \"ОАО ГЛК\"\n\t            },\n\t            \"image\": {\n\t                \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#/schema/logo/image/\"\n\t            }\n\t        }\n\t    ]\n\t}"
+  ],
+  "htmlAttrs": {
+   "lang": "ru-RU",
+   "data-bt-theme": "Avantage 2.5.7"
+  },
+  "bodyClass": "wp-singular page-template-default page page-id-3414 wp-theme-avantage bt_bb_plugin_active bt_bb_fe_preview_toggle btHeadingStyle_default btHasAltLogo btMenuVerticalLeftEnabled btStickyEnabled btHideMenu btLightSkin btBelowMenu noBodyPreloader btHardRoundedButtons btAccentLightHeader btNoSidebar btShopSaleTagDesignRound elementor-default elementor-kit-6023",
+  "pageWrapAttrs": {
+   "className": "btPageWrap",
+   "id": "top"
+  },
+  "langLinks": [
+   {
+    "hreflang": "ky",
+    "href": "/%d0%b1%d0%b8%d0%b7%d0%b4%d0%b8%d0%bd-%d0%b6%d0%b5%d1%82%d0%b5%d0%ba%d1%87%d0%b8%d0%bb%d0%b8%d0%ba/",
+    "current": false
+   },
+   {
+    "hreflang": "en",
+    "href": "/en/our-guide/",
+    "current": false
+   },
+   {
+    "hreflang": "ru",
+    "href": "/ru/%d1%80%d1%83%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/",
+    "current": true
+   }
+  ]
+ },
+ "content": [
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "bb_version": "5.4.2",
+    "show_boxed_content": "no"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "order": "0",
+        "lazy_load": "yes",
+        "bb_version": "5.4.2",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/1",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "bb_version": "5.4.2",
+          "top_spacing": "medium,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "no",
+    "allow_content_outside": "no",
+    "top_spacing": "",
+    "bottom_spacing": "large",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "",
+    "background_overlay": "",
+    "background_position": "",
+    "background_size": "",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": ""
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": ""
+       },
+       "children": []
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "0.6",
+          "background_image": "",
+          "inline_css_style": "width: 124px; height: 124px; border-radius: 50%; box-shadow: 0 1.25em 4.5em rgba(0,0,0,.1);",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin: 6em -8vw 0 0; z-index: -1;",
+          "background_color": "#ffffff"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "column_gap": "20",
+      "row_width": "default",
+      "color_scheme": "",
+      "background_color": "",
+      "opacity": "",
+      "responsive": "",
+      "publish_datetime": "",
+      "expiry_datetime": "",
+      "el_id": "",
+      "el_class": "",
+      "el_style": ""
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "width_xl": "1/3",
+        "width_lg": "1/3",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "left",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "0.6",
+          "background_image": "",
+          "inline_css_style": "width: 50px; height: 50px; box-shadow: 0 0 0 3px #ccb892 inset; border-radius: 50%;",
+          "background_color": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "transform: translate(-15%,-120%); z-index: -1;"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "3304",
+          "size": "full",
+          "image_height": "400px",
+          "shape": "soft-rounded",
+          "align": "inherit",
+          "caption": "",
+          "url": "#",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "always",
+          "content_background_color": "",
+          "content_background_opacity": "",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "Абдывасиев Болот Абдыгапарович",
+          "subheadline": "Председатель Совета директоров",
+          "html_tag": "h5",
+          "size": "normal",
+          "align": "inherit",
+          "dash": "bottom",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "normal",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "btPeopleProfileDash",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "extra_small",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "hidden_md hidden_lg",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "width_xl": "1/3",
+        "width_lg": "1/3",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "left",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "0.6",
+          "background_image": "",
+          "inline_css_style": "width: 50px; height: 50px; box-shadow: 0 0 0 3px #ccb892 inset; border-radius: 50%;",
+          "background_color": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "transform: translate(-15%,-120%); z-index: -1;"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "6544",
+          "size": "full",
+          "image_height": "400px",
+          "shape": "soft-rounded",
+          "align": "inherit",
+          "caption": "",
+          "url": "#",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "always",
+          "content_background_color": "",
+          "content_background_opacity": "",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "Сманбеков Чынгыз Темирланович",
+          "subheadline": "Член Совета директоров",
+          "html_tag": "h5",
+          "size": "normal",
+          "align": "inherit",
+          "dash": "bottom",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "normal",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "btPeopleProfileDash",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "extra_small",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "hidden_md hidden_lg",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "width_xl": "1/3",
+        "width_lg": "1/3",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "left",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "0.6",
+          "background_image": "",
+          "inline_css_style": "width: 50px; height: 50px; box-shadow: 0 0 0 3px #ccb892 inset; border-radius: 50%;",
+          "background_color": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "transform: translate(-15%,-120%); z-index: -1;"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "3307",
+          "size": "full",
+          "image_height": "400px",
+          "shape": "soft-rounded",
+          "align": "inherit",
+          "caption": "",
+          "url": "#",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "always",
+          "content_background_color": "",
+          "content_background_opacity": "",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "Даиров Руслан Рахимбекович",
+          "subheadline": "Независимый член Совета директоров",
+          "html_tag": "h5",
+          "size": "normal",
+          "align": "inherit",
+          "dash": "bottom",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "normal",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "btPeopleProfileDash",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "extra_small",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "hidden_md hidden_lg",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "column_gap": "20",
+      "row_width": "default",
+      "color_scheme": "",
+      "background_color": "",
+      "opacity": "",
+      "responsive": "",
+      "publish_datetime": "",
+      "expiry_datetime": "",
+      "el_id": "",
+      "el_class": "",
+      "el_style": ""
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "width_xl": "1/3",
+        "width_lg": "1/3",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "left",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "0.6",
+          "background_image": "",
+          "inline_css_style": "width: 50px; height: 50px; box-shadow: 0 0 0 3px #ccb892 inset; border-radius: 50%;",
+          "background_color": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "transform: translate(-15%,-120%); z-index: -1;"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "3311",
+          "size": "full",
+          "image_height": "400px",
+          "shape": "soft-rounded",
+          "align": "inherit",
+          "caption": "",
+          "url": "#",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "always",
+          "content_background_color": "",
+          "content_background_opacity": "",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "Омуров Амантур Нурбекович",
+          "subheadline": "Председатель Правления\n\nПриём граждан: пятница, 16:00–17:00",
+          "html_tag": "h5",
+          "size": "normal",
+          "align": "inherit",
+          "dash": "bottom",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "normal",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "btPeopleProfileDash",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "extra_small",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "hidden_md hidden_lg",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "width_xl": "1/3",
+        "width_lg": "1/3",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "left",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "0.6",
+          "background_image": "",
+          "inline_css_style": "width: 50px; height: 50px; box-shadow: 0 0 0 3px #ccb892 inset; border-radius: 50%;",
+          "background_color": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "transform: translate(-15%,-120%); z-index: -1;"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "3312",
+          "size": "full",
+          "image_height": "400px",
+          "shape": "soft-rounded",
+          "align": "inherit",
+          "caption": "",
+          "url": "#",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "always",
+          "content_background_color": "",
+          "content_background_opacity": "",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "Султанкулов Ильичбек Джандарбекович",
+          "subheadline": "Заместитель Председателя Правления\n\nПриём граждан: четверг, 16:00–17:00",
+          "html_tag": "h5",
+          "size": "normal",
+          "align": "inherit",
+          "dash": "bottom",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "normal",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "btPeopleProfileDash",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "extra_small",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "hidden_md hidden_lg",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "width_xl": "1/3",
+        "width_lg": "1/3",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "left",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "0.6",
+          "background_image": "",
+          "inline_css_style": "width: 50px; height: 50px; box-shadow: 0 0 0 3px #ccb892 inset; border-radius: 50%;",
+          "background_color": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "transform: translate(-15%,-120%); z-index: -1;"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "6587",
+          "size": "full",
+          "image_height": "400px",
+          "shape": "soft-rounded",
+          "align": "inherit",
+          "caption": "",
+          "url": "#",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "always",
+          "content_background_color": "",
+          "content_background_opacity": "",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "Оморов Таалайбек Кемелович",
+          "subheadline": "Заместитель Председателя Правления\n\nПриём граждан: среда, 16:00–17:00\n\n",
+          "html_tag": "h5",
+          "size": "normal",
+          "align": "inherit",
+          "dash": "bottom",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "normal",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "btPeopleProfileDash",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "extra_small",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "hidden_md hidden_lg",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

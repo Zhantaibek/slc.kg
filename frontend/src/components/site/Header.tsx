@@ -6,8 +6,8 @@
  * jQuery code walks this DOM. Equivalence with the imported WordPress markup is checked by
  * Header.test.tsx; do not reformat the string literals.
  */
-import type { HeaderContent, MenuItem, SocialLink } from '@/content/types';
-import { isCurrent, menuItemClasses } from './menuClasses';
+import type { HeaderContent, SocialLink } from '@/content/types';
+import { MenuEntry } from './MenuEntry';
 
 type Props = {
   content: HeaderContent;
@@ -49,34 +49,6 @@ function Logo({ content, indent }: { content: HeaderContent; indent: number }) {
       </span>
       {`\n${t}`}
     </div>
-  );
-}
-
-function MenuEntry({ item, depth, ctx }: { item: MenuItem; depth: number; ctx: { currentPath: string; homeHref: string } }) {
-  const current = isCurrent(item, ctx.currentPath);
-  return (
-    <li id={`menu-item-${item.id}`} className={menuItemClasses(item, ctx)}>
-      {item.href === null ? (
-        <a>{item.label}</a>
-      ) : (
-        <a href={item.href} aria-current={current ? 'page' : undefined}>
-          {item.label}
-        </a>
-      )}
-      {item.children?.length ? (
-        <>
-          {`\n${'\t'.repeat(depth)}`}
-          <ul className="sub-menu">
-            {item.children.map((child) => [
-              `\n${'\t'.repeat(depth + 1)}`,
-              <MenuEntry key={child.id} item={child} depth={depth + 1} ctx={ctx} />,
-            ])}
-            {`\n${'\t'.repeat(depth)}`}
-          </ul>
-          {`\n${'\t'.repeat(depth)}`}
-        </>
-      ) : null}
-    </li>
   );
 }
 

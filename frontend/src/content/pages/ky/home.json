@@ -1,0 +1,3004 @@
+{
+ "wpId": 3201,
+ "url": "/%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%b0%d1%8f-%d0%ba%d1%8b%d1%80%d0%b3%d1%8b%d0%b7%d1%87%d0%b0/",
+ "content": [
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "wide",
+    "lazy_load": "yes",
+    "show_boxed_content": "no",
+    "allow_content_outside": "no",
+    "top_spacing": "",
+    "bottom_spacing": "",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "rgb(2,32,104)",
+    "background_image": "",
+    "background_overlay": "",
+    "background_position": "",
+    "background_size": "",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "2855",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": "",
+    "bb_version": "5.4.2"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_content_slider",
+         "atts": {
+          "pause_on_hover": "yes",
+          "arrows_size": "no_arrows",
+          "arrows_style": "",
+          "arrows_position": "",
+          "height": "auto",
+          "animation": "fade",
+          "slides_to_show": "1,;,,;,,;,,;,,;,",
+          "auto_play": "3500",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "show_dots": "bottom",
+          "dots_style": "",
+          "gap": "no_gap",
+          "direction": "default",
+          "additional_settings": "",
+          "bb_version": "5.3.7"
+         },
+         "children": [
+          {
+           "tag": "bt_bb_content_slider_item",
+           "atts": {
+            "image": "",
+            "background_overlay": "",
+            "image_size": "full",
+            "responsive": "",
+            "publish_datetime": "",
+            "expiry_datetime": "",
+            "el_id": "",
+            "el_class": "",
+            "el_style": "",
+            "show_boxed_content": "left"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_row_inner",
+             "atts": {
+              "column_gap": "",
+              "row_width": "default",
+              "responsive": "",
+              "publish_datetime": "",
+              "expiry_datetime": "",
+              "animation": "no_animation,;,,;,,;,,;,,;,",
+              "el_id": "",
+              "el_class": "",
+              "el_style": "",
+              "bb_version": "5.3.7"
+             },
+             "children": [
+              {
+               "tag": "bt_bb_column_inner",
+               "atts": {
+                "width": "1/2",
+                "align": "left,;,,;,,;,,;,,;,",
+                "padding": "normal,;,,;,,;,,;,,;,",
+                "vertical_align": "top",
+                "animation": "no_animation,;,,;,,;,,;,,;,",
+                "background_image": "2856",
+                "inner_background_image": "",
+                "lazy_load": "no",
+                "background_color": "",
+                "inner_background_color": "",
+                "opacity": "",
+                "background_position": "0 50%",
+                "background_size": "auto",
+                "inner_background_position": "",
+                "inner_background_size": "",
+                "highlight": "no",
+                "responsive": "",
+                "publish_datetime": "",
+                "expiry_datetime": "",
+                "el_id": "",
+                "el_class": "",
+                "el_style": "z-index: 2; border-bottom-right-radius: 230px;",
+                "order": "0,;,,;,,;,,;,,;,",
+                "color_scheme": "dark-alternate-skin-1",
+                "inner_color_scheme": "",
+                "bb_version": "5.3.7",
+                "width_xl": "1/2",
+                "width_lg": "1/2",
+                "width_md": "1/2",
+                "width_sm": "1/2",
+                "width_xs": "1/1"
+               },
+               "children": [
+                {
+                 "tag": "bt_bb_separator",
+                 "atts": {
+                  "top_spacing": "medium",
+                  "bottom_spacing": "large",
+                  "border_style": "none",
+                  "border_width": "",
+                  "responsive": "",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": ""
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "bt_bb_separator",
+                 "atts": {
+                  "top_spacing": "",
+                  "bottom_spacing": "large",
+                  "border_style": "none",
+                  "border_width": "",
+                  "responsive": "",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": ""
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "bt_bb_headline",
+                 "atts": {
+                  "font_subset": "latin,latin-ext",
+                  "superheadline": "Лизинг аркылуу өнүгүү",
+                  "headline": "<b>Өлкөнүн \n</b>өнүгүүсү үчүн лизинг",
+                  "subheadline": "Биз мамлекеттик органдарга, муниципалитеттерге жана бизнеске жеткиликтүү жана ийкемдүү каржылык чечимдерди сунуштайбыз.",
+                  "html_tag": "h2",
+                  "size": "extralarge,;,,;,,;,,;,,;,,;,",
+                  "align": "inherit,;,,;,,;,,;,,;,,;,",
+                  "dash": "top",
+                  "color_scheme": "dark-skin",
+                  "color": "",
+                  "supertitle_position": "outside",
+                  "font": "inherit",
+                  "font_size": "",
+                  "font_weight": "900",
+                  "url": "",
+                  "target": "_self",
+                  "responsive": "",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": "",
+                  "ai_prompt": "eyJrZXl3b3JkcyI6IiIsInRvbmUiOiIiLCJtb2RlIjoiZ2VuZXJhdGUiLCJsYW5ndWFnZSI6IiIsImxlbmd0aCI6IltcIlwiLFwiXCIsXCJcIl0ifQ==",
+                  "font_load_extension": "",
+                  "text_transform": "",
+                  "superheadline_font_weight": "",
+                  "superheadline_text_transform": "",
+                  "subheadline_font_weight": "",
+                  "subheadline_text_transform": "",
+                  "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+                  "bb_version": "5.4.2",
+                  "semitransparent_text": ""
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "bt_bb_separator",
+                 "atts": {
+                  "top_spacing": "",
+                  "bottom_spacing": "medium",
+                  "border_style": "none",
+                  "border_width": "",
+                  "responsive": "",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": ""
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "bt_bb_button",
+                 "atts": {
+                  "text": "Кененирээк",
+                  "icon": "",
+                  "icon_position": "left",
+                  "url": "ky/биз-жөнүндө/",
+                  "target": "_self",
+                  "align": "inherit",
+                  "size": "normal",
+                  "color_scheme": "light-accent-skin",
+                  "width": "inline",
+                  "responsive": "",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": "",
+                  "style": "filled",
+                  "shape": "inherit",
+                  "bb_version": "5.4.2"
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "bt_bb_separator",
+                 "atts": {
+                  "top_spacing": "",
+                  "bottom_spacing": "large",
+                  "border_style": "none",
+                  "border_width": "",
+                  "responsive": "",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": ""
+                 },
+                 "children": []
+                }
+               ]
+              },
+              {
+               "tag": "bt_bb_column_inner",
+               "atts": {
+                "width": "1/2",
+                "align": "left,;,,;,,;,,;,,;,",
+                "padding": "normal,;,,;,,;,,;,,;,",
+                "vertical_align": "bottom",
+                "animation": "no_animation,;,,;,,;,,;,,;,",
+                "background_image": "4813",
+                "inner_background_image": "",
+                "lazy_load": "no",
+                "background_color": "#ffffff",
+                "inner_background_color": "",
+                "opacity": "",
+                "background_position": "",
+                "background_size": "",
+                "inner_background_position": "",
+                "inner_background_size": "",
+                "highlight": "no",
+                "responsive": "",
+                "publish_datetime": "",
+                "expiry_datetime": "",
+                "el_id": "",
+                "el_class": "",
+                "el_style": "position: relative; padding: 0 !important; transition-delay: 800ms;",
+                "order": "0,;,,;,,;,,;,,;,",
+                "color_scheme": "",
+                "inner_color_scheme": "",
+                "bb_version": "5.4.2",
+                "width_xl": "1/2",
+                "width_lg": "1/2",
+                "width_md": "1/2",
+                "width_sm": "1/2",
+                "width_xs": "1/1"
+               },
+               "children": [
+                {
+                 "tag": "bt_bb_floating_image",
+                 "atts": {
+                  "vertical_position": "middle",
+                  "horizontal_position": "right",
+                  "lazy_load": "no",
+                  "animation_style": "ease_out",
+                  "animation_delay": "default",
+                  "animation_duration": "default",
+                  "animation_speed": "1.0",
+                  "image": "2838",
+                  "responsive": "hidden_xs hidden_ms hidden_sm",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": "mix-blend-mode: hard-light; margin-right: 5em; margin-top: -2em;",
+                  "animation": "no_animation,;,,;,,;,,;,,;,",
+                  "bb_version": "5.2.6"
+                 },
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "no",
+    "allow_content_outside": "no",
+    "top_spacing": "medium,;,,;,,;,,;,,;,,;,",
+    "bottom_spacing": "",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "",
+    "background_overlay": "",
+    "background_position": "",
+    "background_size": "",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": "",
+    "bb_version": "5.4.2"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "column_gap": "45",
+      "row_width": "default",
+      "color_scheme": "",
+      "background_color": "",
+      "opacity": "",
+      "responsive": "",
+      "publish_datetime": "",
+      "expiry_datetime": "",
+      "el_id": "",
+      "el_class": "",
+      "el_style": "",
+      "bb_version": "5.4.2"
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "background: linear-gradient(90deg, #fff 0%, #eaeaed 99.98%);",
+        "bb_version": "5.4.2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_service",
+         "atts": {
+          "icon": "analyticsandinvestment_e902",
+          "title": "Лизингди кантип алууга болот?",
+          "text": "",
+          "url": "",
+          "target": "_self",
+          "size": "large",
+          "color_scheme": "light-accent-skin",
+          "style": "filled",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "shape": "circle",
+          "vertical_align": "center",
+          "font_weight": "900",
+          "highlight": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Кененирээк",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/ky/%D0%BA%D3%A9%D0%BF-%D0%B1%D0%B5%D1%80%D0%B8%D0%BB%D2%AF%D2%AF%D1%87%D2%AF-%D1%81%D1%83%D1%80%D0%BE%D0%BE%D0%BB%D0%BE%D1%80/",
+          "target": "_self",
+          "align": "inherit",
+          "size": "small",
+          "color_scheme": "light-accent-skin",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "lined",
+          "shape": "inherit",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "hidden_md hidden_lg",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "background: linear-gradient(90deg, #fff 0%, #eaeaed 99.98%);",
+        "bb_version": "5.4.2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_service",
+         "atts": {
+          "icon": "analyticsandinvestment_e90f",
+          "title": "Лизингдин шарттары",
+          "text": "",
+          "url": "",
+          "target": "_self",
+          "size": "large",
+          "color_scheme": "dark-alternate-skin-1",
+          "style": "filled",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "shape": "circle",
+          "vertical_align": "center",
+          "font_weight": "900",
+          "highlight": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Кененирээк",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/ky/лизинг-шарттары/",
+          "target": "_self",
+          "align": "inherit",
+          "size": "small",
+          "color_scheme": "light-accent-skin",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "lined",
+          "shape": "inherit",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "hidden_md hidden_lg",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "none,;,,;,,;,,;,,;,,;,",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "background: linear-gradient(90deg, #fff 0%, #eaeaed 99.98%);",
+        "bb_version": "5.4.2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_service",
+         "atts": {
+          "icon": "humanresources_e95a",
+          "title": "Каталог",
+          "text": "",
+          "url": "",
+          "target": "_self",
+          "size": "large",
+          "color_scheme": "light-accent-skin",
+          "style": "filled",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "shape": "circle",
+          "vertical_align": "center",
+          "font_weight": "900",
+          "highlight": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Кененирээк",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/ky/жеткирүүчүлөрдүн-реестри/",
+          "target": "_self",
+          "align": "inherit",
+          "size": "small",
+          "color_scheme": "light-accent-skin",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "lined",
+          "shape": "inherit",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_video_on_mobile": "",
+    "bb_version": "4.9.1"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "order": "0",
+        "lazy_load": "yes",
+        "bb_version": "4.9.1",
+        "width": "1/1",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<b>Биздин компаниянын</b>\n<u>көрсөткүчтөрү</u>\n",
+          "subheadline": "",
+          "html_tag": "h2",
+          "size": "large,;,,;,,;,,;,,;,,;,",
+          "align": "inherit",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "extra_small,;,,;,,;,,;,,;,",
+          "bottom_spacing": "extra_small,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_raw_content",
+         "atts": {
+          "raw_content": "PGRpdiBpZD0ia21hcC1yb290IiBjbGFzcz0ia21hcC1yb290IiBkYXRhLWFpLWlnbm9yZT0idHJ1ZSI+CiAgPGRpdiBpZD0ibWFwIiBjbGFzcz0ia21hcC1tYXAiIHN0eWxlPSJoZWlnaHQ6IDY0MHB4OyI+PC9kaXY+CgogIDxhc2lkZSBpZD0ia21hcC1zaWRlYmFyIiBjbGFzcz0ia21hcC1zaWRlYmFyIj4KICAgIDxoMiBpZD0ic3RhdHMtdGl0bGUiPtCa0YvRgNCz0YvQt9GB0YLQsNC9PC9oMj4KICAgIDxkaXYgaWQ9InN0YXRzLWNvbnRlbnQiPtCS0YvQsdC10YDQuNGC0LUg0L7QsdC70LDRgdGC0Ywv0YDQsNC50L7QvTwvZGl2PgogICAgPGRpdiBpZD0iYXl5bC1saXN0IiBjbGFzcz0ibXQtNCI+PC9kaXY+CiAgPC9hc2lkZT4KPC9kaXY+",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "bb_version": "5.4.2",
+    "show_boxed_content": "no"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no",
+        "width_xl": "1/2",
+        "width_lg": "1/2",
+        "width_md": "1/2",
+        "width_sm": "1/2",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<b>Биздин</b> <u>продуктылар</u>",
+          "subheadline": "Ар бир продукт мамлекеттик органдардан баштап ири бизнеске чейинки кардарлардын белгилүү бир категориясынын муктаждыктарына багытталган.",
+          "html_tag": "h2",
+          "size": "large,;,,;,,;,,;,,;,,;,",
+          "align": "inherit",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "40,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "width_xl": "1/2",
+        "width_lg": "1/2",
+        "width_md": "1/2",
+        "width_sm": "1/2",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "0.6",
+          "background_image": "",
+          "inline_css_style": "width: 124px; height: 124px; border-radius: 50%; box-shadow: 0 1.25em 4.5em rgba(0,0,0,.1);",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin: 6em -8vw 0 0; z-index: -1;",
+          "background_color": "#ffffff"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1100",
+    "lazy_load": "yes",
+    "bb_version": "5.4.2",
+    "show_boxed_content": "no",
+    "top_spacing": "none,;,,;,,;,,;,,;,,;,",
+    "vertical_align": "top",
+    "bottom_spacing": "none,;,,;,,;,,;,,;,,;,"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "column_gap": "20",
+      "responsive": "",
+      "publish_datetime": "",
+      "expiry_datetime": "",
+      "el_id": "",
+      "el_class": "",
+      "el_style": "",
+      "row_width": "boxed_1400",
+      "color_scheme": "",
+      "background_color": "",
+      "opacity": "",
+      "bb_version": "5.4.2"
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/4",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "position: relative;",
+        "align_to_edge_column": "no",
+        "width_xl": "1/4",
+        "width_lg": "1/4",
+        "width_md": "1/2",
+        "width_sm": "1/2",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "4848",
+          "size": "large",
+          "image_height": "",
+          "shape": "square",
+          "align": "inherit",
+          "caption": "",
+          "url": "/ky/%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%BB%D0%B8%D0%B7%D0%B8%D0%BD%D0%B3/",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "show-on-hover,;,,;,,;,,;,,;,,;,",
+          "content_background_color": "rgba(204,184,146,0.04)",
+          "content_background_opacity": "0.8",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "border-radius: 6.25em 0 0 0;",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2"
+         },
+         "children": [
+          {
+           "tag": "bt_bb_button",
+           "atts": {
+            "text": "Көбүрөөк билүү",
+            "icon": "",
+            "icon_position": "right",
+            "url": "",
+            "target": "_self",
+            "align": "inherit,;,,;,,;,,;,,;,,;,",
+            "size": "small,;,,;,,;,,;,,;,,;,",
+            "color_scheme": "dark-alternate-skin-1",
+            "style": "clean",
+            "shape": "inherit",
+            "width": "inline",
+            "responsive": "",
+            "publish_datetime": "",
+            "expiry_datetime": "",
+            "el_id": "",
+            "el_class": "",
+            "el_style": "",
+            "font": "inherit",
+            "font_subset": "latin,latin-ext",
+            "font_load_extension": "",
+            "font_weight": "",
+            "text_transform": "inherit",
+            "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+            "bb_version": "5.4.2"
+           },
+           "children": []
+          }
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": " Бизнес-лизинг",
+          "subheadline": "",
+          "html_tag": "h4",
+          "size": "small",
+          "align": "inherit",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_text",
+         "atts": {},
+         "children": [
+          "<p><strong><span class=\"aNeGP0gI0B9AV8JaHPyH\">Бизнес лизинг </span><span class=\"aNeGP0gI0B9AV8JaHPyH\">– бул продукт дыйкандарга, тейлөө уюмдарына, ишкерлерге жана продукциянын шарттарына жооп берген компаниялар үчүн арналган.</span></strong></p>\n"
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Кененирээк",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/ky/%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%BB%D0%B8%D0%B7%D0%B8%D0%BD%D0%B3/",
+          "target": "_self",
+          "align": "inherit",
+          "size": "small",
+          "color_scheme": "light-accent-skin",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "lined",
+          "shape": "inherit",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "medium,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/4",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "hidden_xs hidden_ms hidden_sm hidden_md hidden_lg hidden_xl",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "position: relative;",
+        "align_to_edge_column": "no",
+        "width_xl": "1/4",
+        "width_lg": "1/4",
+        "width_md": "1/2",
+        "width_sm": "1/2",
+        "width_xs": "1/1",
+        "bb_version": "5.4.2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "middle",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "2.0",
+          "background_image": "",
+          "inline_css_style": "width: 18px; height: 18px; border-radius: 50%;",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "transform: translateX(8em);",
+          "background_color": "#f5f5f5"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "medium,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/4",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "position: relative;",
+        "align_to_edge_column": "no",
+        "width_xl": "1/4",
+        "width_lg": "1/4",
+        "width_md": "1/2",
+        "width_sm": "1/2",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "middle",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "2.0",
+          "background_image": "",
+          "inline_css_style": "width: 18px; height: 18px; border-radius: 50%;",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "transform: translateX(8em);",
+          "background_color": "#f5f5f5"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "6013",
+          "size": "large",
+          "image_height": "",
+          "shape": "square",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "caption": "",
+          "url": "/ky/жашыл-лизинг/",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "show-on-hover,;,,;,,;,,;,,;,,;,",
+          "content_background_color": "rgba(102,63,63,0.01)",
+          "content_background_opacity": "0",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "border-radius: 6.25em 0 0 0;",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2",
+          "show_caption": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "top_negative_margin": "none,;,,;,,;,,;,,;,,;,",
+          "bottom_negative_margin": "none,;,,;,,;,,;,,;,,;,",
+          "right_negative_margin": "none,;,,;,,;,,;,,;,,;,",
+          "left_negative_margin": "none,;,,;,,;,,;,,;,,;,"
+         },
+         "children": [
+          {
+           "tag": "bt_bb_button",
+           "atts": {
+            "text": "Көбүрөөк билүү",
+            "icon": "",
+            "icon_position": "right",
+            "url": "",
+            "target": "_self",
+            "align": "inherit,;,,;,,;,,;,,;,,;,",
+            "size": "small,;,,;,,;,,;,,;,,;,",
+            "color_scheme": "dark-alternate-skin-1",
+            "style": "clean",
+            "shape": "inherit",
+            "width": "inline",
+            "responsive": "",
+            "publish_datetime": "",
+            "expiry_datetime": "",
+            "el_id": "",
+            "el_class": "",
+            "el_style": "",
+            "font": "inherit",
+            "font_subset": "latin,latin-ext",
+            "font_load_extension": "",
+            "font_weight": "",
+            "text_transform": "inherit",
+            "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+            "bb_version": "5.4.2"
+           },
+           "children": []
+          }
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "Жашыл лизинг",
+          "subheadline": "",
+          "html_tag": "h4",
+          "size": "small,;,,;,,;,,;,,;,,;,",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2",
+          "ai_prompt": "eyJrZXl3b3JkcyI6IiIsInRvbmUiOiIiLCJtb2RlIjoiZ2VuZXJhdGUiLCJsYW5ndWFnZSI6IiIsImxlbmd0aCI6IltcIlwiLFwiXCIsXCJcIl0ifQ==",
+          "font_load_extension": "",
+          "text_transform": "",
+          "superheadline_font_weight": "",
+          "superheadline_text_transform": "",
+          "subheadline_font_weight": "",
+          "subheadline_text_transform": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_text",
+         "atts": {},
+         "children": [
+          "<p><strong>Жашыл лизинг – бул экологиялык жактан таза жана энергияны үнөмдөөчү техникаларды жана жабдууларды каржылоо үчүн пилоттук продукт.</strong></p>\n"
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Кененирээк",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/ky/жашыл-лизинг/",
+          "target": "_self",
+          "align": "inherit",
+          "size": "small",
+          "color_scheme": "light-accent-skin",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "lined",
+          "shape": "inherit",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "medium,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/4",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "position: relative;",
+        "align_to_edge_column": "no",
+        "width_xl": "1/4",
+        "width_lg": "1/4",
+        "width_md": "1/2",
+        "width_sm": "1/2",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "4847",
+          "size": "large",
+          "image_height": "",
+          "shape": "square",
+          "align": "inherit",
+          "caption": "",
+          "url": "/ky/катталуу/",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "show-on-hover",
+          "content_background_color": "",
+          "content_background_opacity": "0.8",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "border-radius: 6.25em 0 0 0;",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2"
+         },
+         "children": [
+          {
+           "tag": "bt_bb_button",
+           "atts": {
+            "text": "Көбүрөөк билүү",
+            "icon": "",
+            "icon_position": "right",
+            "url": "",
+            "target": "_self",
+            "align": "inherit,;,,;,,;,,;,,;,,;,",
+            "size": "small,;,,;,,;,,;,,;,,;,",
+            "color_scheme": "dark-alternate-skin-1",
+            "style": "clean",
+            "shape": "inherit",
+            "width": "inline",
+            "responsive": "",
+            "publish_datetime": "",
+            "expiry_datetime": "",
+            "el_id": "",
+            "el_class": "",
+            "el_style": "",
+            "font": "inherit",
+            "font_subset": "latin,latin-ext",
+            "font_load_extension": "",
+            "font_weight": "",
+            "text_transform": "inherit",
+            "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+            "bb_version": "5.4.2"
+           },
+           "children": []
+          }
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "Колдоо",
+          "subheadline": "",
+          "html_tag": "h4",
+          "size": "small",
+          "align": "inherit",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_text",
+         "atts": {},
+         "children": [
+          "<p><strong><span class=\"aNeGP0gI0B9AV8JaHPyH\">Колдоо</span><span class=\"aNeGP0gI0B9AV8JaHPyH\">-мамлекеттик жана муниципалдык ишканалар үчүн же мамлекеттик үлүшү басымдуу ишканалар үчүн мамлекеттик колдоонун продуктусу</span></strong></p>\n"
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Кененирээк",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/ky/катталуу/",
+          "target": "_self",
+          "align": "inherit",
+          "size": "small",
+          "color_scheme": "light-accent-skin",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "lined",
+          "shape": "inherit",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "medium,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "row_width": "default",
+      "bb_version": "5.4.2"
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "order": "0,;,,;,,;,,;,,;,,;,",
+        "lazy_load": "yes",
+        "bb_version": "5.4.2",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/1",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1",
+        "align": "center,;,,;,,;,,;,,;,,;,",
+        "vertical_align": "top",
+        "padding": "none,;,,;,,;,,;,,;,,;,",
+        "background_image": "",
+        "inner_background_image": "",
+        "color_scheme": "",
+        "inner_color_scheme": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": ""
+       },
+       "children": [
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Тапшыруу",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/ky/тапшыруу/",
+          "target": "_self",
+          "align": "center,;,,;,,;,,;,,;,,;,",
+          "size": "medium,;,,;,,;,,;,,;,,;,",
+          "color_scheme": "dark-alternate-skin-1",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "filled",
+          "shape": "inherit",
+          "bb_version": "5.4.2",
+          "font": "inherit",
+          "font_subset": "latin,latin-ext",
+          "font_load_extension": "",
+          "font_weight": "",
+          "text_transform": "inherit",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "font_load_extension": "",
+          "bb_version": "5.4.2",
+          "text": "Калькулятор",
+          "icon": "",
+          "icon_position": "left",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "url": "/ky/%D0%BB%D0%B8%D0%B7%D0%B8%D0%BD%D0%B3-%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D1%83/",
+          "target": "_self",
+          "size": "medium,;,,;,,;,,;,,;,,;,",
+          "style": "filled",
+          "shape": "inherit",
+          "width": "inline",
+          "color_scheme": "dark-accent-skin",
+          "font": "inherit",
+          "font_weight": "",
+          "text_transform": "inherit",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "no",
+    "allow_content_outside": "no",
+    "top_spacing": "normal",
+    "bottom_spacing": "normal",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "",
+    "background_overlay": "",
+    "background_position": "",
+    "background_size": "",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": ""
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<b>Биз</b> <u>ишке ашырган\nдолбоорлор</u>",
+          "subheadline": "",
+          "html_tag": "h2",
+          "size": "large,;,,;,,;,,;,,;,,;,",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "40,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "0.6",
+          "background_image": "",
+          "inline_css_style": "width: 124px; height: 124px; border-radius: 50%; box-shadow: 0 1.25em 4.5em rgba(0,0,0,.1);",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin: 6em -8vw 0 0; z-index: -1;",
+          "background_color": "#ffffff"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "width": "1/1",
+        "align": "center,;,,;,,;,,;,,;,,;,",
+        "bb_version": "5.4.2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_masonry_portfolio_tiles",
+         "atts": {
+          "look": "circle",
+          "number": "6",
+          "columns": "3",
+          "gap": "small",
+          "category": "",
+          "category_filter": "no",
+          "format": "",
+          "show_title": "show_title",
+          "show_excerpt": "show_excerpt",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "extra_small,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "extra_small,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_row_inner",
+         "atts": {
+          "bb_version": "4.9.1",
+          "column_gap": "",
+          "row_width": "default",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": [
+          {
+           "tag": "bt_bb_column_inner",
+           "atts": {
+            "width": "1/1",
+            "width_xl": "1/1",
+            "width_lg": "1/1",
+            "width_md": "1/1",
+            "width_sm": "1/1",
+            "width_xs": "1/1",
+            "order": "0",
+            "lazy_load": "yes",
+            "bb_version": "5.4.2",
+            "align": "center,;,,;,,;,,;,,;,,;,"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_button",
+             "atts": {
+              "font_subset": "latin,latin-ext",
+              "font_load_extension": "",
+              "bb_version": "5.4.2",
+              "text": "Кененирээк",
+              "icon": "",
+              "icon_position": "left",
+              "align": "inherit,;,,;,,;,,;,,;,",
+              "url": "/ky/биздин-ишке-ашырылган-долбоорлор/",
+              "target": "_self",
+              "size": "medium,;,,;,,;,,;,,;,,;,",
+              "style": "filled",
+              "shape": "inherit",
+              "width": "inline",
+              "color_scheme": "dark-alternate-skin-1",
+              "font": "inherit",
+              "font_weight": "",
+              "text_transform": "inherit",
+              "responsive": "",
+              "publish_datetime": "",
+              "expiry_datetime": "",
+              "animation": "no_animation",
+              "el_id": "",
+              "el_class": "",
+              "el_style": ""
+             },
+             "children": []
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "no",
+    "allow_content_outside": "no",
+    "top_spacing": "normal",
+    "bottom_spacing": "normal",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "",
+    "background_overlay": "",
+    "background_position": "",
+    "background_size": "",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": ""
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<b></b> <u>Жаңылыктар</u>",
+          "subheadline": "",
+          "html_tag": "h2",
+          "size": "large,;,,;,,;,,;,,;,,;,",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2",
+          "ai_prompt": "eyJrZXl3b3JkcyI6IiIsInRvbmUiOiIiLCJtb2RlIjoiZ2VuZXJhdGUiLCJsYW5ndWFnZSI6IiIsImxlbmd0aCI6IltcIlwiLFwiXCIsXCJcIl0ifQ==",
+          "font_load_extension": "",
+          "text_transform": "",
+          "superheadline_font_weight": "",
+          "superheadline_text_transform": "",
+          "subheadline_font_weight": "",
+          "subheadline_text_transform": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "40,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "0.6",
+          "background_image": "",
+          "inline_css_style": "width: 124px; height: 124px; border-radius: 50%; box-shadow: 0 1.25em 4.5em rgba(0,0,0,.1);",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin: 6em -8vw 0 0; z-index: -1;",
+          "background_color": "#ffffff"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "width": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_latest_posts",
+         "atts": {
+          "rows": "2",
+          "lazy_load": "yes",
+          "look": "highlighted",
+          "date_design": "triangle",
+          "columns": "3",
+          "gap": "small",
+          "category": "",
+          "target": "_self",
+          "image_shape": "square",
+          "show_dash": "true",
+          "show_category": "",
+          "show_date": "",
+          "show_author": "",
+          "show_comments": "",
+          "show_excerpt": "",
+          "show_read_more": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_row_inner",
+         "atts": {
+          "bb_version": "4.9.1",
+          "column_gap": "",
+          "row_width": "default",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": [
+          {
+           "tag": "bt_bb_column_inner",
+           "atts": {
+            "width": "1/1",
+            "width_xl": "1/1",
+            "width_lg": "1/1",
+            "width_md": "1/1",
+            "width_sm": "1/1",
+            "width_xs": "1/1",
+            "order": "0",
+            "lazy_load": "yes",
+            "bb_version": "5.4.2",
+            "align": "center,;,,;,,;,,;,,;,,;,"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_button",
+             "atts": {
+              "font_subset": "latin,latin-ext",
+              "font_load_extension": "",
+              "bb_version": "5.4.2",
+              "text": "Кененирээк",
+              "icon": "",
+              "icon_position": "left",
+              "align": "inherit,;,,;,,;,,;,,;,",
+              "url": "/ky/жаңылыктар",
+              "target": "_self",
+              "size": "medium,;,,;,,;,,;,,;,,;,",
+              "style": "filled",
+              "shape": "inherit",
+              "width": "inline",
+              "color_scheme": "dark-alternate-skin-1",
+              "font": "inherit",
+              "font_weight": "",
+              "text_transform": "inherit",
+              "responsive": "",
+              "publish_datetime": "",
+              "expiry_datetime": "",
+              "animation": "no_animation",
+              "el_id": "",
+              "el_class": "",
+              "el_style": ""
+             },
+             "children": []
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "right",
+    "allow_content_outside": "no",
+    "top_spacing": "medium,;,,;,,;,,;,,;,,;,",
+    "bottom_spacing": "large",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "1793",
+    "background_overlay": "",
+    "background_position": "right 85%",
+    "background_size": "auto",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": "",
+    "bb_version": "5.4.2"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "column_gap": "",
+      "responsive": "",
+      "publish_datetime": "",
+      "expiry_datetime": "",
+      "el_id": "",
+      "el_class": "",
+      "el_style": ""
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "align": "right",
+        "vertical_align": "middle",
+        "animation": "fade_in",
+        "padding": "double",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "position: relative;",
+        "align_to_edge_column": "left"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "1.0",
+          "background_image": "",
+          "inline_css_style": "width: 6.45vw; height: 6.45vw; border-radius: 50%; box-shadow: 0 1.25em 4.5em rgba(0,0,0,.1);",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "z-index: -1; margin-right: 680px; margin-top: -3em;",
+          "background_color": "#ffffff"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "4838",
+          "size": "boldthemes_large_square",
+          "image_height": "",
+          "shape": "square",
+          "align": "inherit",
+          "caption": "",
+          "url": "",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "always",
+          "content_background_color": "",
+          "content_background_opacity": "",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "border-radius: 0 6.25em; max-width: 680px;",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "medium",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "hidden_sm hidden_md hidden_lg",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "align": "left",
+        "vertical_align": "middle",
+        "animation": "fade_in",
+        "padding": "double",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "middle",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "1.0",
+          "background_image": "",
+          "inline_css_style": "width: 17px; height: 17px; border-radius: 50%;",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin-right: 6.7vw; ",
+          "background_color": "#ccb892"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "bottom",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "1.0",
+          "background_image": "",
+          "inline_css_style": "width: 50px; height: 50px; border-radius: 50%; box-shadow: 0 0 0 4px #ccb892 inset;",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin-right: 5em; margin-bottom: em;",
+          "background_color": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<b>Көп берилүүчү</b>\r\n<u>суроолор</u> ",
+          "subheadline": "Колдонуучуларыбыз эң көп берген суроолорго түшүнүктүү жана кеңири жоопторду даярдадык. Сизге пайдалуу боло алдык деп үмүттөнөбүз!",
+          "html_tag": "h3",
+          "size": "large,;,,;,,;,,;,,;,,;,",
+          "align": "inherit",
+          "dash": "top",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_accordion",
+         "atts": {
+          "color_scheme": "light-accent-skin",
+          "style": "simple",
+          "shape": "square",
+          "closed": "closed",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2"
+         },
+         "children": [
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Лизинг кантип иштейт жана ал насыядан эмнеси менен айырмаланат?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p><span class=\"aNeGP0gI0B9AV8JaHPyH\">Лизинг</span><span class=\"aNeGP0gI0B9AV8JaHPyH\">-бул сатып</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">алуу мүмкүнчүлүгү</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">бар ижара</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">формасы</span>. <span class=\"aNeGP0gI0B9AV8JaHPyH\">Кредиттен</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">айырмаланып</span><span class=\"aNeGP0gI0B9AV8JaHPyH\">, лизингде</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">мүлктү</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">адегенде лизинг берүүчү (мисалы, мамлекеттик лизинг компаниясы) сатып алат, андан кийин аны лизингге алуучуга (мисалы, кардарга) өткөрүп берет.</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">Лизинг алуучу графикке ылайык мүлктүн наркын бөлүктөр менен төлөйт.</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">Толук</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">төлөнгөндөн</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">кийин-техника же жабдуулар анын менчигине өтөт.</span></p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Лизингге эмне сатып алса болот?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p>Мамлекеттик лизинг компаниясынан атайын техникаларды (жол, курулуш, тоо-кен жана башкаларды), айыл чарба техникаларын жана кошумча жабдууларды лизингге сатып алууга болот. Ошондой эле өнөр жай техникасынын ар кандай түрлөрүн алууга мүмкүнчүлүк бар.</p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Лизингди кантип алууга болот?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p class=\"x12ofw9d\"><strong>1. Лизинг предметин тандоо</strong></p>\n<p class=\"x12ofw9d\">Кардар лизингге алуу үчүн зарыл болгон техниканы же жабдууларды тандайт.</p>\n<p class=\"x12ofw9d\"><strong>2. Арыз берүү</strong></p>\n<p class=\"x12ofw9d\">Кардар арыз толтуруп, аны кароо үчүн зарыл болгон документтердин топтомун тапшырат.</p>\n<p class=\"x12ofw9d\"><strong>3. Талдоо жана жактыруу</strong></p>\n<p class=\"x12ofw9d\">Компания берилген маалыматтарды талдап, лизингди каржылоо жөнүндө чечим кабыл алат.</p>\n<p class=\"x12ofw9d\"><strong>4. Келишим түзүү</strong></p>\n<p class=\"x12ofw9d\">Лизингдин шарттары макулдашылгандан кийин тараптар лизинг келишимине кол коюшат.</p>\n<p class=\"x12ofw9d\"><strong>5. Лизинг предметин өткөрүп берүү</strong></p>\n<p class=\"x12ofw9d\">Лизинг берүүчү тандалган техниканын же жабдуулардын наркын сатуучуга төлөйт. Андан кийин техника же жабдуулар кардарга пайдаланууга берилет.</p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Лизингди каттоо үчүн кандай документтер керек?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p dir=\"ltr\" data-path-to-node=\"2,1,0,0\">1.Техниканы жана жабдууларды жеткирүүчүдөн алынган коммерциялык сунуш.</p>\n<p dir=\"ltr\" data-path-to-node=\"2,1,1,0\">2.Уюмдун жетекчисинин паспортунун көчүрмөсү.</p>\n<p dir=\"ltr\" data-path-to-node=\"2,1,2,0\">3.Уюштуруу документтеринин көчүрмөлөрү (Устав, мамлекеттик каттоодон өткөндүгү тууралуу күбөлүк, жетекчини дайындоо жөнүндө буйрук).</p>\n<p dir=\"ltr\" data-path-to-node=\"2,1,3,0\">4.Кардардын акыркы эки финансылык жыл үчүн финансылык отчеттуулугу.</p>\n<p dir=\"ltr\" data-path-to-node=\"2,1,4,0\">5.Салыктар, социалдык чегерүүлөр жана башка милдеттүү мамлекеттик төлөмдөр боюнча карызы жоктугун ырастаган маалымкат (справка).</p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Лизинг боюнча жылдык пайыздык чен канчаны түзөт?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p>Лизинг боюнча жылдык пайыздык чен 6% дан башталат. Акыркы чен сатылып алынуучу жабдуулардын түрүнө жана тандалган лизингдик продуктунун шарттарына жараша аныкталат. Актуалдуу шарттар жана чендер боюнча кененирээк маалыматты <b data-path-to-node=\"1,0\" data-index-in-node=\"273\">«Продуктулар»</b> бөлүмүнөн алсаңыз болот.</p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Лизингдин баштапкы төлөмү канча?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p>Лизинг боюнча алгачкы (өздүк) төлөм сатып алынуучу техниканын жалпы наркынын 10%ын түзөт. Бул сумма өздүк каражаттардын эсебинен төлөнүп, келишимге кол коюлганга чейин лизинг компаниясынын эсебине которулат</p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Лизингди канча мөөнөткө алса болот?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p>Лизингди сатып алынуучу техниканын түрүнө, лизинг компаниясынын шарттарына жана лизинг алуучунун финансылык мүмкүнчүлүктөрүнө жараша 7 жылга чейинки мөөнөткө тариздөөгө болот. Актуалдуу шарттарды <strong>«Продуктулар»</strong> бөлүмүнөн билүүгө болот.</p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Лизинг келишимин мөөнөтүнөн мурда төлөөгө болобу?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p><span class=\"aNeGP0gI0B9AV8JaHPyH\">Ооба, лизингди мөөнөтүнөн мурда төлөөгө болот.</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">Бул үчүн кардар</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">лизинг</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">компаниясына</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">жеке</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">өзү кайрылып</span><span class=\"aNeGP0gI0B9AV8JaHPyH\">, келишимди мөөнөтүнөн мурда төлөө ниети жөнүндө арыз жазышы керек.</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">Жол</span><span class=\"aNeGP0gI0B9AV8JaHPyH\">-жобосу келишимдин</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">шарттары</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">толук</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">сакталган</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">шартта, кошумча</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">комиссияларды</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">кошпостон</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">жүзөгө</span> <span class=\"aNeGP0gI0B9AV8JaHPyH\">ашырылат.</span></p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Техника берүүчүнү өзүбүз тандай алабызбы?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p>Кардарлар биз менен мурунтан эле келишим түзгөн жеткирүүчүлөрдөн жана өнөктөштөрдөн атайын техниканы тандай алышат. Бул лизинг процессин жөнөкөйлөтүп, тариздөөнү тездетет. Жеткиликтүү өнөктөштөрдүн жана техникалардын тизмесин <strong>«Өнөктөштөр»</strong> бөлүмүнөн көрө аласыз.</p>"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

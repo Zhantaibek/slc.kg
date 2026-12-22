@@ -1,0 +1,3165 @@
+{
+ "wpId": 1609,
+ "url": "/ru/home/",
+ "content": [
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "wide",
+    "lazy_load": "yes",
+    "show_boxed_content": "no",
+    "allow_content_outside": "no",
+    "top_spacing": "",
+    "bottom_spacing": "",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "rgb(2,32,104)",
+    "background_image": "",
+    "background_overlay": "",
+    "background_position": "",
+    "background_size": "",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "2855",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": "",
+    "bb_version": "5.4.2"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_content_slider",
+         "atts": {
+          "pause_on_hover": "yes",
+          "arrows_size": "no_arrows",
+          "arrows_style": "",
+          "arrows_position": "",
+          "height": "auto",
+          "animation": "fade",
+          "slides_to_show": "1,;,,;,,;,,;,,;,,;,",
+          "auto_play": "3500",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "show_dots": "bottom",
+          "dots_style": "",
+          "gap": "no_gap",
+          "direction": "default",
+          "additional_settings": "",
+          "bb_version": "5.4.2"
+         },
+         "children": [
+          {
+           "tag": "bt_bb_content_slider_item",
+           "atts": {
+            "image": "",
+            "background_overlay": "",
+            "image_size": "full",
+            "responsive": "",
+            "publish_datetime": "",
+            "expiry_datetime": "",
+            "el_id": "",
+            "el_class": "",
+            "el_style": "",
+            "show_boxed_content": "left"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_row_inner",
+             "atts": {
+              "column_gap": "",
+              "row_width": "default",
+              "responsive": "",
+              "publish_datetime": "",
+              "expiry_datetime": "",
+              "animation": "no_animation,;,,;,,;,,;,,;,",
+              "el_id": "",
+              "el_class": "",
+              "el_style": "",
+              "bb_version": "5.3.7"
+             },
+             "children": [
+              {
+               "tag": "bt_bb_column_inner",
+               "atts": {
+                "width": "1/2",
+                "align": "left,;,,;,,;,,;,,;,",
+                "padding": "normal,;,,;,,;,,;,,;,",
+                "vertical_align": "top",
+                "animation": "no_animation,;,,;,,;,,;,,;,",
+                "background_image": "2856",
+                "inner_background_image": "",
+                "lazy_load": "no",
+                "background_color": "",
+                "inner_background_color": "",
+                "opacity": "",
+                "background_position": "0 50%",
+                "background_size": "auto",
+                "inner_background_position": "",
+                "inner_background_size": "",
+                "highlight": "no",
+                "responsive": "",
+                "publish_datetime": "",
+                "expiry_datetime": "",
+                "el_id": "",
+                "el_class": "",
+                "el_style": "z-index: 2; border-bottom-right-radius: 230px;",
+                "order": "0,;,,;,,;,,;,,;,",
+                "color_scheme": "dark-alternate-skin-1",
+                "inner_color_scheme": "",
+                "bb_version": "5.3.7",
+                "width_xl": "1/2",
+                "width_lg": "1/2",
+                "width_md": "1/2",
+                "width_sm": "1/2",
+                "width_xs": "1/1"
+               },
+               "children": [
+                {
+                 "tag": "bt_bb_separator",
+                 "atts": {
+                  "top_spacing": "medium",
+                  "bottom_spacing": "large",
+                  "border_style": "none",
+                  "border_width": "",
+                  "responsive": "",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": ""
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "bt_bb_separator",
+                 "atts": {
+                  "top_spacing": "",
+                  "bottom_spacing": "large",
+                  "border_style": "none",
+                  "border_width": "",
+                  "responsive": "",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": ""
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "bt_bb_headline",
+                 "atts": {
+                  "font_subset": "latin,latin-ext",
+                  "superheadline": "Развитие через лизинг",
+                  "headline": "<b>Лизинг </b>для развития страны",
+                  "subheadline": "Мы предлагаем доступные и гибкие финансовые решения для государственных структур, муниципалитетов и бизнеса. ",
+                  "html_tag": "h2",
+                  "size": "huge,;,,;,,;,,;,,;,,;,",
+                  "align": "inherit,;,,;,,;,,;,,;,,;,",
+                  "dash": "top",
+                  "color_scheme": "dark-skin",
+                  "color": "",
+                  "supertitle_position": "outside",
+                  "font": "inherit",
+                  "font_size": "",
+                  "font_weight": "900",
+                  "url": "",
+                  "target": "_self",
+                  "responsive": "",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": "",
+                  "ai_prompt": "eyJrZXl3b3JkcyI6IiIsInRvbmUiOiIiLCJtb2RlIjoiZ2VuZXJhdGUiLCJsYW5ndWFnZSI6IiIsImxlbmd0aCI6IltcIlwiLFwiXCIsXCJcIl0ifQ==",
+                  "font_load_extension": "",
+                  "text_transform": "",
+                  "superheadline_font_weight": "",
+                  "superheadline_text_transform": "",
+                  "subheadline_font_weight": "",
+                  "subheadline_text_transform": "",
+                  "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+                  "bb_version": "5.4.2",
+                  "semitransparent_text": ""
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "bt_bb_separator",
+                 "atts": {
+                  "top_spacing": "",
+                  "bottom_spacing": "medium",
+                  "border_style": "none",
+                  "border_width": "",
+                  "responsive": "",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": ""
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "bt_bb_button",
+                 "atts": {
+                  "text": "Подробнее",
+                  "icon": "",
+                  "icon_position": "left",
+                  "url": "/ru/about-us",
+                  "target": "_self",
+                  "align": "inherit,;,,;,,;,,;,,;,,;,",
+                  "size": "normal,;,,;,,;,,;,,;,,;,",
+                  "color_scheme": "light-accent-skin",
+                  "width": "inline",
+                  "responsive": "",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": "",
+                  "style": "filled",
+                  "shape": "inherit",
+                  "bb_version": "5.4.2",
+                  "font": "inherit",
+                  "font_subset": "latin,latin-ext",
+                  "font_load_extension": "",
+                  "font_weight": "",
+                  "text_transform": "inherit",
+                  "animation": "no_animation,;,,;,,;,,;,,;,,;,"
+                 },
+                 "children": []
+                },
+                {
+                 "tag": "bt_bb_separator",
+                 "atts": {
+                  "top_spacing": "",
+                  "bottom_spacing": "large",
+                  "border_style": "none",
+                  "border_width": "",
+                  "responsive": "",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": ""
+                 },
+                 "children": []
+                }
+               ]
+              },
+              {
+               "tag": "bt_bb_column_inner",
+               "atts": {
+                "width": "1/2",
+                "align": "left,;,,;,,;,,;,,;,,;,",
+                "padding": "normal,;,,;,,;,,;,,;,,;,",
+                "vertical_align": "bottom",
+                "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+                "background_image": "5192",
+                "inner_background_image": "",
+                "lazy_load": "no",
+                "background_color": "#ffffff",
+                "inner_background_color": "",
+                "opacity": "",
+                "background_position": "",
+                "background_size": "",
+                "inner_background_position": "",
+                "inner_background_size": "",
+                "highlight": "no",
+                "responsive": "",
+                "publish_datetime": "",
+                "expiry_datetime": "",
+                "el_id": "",
+                "el_class": "",
+                "el_style": "position: relative; padding: 0 !important; transition-delay: 800ms;",
+                "order": "0,;,,;,,;,,;,,;,,;,",
+                "color_scheme": "",
+                "inner_color_scheme": "",
+                "bb_version": "5.4.2",
+                "width_xl": "1/2",
+                "width_lg": "1/2",
+                "width_md": "1/2",
+                "width_sm": "1/2",
+                "width_xs": "1/1"
+               },
+               "children": [
+                {
+                 "tag": "bt_bb_floating_image",
+                 "atts": {
+                  "vertical_position": "middle",
+                  "horizontal_position": "right",
+                  "lazy_load": "no",
+                  "animation_style": "ease_out",
+                  "animation_delay": "default",
+                  "animation_duration": "default",
+                  "animation_speed": "1.0",
+                  "image": "2838",
+                  "responsive": "hidden_xs hidden_ms hidden_sm",
+                  "publish_datetime": "",
+                  "expiry_datetime": "",
+                  "el_id": "",
+                  "el_class": "",
+                  "el_style": "mix-blend-mode: hard-light; margin-right: 5em; margin-top: -2em;",
+                  "animation": "no_animation,;,,;,,;,,;,,;,",
+                  "bb_version": "5.2.6"
+                 },
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "no",
+    "allow_content_outside": "no",
+    "top_spacing": "medium,;,,;,,;,,;,,;,,;,",
+    "bottom_spacing": "",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "",
+    "background_overlay": "",
+    "background_position": "",
+    "background_size": "",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": "",
+    "bb_version": "5.4.2"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "column_gap": "45",
+      "row_width": "default",
+      "color_scheme": "",
+      "background_color": "",
+      "opacity": "",
+      "responsive": "",
+      "publish_datetime": "",
+      "expiry_datetime": "",
+      "el_id": "",
+      "el_class": "",
+      "el_style": "",
+      "bb_version": "5.4.2"
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "background: linear-gradient(90deg, #fff 0%, #eaeaed 99.98%);",
+        "bb_version": "5.4.2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_service",
+         "atts": {
+          "icon": "analyticsandinvestment_e902",
+          "title": "Как получить Лизинг?",
+          "text": "",
+          "url": "",
+          "target": "_self",
+          "size": "large",
+          "color_scheme": "light-accent-skin",
+          "style": "filled",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "shape": "circle",
+          "vertical_align": "center",
+          "font_weight": "900",
+          "highlight": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "20,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Подробнее",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/faq",
+          "target": "_self",
+          "align": "inherit",
+          "size": "small",
+          "color_scheme": "light-accent-skin",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "lined",
+          "shape": "inherit",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "hidden_md hidden_lg",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "background: linear-gradient(90deg, #fff 0%, #eaeaed 99.98%);",
+        "bb_version": "5.4.2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_service",
+         "atts": {
+          "icon": "analyticsandinvestment_e90f",
+          "title": "Условия лизинга",
+          "text": "",
+          "url": "",
+          "target": "_self",
+          "size": "large",
+          "color_scheme": "dark-alternate-skin-1",
+          "style": "filled",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "shape": "circle",
+          "vertical_align": "center",
+          "font_weight": "900",
+          "highlight": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "20,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Подробнее",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/условия-лизинга/",
+          "target": "_self",
+          "align": "inherit",
+          "size": "small",
+          "color_scheme": "light-accent-skin",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "lined",
+          "shape": "inherit",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "hidden_md hidden_lg",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/3",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal,;,,;,,;,,;,,;,,;,",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "background: linear-gradient(90deg, #fff 0%, #eaeaed 99.98%);",
+        "bb_version": "5.4.2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_service",
+         "atts": {
+          "icon": "humanresources_e95a",
+          "title": " Каталог поставщиков",
+          "text": "",
+          "url": "",
+          "target": "_self",
+          "size": "large",
+          "color_scheme": "light-accent-skin",
+          "style": "filled",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "shape": "circle",
+          "vertical_align": "center",
+          "font_weight": "900",
+          "highlight": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "20,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Подробнее",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/clients",
+          "target": "_self",
+          "align": "inherit",
+          "size": "small",
+          "color_scheme": "light-accent-skin",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "lined",
+          "shape": "inherit",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_video_on_mobile": "",
+    "bb_version": "4.9.1"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "order": "0",
+        "lazy_load": "yes",
+        "bb_version": "4.9.1",
+        "width": "1/1",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<b>Показатели</b>\r\n<u>нашей компании</u>",
+          "subheadline": "",
+          "html_tag": "h2",
+          "size": "large,;,,;,,;,,;,,;,,;,",
+          "align": "inherit",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "extra_small,;,,;,,;,,;,,;,",
+          "bottom_spacing": "extra_small,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_raw_content",
+         "atts": {
+          "raw_content": "PGRpdiBpZD0ia21hcC1yb290IiBjbGFzcz0ia21hcC1yb290IiBkYXRhLWFpLWlnbm9yZT0idHJ1ZSI+CiAgPGRpdiBpZD0ibWFwIiBjbGFzcz0ia21hcC1tYXAiIHN0eWxlPSJoZWlnaHQ6IDY0MHB4OyI+PC9kaXY+CgogIDxhc2lkZSBpZD0ia21hcC1zaWRlYmFyIiBjbGFzcz0ia21hcC1zaWRlYmFyIj4KICAgIDxoMiBpZD0ic3RhdHMtdGl0bGUiPtCa0YvRgNCz0YvQt9GB0YLQsNC9PC9oMj4KICAgIDxkaXYgaWQ9InN0YXRzLWNvbnRlbnQiPtCS0YvQsdC10YDQuNGC0LUg0L7QsdC70LDRgdGC0Ywv0YDQsNC50L7QvTwvZGl2PgogICAgPGRpdiBpZD0iYXl5bC1saXN0IiBjbGFzcz0ibXQtNCI+PC9kaXY+CiAgPC9hc2lkZT4KPC9kaXY+",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "bb_version": "5.4.2",
+    "show_boxed_content": "no"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no",
+        "width_xl": "1/2",
+        "width_lg": "1/2",
+        "width_md": "1/2",
+        "width_sm": "1/2",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<b>Наши</b> <u>продукты</u>",
+          "subheadline": "Каждый продукт ориентирован на потребности конкретной категории клиентов — от государственных учреждений до крупного бизнеса",
+          "html_tag": "h2",
+          "size": "large,;,,;,,;,,;,,;,,;,",
+          "align": "inherit",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "40,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "width_xl": "1/2",
+        "width_lg": "1/2",
+        "width_md": "1/2",
+        "width_sm": "1/2",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "0.6",
+          "background_image": "",
+          "inline_css_style": "width: 124px; height: 124px; border-radius: 50%; box-shadow: 0 1.25em 4.5em rgba(0,0,0,.1);",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin: 6em -8vw 0 0; z-index: -1;",
+          "background_color": "#ffffff"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "bb_version": "5.4.2",
+    "show_boxed_content": "no"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "column_gap": "20",
+      "responsive": "",
+      "publish_datetime": "",
+      "expiry_datetime": "",
+      "el_id": "",
+      "el_class": "",
+      "el_style": "",
+      "row_width": "boxed_1400",
+      "color_scheme": "",
+      "background_color": "",
+      "opacity": "",
+      "bt_bb_toggled": "false",
+      "bb_version": "5.4.2"
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/4",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "position: relative;",
+        "align_to_edge_column": "no",
+        "order": "3,;,,;,,;,,;,,;,,;,",
+        "bb_version": "5.4.2",
+        "width_xl": "1/4",
+        "width_lg": "1/4",
+        "width_md": "1/2",
+        "width_sm": "1/2",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "4847",
+          "size": "large",
+          "image_height": "",
+          "shape": "square",
+          "align": "inherit",
+          "caption": "",
+          "url": "/gos-lizing/",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "show-on-hover",
+          "content_background_color": "",
+          "content_background_opacity": "0.8",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "border-radius: 6.25em 0 0 0;",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2"
+         },
+         "children": [
+          {
+           "tag": "bt_bb_button",
+           "atts": {
+            "text": "Узнать больше",
+            "icon": "",
+            "icon_position": "right",
+            "url": "",
+            "target": "_self",
+            "align": "inherit,;,,;,,;,,;,,;,,;,",
+            "size": "small,;,,;,,;,,;,,;,,;,",
+            "color_scheme": "dark-alternate-skin-1",
+            "style": "clean",
+            "shape": "inherit",
+            "width": "inline",
+            "responsive": "",
+            "publish_datetime": "",
+            "expiry_datetime": "",
+            "el_id": "",
+            "el_class": "",
+            "el_style": "",
+            "font": "inherit",
+            "font_subset": "latin,latin-ext",
+            "font_load_extension": "",
+            "font_weight": "",
+            "text_transform": "inherit",
+            "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+            "bb_version": "5.4.2"
+           },
+           "children": []
+          }
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "Колдоо",
+          "subheadline": "",
+          "html_tag": "h4",
+          "size": "small",
+          "align": "inherit",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_text",
+         "atts": {},
+         "children": [
+          "<p style=\"text-align: left\"><strong>Колдоо – продукт государственной поддержки для государственных и муниципальных предприятий или для предприятий</strong></p>\n"
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Подробнее",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/gos-lizing/",
+          "target": "_self",
+          "align": "inherit",
+          "size": "small",
+          "color_scheme": "light-accent-skin",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "lined",
+          "shape": "inherit",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "medium,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/4",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "position: relative;",
+        "align_to_edge_column": "no",
+        "order": "1,;,,;,,;,,;,,;,,;,",
+        "bb_version": "5.4.2",
+        "width_xl": "1/4",
+        "width_lg": "1/4",
+        "width_md": "1/2",
+        "width_sm": "1/2",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "4848",
+          "size": "large",
+          "image_height": "",
+          "shape": "square",
+          "align": "inherit",
+          "caption": "",
+          "url": "/business-lizing/",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "show-on-hover,;,,;,,;,,;,,;,,;,",
+          "content_background_color": "rgba(204,184,146,0.04)",
+          "content_background_opacity": "0.8",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "border-radius: 6.25em 0 0 0;",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2"
+         },
+         "children": [
+          {
+           "tag": "bt_bb_button",
+           "atts": {
+            "text": "Узнать больше",
+            "icon": "",
+            "icon_position": "right",
+            "url": "",
+            "target": "_self",
+            "align": "inherit,;,,;,,;,,;,,;,,;,",
+            "size": "small,;,,;,,;,,;,,;,,;,",
+            "color_scheme": "dark-alternate-skin-1",
+            "style": "clean",
+            "shape": "inherit",
+            "width": "inline",
+            "responsive": "",
+            "publish_datetime": "",
+            "expiry_datetime": "",
+            "el_id": "",
+            "el_class": "",
+            "el_style": "",
+            "font": "inherit",
+            "font_subset": "latin,latin-ext",
+            "font_load_extension": "",
+            "font_weight": "",
+            "text_transform": "inherit",
+            "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+            "bb_version": "5.4.2"
+           },
+           "children": []
+          }
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "Бизнес-лизинг",
+          "subheadline": "",
+          "html_tag": "h4",
+          "size": "small",
+          "align": "inherit",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_text",
+         "atts": {},
+         "children": [
+          "<p style=\"text-align: left\"><strong>Бизнес-лизинг — Продукт предназначен для фермеров, сервисных организаций, бизнесменов и компаний, подходящих под условия продукт</strong></p>\n"
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Подробнее",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/business-lizing/",
+          "target": "_self",
+          "align": "inherit",
+          "size": "small",
+          "color_scheme": "light-accent-skin",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "lined",
+          "shape": "inherit",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "medium,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/4",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "hidden_xs hidden_ms hidden_sm hidden_md hidden_lg hidden_xl",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "position: relative;",
+        "align_to_edge_column": "no",
+        "order": "2,;,,;,,;,,;,,;,,;,",
+        "bb_version": "5.4.2",
+        "width_xl": "1/4",
+        "width_lg": "1/4",
+        "width_md": "1/2",
+        "width_sm": "1/2",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "4843",
+          "size": "large",
+          "image_height": "",
+          "shape": "square",
+          "align": "inherit",
+          "caption": "",
+          "url": "/shumkar-lizing/",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "show-on-hover",
+          "content_background_color": "rgba(102,63,63,0.01)",
+          "content_background_opacity": "0",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "border-radius: 6.25em 0 0 0;",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2"
+         },
+         "children": [
+          {
+           "tag": "bt_bb_button",
+           "atts": {
+            "text": "Узнать больше",
+            "icon": "",
+            "icon_position": "right",
+            "url": "",
+            "target": "_self",
+            "align": "inherit,;,,;,,;,,;,,;,,;,",
+            "size": "small,;,,;,,;,,;,,;,,;,",
+            "color_scheme": "dark-alternate-skin-1",
+            "style": "clean",
+            "shape": "inherit",
+            "width": "inline",
+            "responsive": "",
+            "publish_datetime": "",
+            "expiry_datetime": "",
+            "el_id": "",
+            "el_class": "",
+            "el_style": "",
+            "font": "inherit",
+            "font_subset": "latin,latin-ext",
+            "font_load_extension": "",
+            "font_weight": "",
+            "text_transform": "inherit",
+            "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+            "bb_version": "5.4.2"
+           },
+           "children": []
+          }
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "Шумкар",
+          "subheadline": "",
+          "html_tag": "h4",
+          "size": "small",
+          "align": "inherit",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_text",
+         "atts": {},
+         "children": [
+          "<p style=\"text-align: left\"><strong>Специальная программа лизинга в партнерстве с ОАО ТНК «Шумкар» — отечественным производителем спецтехники.</strong></p>\n"
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Подробнее",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/shumkar-lizing/",
+          "target": "_self",
+          "align": "inherit",
+          "size": "small",
+          "color_scheme": "light-accent-skin",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "lined",
+          "shape": "inherit",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "medium,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/4",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "position: relative;",
+        "align_to_edge_column": "no",
+        "order": "2,;,,;,,;,,;,,;,,;,",
+        "bb_version": "5.4.2",
+        "width_xl": "1/4",
+        "width_lg": "1/4",
+        "width_md": "1/2",
+        "width_sm": "1/2",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "5996",
+          "size": "large",
+          "image_height": "",
+          "shape": "square",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "caption": "",
+          "url": "/green-lizing/",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "show-on-hover,;,,;,,;,,;,,;,,;,",
+          "content_background_color": "rgba(102,63,63,0.01)",
+          "content_background_opacity": "0",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "border-radius: 6.25em 0 0 0;",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2",
+          "show_caption": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "top_negative_margin": "none,;,,;,,;,,;,,;,,;,",
+          "bottom_negative_margin": "none,;,,;,,;,,;,,;,,;,",
+          "right_negative_margin": "none,;,,;,,;,,;,,;,,;,",
+          "left_negative_margin": "none,;,,;,,;,,;,,;,,;,"
+         },
+         "children": [
+          {
+           "tag": "bt_bb_button",
+           "atts": {
+            "text": "Узнать больше",
+            "icon": "",
+            "icon_position": "right",
+            "url": "",
+            "target": "_self",
+            "align": "inherit,;,,;,,;,,;,,;,,;,",
+            "size": "small,;,,;,,;,,;,,;,,;,",
+            "color_scheme": "dark-alternate-skin-1",
+            "style": "clean",
+            "shape": "inherit",
+            "width": "inline",
+            "responsive": "",
+            "publish_datetime": "",
+            "expiry_datetime": "",
+            "el_id": "",
+            "el_class": "",
+            "el_style": "",
+            "font": "inherit",
+            "font_subset": "latin,latin-ext",
+            "font_load_extension": "",
+            "font_weight": "",
+            "text_transform": "inherit",
+            "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+            "bb_version": "5.4.2"
+           },
+           "children": []
+          }
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "Зелёный лизинг",
+          "subheadline": "",
+          "html_tag": "h4",
+          "size": "small,;,,;,,;,,;,,;,,;,",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2",
+          "ai_prompt": "eyJrZXl3b3JkcyI6IiIsInRvbmUiOiIiLCJtb2RlIjoiZ2VuZXJhdGUiLCJsYW5ndWFnZSI6IiIsImxlbmd0aCI6IltcIlwiLFwiXCIsXCJcIl0ifQ==",
+          "font_load_extension": "",
+          "text_transform": "",
+          "superheadline_font_weight": "",
+          "superheadline_text_transform": "",
+          "subheadline_font_weight": "",
+          "subheadline_text_transform": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "small",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_text",
+         "atts": {},
+         "children": [
+          "<p><strong>Зелёный лизинг — пилотный продукт для финансирования экологически чистой и энергоэффективной техники и оборудования.</strong></p>\n"
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "small",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Подробнее",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/green-lizing/",
+          "target": "_self",
+          "align": "inherit",
+          "size": "small",
+          "color_scheme": "light-accent-skin",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "lined",
+          "shape": "inherit",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "medium,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "row_width": "default",
+      "bb_version": "5.4.2"
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "order": "0,;,,;,,;,,;,,;,,;,",
+        "lazy_load": "yes",
+        "bb_version": "5.4.2",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/1",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1",
+        "align": "center,;,,;,,;,,;,,;,,;,",
+        "vertical_align": "top",
+        "padding": "none,;,,;,,;,,;,,;,,;,",
+        "background_image": "",
+        "inner_background_image": "",
+        "color_scheme": "",
+        "inner_color_scheme": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": ""
+       },
+       "children": [
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "text": "Подать заявку",
+          "icon": "",
+          "icon_position": "left",
+          "url": "/submit-a-request/",
+          "target": "_self",
+          "align": "center,;,,;,,;,,;,,;,,;,",
+          "size": "medium,;,,;,,;,,;,,;,,;,",
+          "color_scheme": "dark-alternate-skin-1",
+          "width": "inline",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "style": "filled",
+          "shape": "inherit",
+          "bb_version": "5.4.2",
+          "font": "inherit",
+          "font_subset": "latin,latin-ext",
+          "font_load_extension": "",
+          "font_weight": "",
+          "text_transform": "inherit",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "font_load_extension": "",
+          "bb_version": "5.4.2",
+          "text": "Калькулятор",
+          "icon": "",
+          "icon_position": "left",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "url": "/cost-calculator",
+          "target": "_self",
+          "size": "medium,;,,;,,;,,;,,;,,;,",
+          "style": "filled",
+          "shape": "inherit",
+          "width": "inline",
+          "color_scheme": "dark-accent-skin",
+          "font": "inherit",
+          "font_weight": "",
+          "text_transform": "inherit",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "row_width": "default",
+      "bb_version": "5.4.2"
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "order": "0",
+        "lazy_load": "yes",
+        "bb_version": "5.4.2",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/1",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "row_width": "default",
+      "bb_version": "5.4.2"
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "order": "0",
+        "lazy_load": "yes",
+        "bb_version": "5.4.2",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/1",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "row_width": "default",
+      "bb_version": "5.4.2"
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "order": "0",
+        "lazy_load": "yes",
+        "bb_version": "5.4.2",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/1",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "row_width": "default",
+      "bb_version": "5.4.2"
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "order": "0",
+        "lazy_load": "yes",
+        "bb_version": "5.4.2",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/1",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "row_width": "default",
+      "bb_version": "5.4.2"
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "order": "0",
+        "lazy_load": "yes",
+        "bb_version": "5.4.2",
+        "highlight": "no",
+        "align_to_edge_column": "no",
+        "width": "1/1",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "no",
+    "allow_content_outside": "no",
+    "top_spacing": "medium,;,,;,,;,,;,,;,,;,",
+    "bottom_spacing": "normal",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "",
+    "background_overlay": "",
+    "background_position": "",
+    "background_size": "",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": "",
+    "bb_version": "5.4.2"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<b>Наши</b> <u>реализованные\r\nпроекты</u>",
+          "subheadline": "",
+          "html_tag": "h2",
+          "size": "large,;,,;,,;,,;,,;,,;,",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "40,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "0.6",
+          "background_image": "",
+          "inline_css_style": "width: 124px; height: 124px; border-radius: 50%; box-shadow: 0 1.25em 4.5em rgba(0,0,0,.1);",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin: 6em -8vw 0 0; z-index: -1;",
+          "background_color": "#ffffff"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "width": "1/1",
+        "align": "center,;,,;,,;,,;,,;,,;,",
+        "bb_version": "5.4.2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_masonry_portfolio_tiles",
+         "atts": {
+          "look": "circle",
+          "number": "6",
+          "columns": "3",
+          "gap": "small",
+          "category": "",
+          "category_filter": "no",
+          "format": "",
+          "show_title": "show_title",
+          "show_excerpt": "show_excerpt",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "extra_small,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "extra_small,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_row_inner",
+         "atts": {
+          "bb_version": "4.9.1",
+          "column_gap": "",
+          "row_width": "default",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": [
+          {
+           "tag": "bt_bb_column_inner",
+           "atts": {
+            "width": "1/1",
+            "width_xl": "1/1",
+            "width_lg": "1/1",
+            "width_md": "1/1",
+            "width_sm": "1/1",
+            "width_xs": "1/1",
+            "order": "0",
+            "lazy_load": "yes",
+            "bb_version": "5.4.2",
+            "align": "center,;,,;,,;,,;,,;,,;,"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_button",
+             "atts": {
+              "font_subset": "latin,latin-ext",
+              "font_load_extension": "",
+              "bb_version": "5.4.2",
+              "text": "Еще",
+              "icon": "",
+              "icon_position": "left",
+              "align": "inherit,;,,;,,;,,;,,;,",
+              "url": "/case-tiles-three-columns",
+              "target": "_self",
+              "size": "medium,;,,;,,;,,;,,;,,;,",
+              "style": "filled",
+              "shape": "inherit",
+              "width": "inline",
+              "color_scheme": "dark-alternate-skin-1",
+              "font": "inherit",
+              "font_weight": "",
+              "text_transform": "inherit",
+              "responsive": "",
+              "publish_datetime": "",
+              "expiry_datetime": "",
+              "animation": "no_animation",
+              "el_id": "",
+              "el_class": "",
+              "el_style": ""
+             },
+             "children": []
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "no",
+    "allow_content_outside": "no",
+    "top_spacing": "normal",
+    "bottom_spacing": "normal",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "",
+    "background_overlay": "",
+    "background_position": "",
+    "background_size": "",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": ""
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "align": "left",
+        "vertical_align": "top",
+        "animation": "fade_in move_up",
+        "padding": "normal",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<b>Последние</b> <u>новости</u>",
+          "subheadline": "",
+          "html_tag": "h2",
+          "size": "large,;,,;,,;,,;,,;,,;,",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "dash": "none",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2",
+          "ai_prompt": "eyJrZXl3b3JkcyI6IiIsInRvbmUiOiIiLCJtb2RlIjoiZ2VuZXJhdGUiLCJsYW5ndWFnZSI6IiIsImxlbmd0aCI6IltcIlwiLFwiXCIsXCJcIl0ifQ==",
+          "font_load_extension": "",
+          "text_transform": "",
+          "superheadline_font_weight": "",
+          "superheadline_text_transform": "",
+          "subheadline_font_weight": "",
+          "subheadline_text_transform": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "40,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "top",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "0.6",
+          "background_image": "",
+          "inline_css_style": "width: 124px; height: 124px; border-radius: 50%; box-shadow: 0 1.25em 4.5em rgba(0,0,0,.1);",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin: 6em -8vw 0 0; z-index: -1;",
+          "background_color": "#ffffff"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "width": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_latest_posts",
+         "atts": {
+          "rows": "2",
+          "lazy_load": "yes",
+          "look": "highlighted",
+          "date_design": "triangle",
+          "columns": "3",
+          "gap": "small",
+          "category": "",
+          "target": "_self",
+          "image_shape": "square",
+          "show_dash": "true",
+          "show_category": "",
+          "show_date": "",
+          "show_author": "",
+          "show_comments": "",
+          "show_excerpt": "",
+          "show_read_more": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_row_inner",
+         "atts": {
+          "bb_version": "4.9.1",
+          "column_gap": "",
+          "row_width": "default",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": [
+          {
+           "tag": "bt_bb_column_inner",
+           "atts": {
+            "width": "1/1",
+            "width_xl": "1/1",
+            "width_lg": "1/1",
+            "width_md": "1/1",
+            "width_sm": "1/1",
+            "width_xs": "1/1",
+            "order": "0",
+            "lazy_load": "yes",
+            "bb_version": "5.4.2",
+            "align": "center,;,,;,,;,,;,,;,,;,"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_button",
+             "atts": {
+              "font_subset": "latin,latin-ext",
+              "font_load_extension": "",
+              "bb_version": "5.4.2",
+              "text": "Еще",
+              "icon": "",
+              "icon_position": "left",
+              "align": "inherit,;,,;,,;,,;,,;,",
+              "url": "/blog",
+              "target": "_self",
+              "size": "medium,;,,;,,;,,;,,;,,;,",
+              "style": "filled",
+              "shape": "inherit",
+              "width": "inline",
+              "color_scheme": "dark-alternate-skin-1",
+              "font": "inherit",
+              "font_weight": "",
+              "text_transform": "inherit",
+              "responsive": "",
+              "publish_datetime": "",
+              "expiry_datetime": "",
+              "animation": "no_animation",
+              "el_id": "",
+              "el_class": "",
+              "el_style": ""
+             },
+             "children": []
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "right",
+    "allow_content_outside": "no",
+    "top_spacing": "",
+    "bottom_spacing": "large",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "1793",
+    "background_overlay": "",
+    "background_position": "right 85%",
+    "background_size": "auto",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": ""
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "column_gap": "",
+      "responsive": "",
+      "publish_datetime": "",
+      "expiry_datetime": "",
+      "el_id": "",
+      "el_class": "",
+      "el_style": ""
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "align": "right",
+        "vertical_align": "middle",
+        "animation": "fade_in",
+        "padding": "double",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "position: relative;",
+        "align_to_edge_column": "left"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_image",
+         "atts": {
+          "lazy_load": "yes",
+          "image": "4834",
+          "size": "boldthemes_large_square",
+          "image_height": "",
+          "shape": "square",
+          "align": "inherit",
+          "caption": "",
+          "url": "",
+          "target": "_self",
+          "hover_style": "simple",
+          "content_display": "always",
+          "content_background_color": "",
+          "content_background_opacity": "",
+          "content_align": "middle",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "border-radius: 0 6.25em; max-width: 680px;",
+          "fill_background_color": "full",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "medium",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "hidden_sm hidden_md hidden_lg",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/2",
+        "align": "left",
+        "vertical_align": "middle",
+        "animation": "fade_in",
+        "padding": "double",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<b>Часто задаваемые</b>\r\n<u>вопросы</u> ",
+          "subheadline": "Часто задаваемые вопросы наших пользователей на которые мы ответили подробно и понятно, надеемся что мы смогли вам помочь!",
+          "html_tag": "h3",
+          "size": "large,;,,;,,;,,;,,;,,;,",
+          "align": "inherit",
+          "dash": "top",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_accordion",
+         "atts": {
+          "color_scheme": "light-accent-skin",
+          "style": "simple",
+          "shape": "square",
+          "closed": "closed",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2"
+         },
+         "children": [
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Как работает лизинг и чем он отличается от кредита?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p><span style=\"font-weight: 400\">Лизинг</span> <span style=\"font-weight: 400\">– это форма аренды с возможностью выкупа.</span><span style=\"font-weight: 400\"><br />\n</span><span style=\"font-weight: 400\">В отличие от кредита, при лизинге имущество сначала покупает лизингодатель (например, Государственная лизинговая компания), а затем передаёт его в пользование лизингополучателю (например, клиенту).</span></p>\n<p><span style=\"font-weight: 400\">Лизингополучатель выплачивает стоимость имущества частями</span><b>,</b><span style=\"font-weight: 400\"> согласно графику. После полной выплаты – техника или оборудование может перейти в его собственность.</span></p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Что можно приобрести в лизинг?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p><span style=\"font-weight: 400\">В Государственной лизинговой компании, можно приобрести в лизинг специальную технику (дорожная, строительная, горнорудная и другие) сельскохозяйственную технику и навесное оборудование. </span></p>\n<p><span style=\"font-weight: 400\">А также различные виды промышленного оборудования.</span></p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Как можно получить лизинг?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p style=\"text-align: left\"><span style=\"font-weight: 400\">Чтобы получить лизинг, необходимо:</span></p>\n<p><span style=\"font-weight: 400\">1)Выбор предмета лизинга</span></p>\n<p style=\"text-align: left\"><span style=\"font-weight: 400\">Клиент определяет оборудование, технику – необходимое для приобретения.</span></p>\n<p><span style=\"font-weight: 400\">2)Подача заявки</span></p>\n<p style=\"text-align: left\"><span style=\"font-weight: 400\">Клиентом заполняется заявка и предоставляется пакет необходимых документов для рассмотрения.</span></p>\n<p><span style=\"font-weight: 400\">3)Анализ и одобрение</span></p>\n<p style=\"text-align: left\"><span style=\"font-weight: 400\">Компания проводит оценку предоставленных данных и принимает решение о финансировании лизинга.</span></p>\n<p><span style=\"font-weight: 400\">4)Заключение договора</span></p>\n<p style=\"text-align: left\"><span style=\"font-weight: 400\">После согласования условий подписывается договор лизинга.</span></p>\n<p><span style=\"font-weight: 400\">5)Передача предмета лизинга</span></p>\n<p style=\"text-align: left\"><span style=\"font-weight: 400\">Лизингодатель оплачивает стоимость выбранного оборудования и техники поставщику, после чего клиент получает его в пользование.</span></p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Какие документы нужны для оформления лизинга? ",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p><span style=\"font-weight: 400\">1)Коммерческое предложение от поставщика техники и оборудования</span></p>\n<p><span style=\"font-weight: 400\">2)</span><span style=\"font-weight: 400\">Копия паспорта руководителя организации</span></p>\n<p><span style=\"font-weight: 400\">3)Копия учредительных документов (устав, регистрация, приказ о назначении руководителя)</span></p>\n<p><span style=\"font-weight: 400\">4)Финансовая отчетность клиента за последние 2 финансовых года</span></p>\n<p><span style=\"font-weight: 400\">5)Подтверждение об отсутствии задолженности по налогам, соицальным отчислениям и другим государственным выплатам.</span></p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Какова годовая процентная ставка по лизингу?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p><span style=\"font-weight: 400\">Годовая процентная ставка по лизингу составляет от 6 % годовых.</span><span style=\"font-weight: 400\"><br />\n</span><span style=\"font-weight: 400\">Конечная ставка, приобретаемой техники, а также условий конкретного кредитного продукта.</span></p>\n<p><span style=\"font-weight: 400\">Актуальные условия и ставки можно узнать на сайте ОАО «Государственная лизинговая компания»: </span><span style=\"font-weight: 400\"><a>Продукты</a></span></p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Каков размер первоначального взноса по лизингу?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p><span style=\"font-weight: 400\">Первоначальный (собственный) взнос по лизингу составляет от 10% от общей стоимости приобретаемой техники.</span><span style=\"font-weight: 400\"><br />\n</span><span style=\"font-weight: 400\">Эта сумма оплачивается за счёт собственных средств и перечисляется на счёт лизинговой компании до подписания договора.</span></p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "На какой срок можно получить лизинг?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p>Лизинг можно оформить на срок до 7 лет в зависимости от вида приобретаемой техники, условий лизинговой компании и финансовых возможностей лизингополучателя. Актуальные условия можно узнать в разделе <b data-path-to-node=\"2,0\" data-index-in-node=\"200\">«Продукты»</b></p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Есть ли возможность досрочного погашения договора лизинга?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p><span style=\"font-weight: 400\">Да, досрочное погашение лизинга возможно. Для этого клиент должен лично обратиться</span><b> в </b><span style=\"font-weight: 400\">лизинговую компанию</span><b> и </b><span style=\"font-weight: 400\">написать заявление о намерении досрочно погасить договор.</span></p>\n<p><span style=\"font-weight: 400\">Процедура осуществляется без начисления дополнительных комиссий, при условии полного соблюдения условий договора.</span></p>\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Можно ли выбрать поставщика техники самостоятельно?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "<p>Клиенты могут выбрать спецтехнику у поставщиков и партнёров, с которыми у нас уже заключены договоры. Это упрощает процесс лизинга и ускоряет оформление. Список доступных поставщиков/партнёров и техники вы можете посмотреть в разделе <b data-path-to-node=\"4,0\" data-index-in-node=\"235\">«Партнёры»</b></p>"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

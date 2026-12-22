@@ -1,0 +1,268 @@
+{
+ "wpId": 4181,
+ "url": "/%d1%82%d0%b0%d0%bf%d1%88%d1%8b%d1%80%d1%83%d1%83/",
+ "head": {
+  "contentPrefix": "\n\t\t<section class=\"bt_bb_section gutter bt_bb_vertical_align_top btPageHeadline bt_bb_background_image bt_bb_background_overlay_light_solid bt_bb_parallax btLightSkin \" style=\"background-image:url(/wp-content/uploads/2025/10/20251005_1520_-olden-nvelope-ubmission_simple_compose_01k6t50gpge76amev60rwm1mnm.jpg)\" data-parallax=\"0.8\" data-parallax-offset=\"-300\"><div class=\"bt_bb_port port\"><div class=\"bt_bb_cell\"><div class=\"bt_bb_cell_inner\"><div class = \"bt_bb_row\"><div class=\"bt_bb_column\"><div class=\"bt_bb_column_content\"><header class=\"bt_bb_headline bt_bb_dash_top bt_bb_superheadline bt_bb_superheadline_outside bt_bb_size_large\" data-bt-override-class=\"{}\"><div class=\"bt_bb_headline_superheadline_outside\"><span class=\"bt_bb_headline_superheadline\"><span class=\"btBreadCrumbs\"><span><a href=\"/\">Башкы бет</a></span></span></span></div><h1 class=\"bt_bb_headline_tag\"><span class=\"bt_bb_headline_content\"><span>Тапшыруу</span></span></h1></header></div><!-- /rowItemContent --></div><!-- /rowItem --></div><!-- /boldRow --></div><!-- boldCellInner --></div><!-- boldCell --></div><!-- port --></section>\t\t",
+  "meta": {
+   "title": "Тапшыруу - ОАО ГЛК",
+   "description": "",
+   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "canonical": "/тапшыруу/",
+   "alternates": {
+    "kir": "/%d1%82%d0%b0%d0%bf%d1%88%d1%8b%d1%80%d1%83%d1%83/",
+    "en": "/en/apply-now/",
+    "ru": "/ru/submit-a-request/"
+   },
+   "openGraph": {
+    "locale": "en_US",
+    "locale:alternate": "ru_RU",
+    "type": "article",
+    "title": "Тапшыруу - ОАО ГЛК",
+    "url": "https://slc.kg/тапшыруу/",
+    "site_name": "ОАО ГЛК",
+    "image": "https://slc.kg/wp-content/uploads/2025/10/20251005_1520_-olden-nvelope-ubmission_simple_compose_01k6t50gpge76amev60rwm1mnm.jpg",
+    "image:width": "1536",
+    "image:height": "1024",
+    "image:type": "image/jpeg"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "label1": "Est. reading time",
+    "data1": "1 мүнөт"
+   }
+  },
+  "jsonLd": [
+   "{\n\t    \"@context\": \"https://schema.org\",\n\t    \"@graph\": [\n\t        {\n\t            \"@type\": \"WebPage\",\n\t            \"@id\": \"https://slc.kg/%d1%82%d0%b0%d0%bf%d1%88%d1%8b%d1%80%d1%83%d1%83/\",\n\t            \"url\": \"https://slc.kg/%d1%82%d0%b0%d0%bf%d1%88%d1%8b%d1%80%d1%83%d1%83/\",\n\t            \"name\": \"Тапшыруу - ОАО ГЛК\",\n\t            \"isPartOf\": {\n\t                \"@id\": \"https://slc.kg/#website\"\n\t            },\n\t            \"primaryImageOfPage\": {\n\t                \"@id\": \"https://slc.kg/%d1%82%d0%b0%d0%bf%d1%88%d1%8b%d1%80%d1%83%d1%83/#primaryimage\"\n\t            },\n\t            \"image\": {\n\t                \"@id\": \"https://slc.kg/%d1%82%d0%b0%d0%bf%d1%88%d1%8b%d1%80%d1%83%d1%83/#primaryimage\"\n\t            },\n\t            \"thumbnailUrl\": \"https://slc.kg/wp-content/uploads/2025/10/20251005_1520_-olden-nvelope-ubmission_simple_compose_01k6t50gpge76amev60rwm1mnm.jpg\",\n\t            \"datePublished\": \"2025-09-19T09:00:42+00:00\",\n\t            \"dateModified\": \"2025-10-05T12:22:38+00:00\",\n\t            \"breadcrumb\": {\n\t                \"@id\": \"https://slc.kg/%d1%82%d0%b0%d0%bf%d1%88%d1%8b%d1%80%d1%83%d1%83/#breadcrumb\"\n\t            },\n\t            \"inLanguage\": \"ky-KG\",\n\t            \"potentialAction\": [\n\t                {\n\t                    \"@type\": \"ReadAction\",\n\t                    \"target\": [\n\t                        \"https://slc.kg/%d1%82%d0%b0%d0%bf%d1%88%d1%8b%d1%80%d1%83%d1%83/\"\n\t                    ]\n\t                }\n\t            ]\n\t        },\n\t        {\n\t            \"@type\": \"ImageObject\",\n\t            \"inLanguage\": \"ky-KG\",\n\t            \"@id\": \"https://slc.kg/%d1%82%d0%b0%d0%bf%d1%88%d1%8b%d1%80%d1%83%d1%83/#primaryimage\",\n\t            \"url\": \"https://slc.kg/wp-content/uploads/2025/10/20251005_1520_-olden-nvelope-ubmission_simple_compose_01k6t50gpge76amev60rwm1mnm.jpg\",\n\t            \"contentUrl\": \"https://slc.kg/wp-content/uploads/2025/10/20251005_1520_-olden-nvelope-ubmission_simple_compose_01k6t50gpge76amev60rwm1mnm.jpg\",\n\t            \"width\": 1536,\n\t            \"height\": 1024\n\t        },\n\t        {\n\t            \"@type\": \"BreadcrumbList\",\n\t            \"@id\": \"https://slc.kg/%d1%82%d0%b0%d0%bf%d1%88%d1%8b%d1%80%d1%83%d1%83/#breadcrumb\",\n\t            \"itemListElement\": [\n\t                {\n\t                    \"@type\": \"ListItem\",\n\t                    \"position\": 1,\n\t                    \"name\": \"Главная страница\",\n\t                    \"item\": \"https://slc.kg/\"\n\t                },\n\t                {\n\t                    \"@type\": \"ListItem\",\n\t                    \"position\": 2,\n\t                    \"name\": \"Тапшыруу\"\n\t                }\n\t            ]\n\t        },\n\t        {\n\t            \"@type\": \"WebSite\",\n\t            \"@id\": \"https://slc.kg/#website\",\n\t            \"url\": \"https://slc.kg/\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"description\": \"Государственная лизинговая компания\",\n\t            \"publisher\": {\n\t                \"@id\": \"https://slc.kg/#organization\"\n\t            },\n\t            \"potentialAction\": [\n\t                {\n\t                    \"@type\": \"SearchAction\",\n\t                    \"target\": {\n\t                        \"@type\": \"EntryPoint\",\n\t                        \"urlTemplate\": \"https://slc.kg/?s={search_term_string}\"\n\t                    },\n\t                    \"query-input\": {\n\t                        \"@type\": \"PropertyValueSpecification\",\n\t                        \"valueRequired\": true,\n\t                        \"valueName\": \"search_term_string\"\n\t                    }\n\t                }\n\t            ],\n\t            \"inLanguage\": \"ky-KG\"\n\t        },\n\t        {\n\t            \"@type\": \"Organization\",\n\t            \"@id\": \"https://slc.kg/#organization\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"url\": \"https://slc.kg/\",\n\t            \"logo\": {\n\t                \"@type\": \"ImageObject\",\n\t                \"inLanguage\": \"ky-KG\",\n\t                \"@id\": \"https://slc.kg/#/schema/logo/image/\",\n\t                \"url\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"contentUrl\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"width\": 1634,\n\t                \"height\": 418,\n\t                \"caption\": \"ОАО ГЛК\"\n\t            },\n\t            \"image\": {\n\t                \"@id\": \"https://slc.kg/#/schema/logo/image/\"\n\t            }\n\t        }\n\t    ]\n\t}"
+  ],
+  "htmlAttrs": {
+   "lang": "kir",
+   "data-bt-theme": "Avantage 2.5.7"
+  },
+  "bodyClass": "wp-singular page-template-default page page-id-4181 wp-theme-avantage bt_bb_plugin_active bt_bb_fe_preview_toggle btHeadingStyle_default btHasAltLogo btMenuVerticalLeftEnabled btStickyEnabled btHideMenu btLightSkin btBelowMenu noBodyPreloader btHardRoundedButtons btAccentLightHeader btNoSidebar btShopSaleTagDesignRound elementor-default elementor-kit-6023",
+  "pageWrapAttrs": {
+   "className": "btPageWrap",
+   "id": "top"
+  },
+  "langLinks": [
+   {
+    "hreflang": "ky",
+    "href": "/%d1%82%d0%b0%d0%bf%d1%88%d1%8b%d1%80%d1%83%d1%83/",
+    "current": true
+   },
+   {
+    "hreflang": "en",
+    "href": "/en/apply-now/",
+    "current": false
+   },
+   {
+    "hreflang": "ru",
+    "href": "/ru/submit-a-request/",
+    "current": false
+   }
+  ]
+ },
+ "content": [
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "left",
+    "allow_content_outside": "no",
+    "top_spacing": "",
+    "bottom_spacing": "",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "",
+    "background_overlay": "",
+    "background_position": "",
+    "background_size": "",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": "box-shadow: 0 0 100px rgba(0,0,0,.07);"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/1",
+        "align": "left",
+        "vertical_align": "middle",
+        "animation": "fade_in move_up",
+        "padding": "double",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<b>Өтүнмө</b> <u>калтырыңыз</u>",
+          "subheadline": "",
+          "html_tag": "h2",
+          "size": "medium,;,,;,,;,,;,,;,,;,",
+          "align": "center,;,,;,,;,,;,,;,,;,",
+          "dash": "top",
+          "color_scheme": "",
+          "color": "",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "supertitle_position": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2",
+          "ai_prompt": "eyJrZXl3b3JkcyI6IiIsInRvbmUiOiIiLCJtb2RlIjoiZ2VuZXJhdGUiLCJsYW5ndWFnZSI6IiIsImxlbmd0aCI6IltcIlwiLFwiXCIsXCJcIl0ifQ==",
+          "font_load_extension": "",
+          "text_transform": "",
+          "superheadline_font_weight": "",
+          "superheadline_text_transform": "",
+          "subheadline_font_weight": "",
+          "subheadline_text_transform": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "extra_small,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "extra_small,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "none,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_contact_form_7",
+         "atts": {
+          "contact_form_id": "4480",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -6,6 +6,8 @@ import type { LegacyScript } from './types';
 import type { Lang } from '@/content/types';
 import { header, socialLinks } from '@/content/header';
 import { MainHeader, VerticalHeaderTop } from '@/components/site/Header';
+import { footer } from '@/content/footer';
+import { SiteFooter } from '@/components/site/Footer';
 
 /** Shape of a page imported by scripts/legacy/import-page.mjs (src/legacy/generated/<lang>/<slug>). */
 export type LegacyPageModule = {
@@ -16,9 +18,17 @@ export type LegacyPageModule = {
   jsonLd: string[];
   scripts: LegacyScript[];
   HeadAssets: ComponentType;
-  Content: ComponentType;
+  Content: ComponentType<{ replace?: Record<string, ReactNode> }>;
   SiteFooter: ComponentType;
   BodyTail: ComponentType;
+};
+
+/** Parts of an imported page already rewritten as components. */
+export type PageReplacements = {
+  /** Imported content sections to render instead, by generated name (Section06, …). */
+  replace?: Record<string, ReactNode>;
+  /** Ids of legacy scripts the replacements make obsolete (or that would break them). */
+  dropScripts?: string[];
 };
 
 /**
@@ -26,7 +36,12 @@ export type LegacyPageModule = {
  * Each migrated URL gets its own root layout (html/body differ per page and language),
  * so moving between them is a full page load, exactly like on WordPress.
  */
-export function legacyRoute(p: LegacyPageModule, { lang, path }: { lang: Lang; path: string }) {
+export function legacyRoute(
+  p: LegacyPageModule,
+  { lang, path, replace, dropScripts = [] }: { lang: Lang; path: string } & PageReplacements,
+) {
+  const scripts = p.scripts.filter((s) => !s.id || !dropScripts.includes(s.id));
+
   async function generateMetadata(): Promise<Metadata> {
     return legacyMetadata(p.meta);
   }
@@ -38,7 +53,7 @@ export function legacyRoute(p: LegacyPageModule, { lang, path }: { lang: Lang; p
         bodyClass={p.bodyClass}
         pageWrapAttrs={p.pageWrapAttrs}
         jsonLd={p.jsonLd}
-        scripts={p.scripts}
+        scripts={scripts}
         HeadAssets={p.HeadAssets}
         header={
           <>
@@ -46,7 +61,7 @@ export function legacyRoute(p: LegacyPageModule, { lang, path }: { lang: Lang; p
             <MainHeader content={header[lang]} social={socialLinks} currentPath={path} />
           </>
         }
-        footer={<p.SiteFooter />}
+        footer={<SiteFooter content={footer[lang]} currentPath={path} homeHref={header[lang].homeHref} />}
         tail={<p.BodyTail />}
       >
         {children}
@@ -55,7 +70,7 @@ export function legacyRoute(p: LegacyPageModule, { lang, path }: { lang: Lang; p
   }
 
   function Page() {
-    return <p.Content />;
+    return <p.Content replace={replace} />;
   }
 
   return { generateMetadata, Layout, Page };

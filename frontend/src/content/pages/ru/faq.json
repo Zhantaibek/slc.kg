@@ -1,0 +1,800 @@
+{
+ "wpId": 3440,
+ "url": "/ru/faq/",
+ "head": {
+  "contentPrefix": "\n\t\t<section class=\"bt_bb_section gutter bt_bb_vertical_align_top btPageHeadline bt_bb_background_image bt_bb_background_overlay_light_solid bt_bb_parallax btLightSkin \" style=\"background-image:url(/wp-content/uploads/2025/10/20251005_1502_-legant-inancial-orkspace_simple_compose_01k6t3y50xepf9jk1y4enwevp2.jpg)\" data-parallax=\"0.8\" data-parallax-offset=\"-300\"><div class=\"bt_bb_port port\"><div class=\"bt_bb_cell\"><div class=\"bt_bb_cell_inner\"><div class = \"bt_bb_row\"><div class=\"bt_bb_column\"><div class=\"bt_bb_column_content\"><header class=\"bt_bb_headline bt_bb_dash_top bt_bb_superheadline bt_bb_superheadline_outside bt_bb_size_large\" data-bt-override-class=\"{}\"><div class=\"bt_bb_headline_superheadline_outside\"><span class=\"bt_bb_headline_superheadline\"><span class=\"btBreadCrumbs\"><span><a href=\"/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/\">Главная</a></span></span></span></div><h1 class=\"bt_bb_headline_tag\"><span class=\"bt_bb_headline_content\"><span>Как получить лизинг?</span></span></h1></header></div><!-- /rowItemContent --></div><!-- /rowItem --></div><!-- /boldRow --></div><!-- boldCellInner --></div><!-- boldCell --></div><!-- port --></section>\t\t",
+  "meta": {
+   "title": "Как получить лизинг? - ОАО ГЛК",
+   "description": "",
+   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "canonical": "/ru/faq/",
+   "alternates": {
+    "kir": "/%d0%ba%d3%a9%d0%bf-%d0%b1%d0%b5%d1%80%d0%b8%d0%bb%d2%af%d2%af%d1%87%d2%af-%d1%81%d1%83%d1%80%d0%be%d0%be%d0%bb%d0%be%d1%80/",
+    "en": "/en/frequently-asked-questions/",
+    "ru": "/ru/faq/"
+   },
+   "openGraph": {
+    "locale": "ru_RU",
+    "locale:alternate": "en_US",
+    "type": "article",
+    "title": "Как получить лизинг? - ОАО ГЛК",
+    "url": "https://slc.kg/ru/faq/",
+    "site_name": "ОАО ГЛК",
+    "image": "https://slc.kg/wp-content/uploads/2025/10/20251005_1502_-legant-inancial-orkspace_simple_compose_01k6t3y50xepf9jk1y4enwevp2.jpg",
+    "image:width": "1536",
+    "image:height": "1024",
+    "image:type": "image/jpeg"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "label1": "Примерное время для чтения",
+    "data1": "4 минуты"
+   }
+  },
+  "jsonLd": [
+   "{\n\t    \"@context\": \"https://schema.org\",\n\t    \"@graph\": [\n\t        {\n\t            \"@type\": \"WebPage\",\n\t            \"@id\": \"https://slc.kg/ru/faq/\",\n\t            \"url\": \"https://slc.kg/ru/faq/\",\n\t            \"name\": \"Как получить лизинг? - ОАО ГЛК\",\n\t            \"isPartOf\": {\n\t                \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#website\"\n\t            },\n\t            \"primaryImageOfPage\": {\n\t                \"@id\": \"https://slc.kg/ru/faq/#primaryimage\"\n\t            },\n\t            \"image\": {\n\t                \"@id\": \"https://slc.kg/ru/faq/#primaryimage\"\n\t            },\n\t            \"thumbnailUrl\": \"https://slc.kg/wp-content/uploads/2025/10/20251005_1502_-legant-inancial-orkspace_simple_compose_01k6t3y50xepf9jk1y4enwevp2.jpg\",\n\t            \"datePublished\": \"2025-08-19T08:00:35+00:00\",\n\t            \"dateModified\": \"2026-02-25T08:31:47+00:00\",\n\t            \"breadcrumb\": {\n\t                \"@id\": \"https://slc.kg/ru/faq/#breadcrumb\"\n\t            },\n\t            \"inLanguage\": \"ru-RU\",\n\t            \"potentialAction\": [\n\t                {\n\t                    \"@type\": \"ReadAction\",\n\t                    \"target\": [\n\t                        \"https://slc.kg/ru/faq/\"\n\t                    ]\n\t                }\n\t            ]\n\t        },\n\t        {\n\t            \"@type\": \"ImageObject\",\n\t            \"inLanguage\": \"ru-RU\",\n\t            \"@id\": \"https://slc.kg/ru/faq/#primaryimage\",\n\t            \"url\": \"https://slc.kg/wp-content/uploads/2025/10/20251005_1502_-legant-inancial-orkspace_simple_compose_01k6t3y50xepf9jk1y4enwevp2.jpg\",\n\t            \"contentUrl\": \"https://slc.kg/wp-content/uploads/2025/10/20251005_1502_-legant-inancial-orkspace_simple_compose_01k6t3y50xepf9jk1y4enwevp2.jpg\",\n\t            \"width\": 1536,\n\t            \"height\": 1024\n\t        },\n\t        {\n\t            \"@type\": \"BreadcrumbList\",\n\t            \"@id\": \"https://slc.kg/ru/faq/#breadcrumb\",\n\t            \"itemListElement\": [\n\t                {\n\t                    \"@type\": \"ListItem\",\n\t                    \"position\": 1,\n\t                    \"name\": \"Главная страница\",\n\t                    \"item\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/\"\n\t                },\n\t                {\n\t                    \"@type\": \"ListItem\",\n\t                    \"position\": 2,\n\t                    \"name\": \"Как получить лизинг?\"\n\t                }\n\t            ]\n\t        },\n\t        {\n\t            \"@type\": \"WebSite\",\n\t            \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#website\",\n\t            \"url\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"description\": \"Государственная лизинговая компания\",\n\t            \"publisher\": {\n\t                \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#organization\"\n\t            },\n\t            \"potentialAction\": [\n\t                {\n\t                    \"@type\": \"SearchAction\",\n\t                    \"target\": {\n\t                        \"@type\": \"EntryPoint\",\n\t                        \"urlTemplate\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/?s={search_term_string}\"\n\t                    },\n\t                    \"query-input\": {\n\t                        \"@type\": \"PropertyValueSpecification\",\n\t                        \"valueRequired\": true,\n\t                        \"valueName\": \"search_term_string\"\n\t                    }\n\t                }\n\t            ],\n\t            \"inLanguage\": \"ru-RU\"\n\t        },\n\t        {\n\t            \"@type\": \"Organization\",\n\t            \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#organization\",\n\t            \"name\": \"ОАО ГЛК\",\n\t            \"url\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/\",\n\t            \"logo\": {\n\t                \"@type\": \"ImageObject\",\n\t                \"inLanguage\": \"ru-RU\",\n\t                \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#/schema/logo/image/\",\n\t                \"url\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"contentUrl\": \"https://glk.quantex.kg/wp-content/uploads/2025/08/ru-dark.png\",\n\t                \"width\": 1634,\n\t                \"height\": 418,\n\t                \"caption\": \"ОАО ГЛК\"\n\t            },\n\t            \"image\": {\n\t                \"@id\": \"https://slc.kg/ru/%d1%83%d1%81%d1%82%d0%be%d0%b9%d1%87%d0%b8%d0%b2%d0%b0%d1%8f-%d1%80%d0%b0%d0%b7%d0%b2%d0%b8%d1%82%d0%b8%d1%8f-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%b8%d0%b9/#/schema/logo/image/\"\n\t            }\n\t        }\n\t    ]\n\t}"
+  ],
+  "htmlAttrs": {
+   "lang": "ru-RU",
+   "data-bt-theme": "Avantage 2.5.7"
+  },
+  "bodyClass": "wp-singular page-template-default page page-id-3440 wp-theme-avantage bt_bb_plugin_active bt_bb_fe_preview_toggle btHeadingStyle_default btHasAltLogo btMenuVerticalLeftEnabled btStickyEnabled btHideMenu btLightSkin btBelowMenu noBodyPreloader btHardRoundedButtons btAccentLightHeader btNoSidebar btShopSaleTagDesignRound elementor-default elementor-kit-6023",
+  "pageWrapAttrs": {
+   "className": "btPageWrap",
+   "id": "top"
+  },
+  "langLinks": [
+   {
+    "hreflang": "ky",
+    "href": "/%d0%ba%d3%a9%d0%bf-%d0%b1%d0%b5%d1%80%d0%b8%d0%bb%d2%af%d2%af%d1%87%d2%af-%d1%81%d1%83%d1%80%d0%be%d0%be%d0%bb%d0%be%d1%80/",
+    "current": false
+   },
+   {
+    "hreflang": "en",
+    "href": "/en/frequently-asked-questions/",
+    "current": false
+   },
+   {
+    "hreflang": "ru",
+    "href": "/ru/faq/",
+    "current": true
+   }
+  ]
+ },
+ "content": [
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "right",
+    "allow_content_outside": "no",
+    "top_spacing": "",
+    "bottom_spacing": "medium,;,,;,,;,,;,,;,,;,",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "1793",
+    "background_overlay": "",
+    "background_position": "right 85%",
+    "background_size": "auto",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": "",
+    "bb_version": "5.4.2"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "column_gap": "",
+      "responsive": "",
+      "publish_datetime": "",
+      "expiry_datetime": "",
+      "el_id": "",
+      "el_class": "",
+      "el_style": ""
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/1",
+        "align": "left",
+        "vertical_align": "middle",
+        "animation": "fade_in",
+        "padding": "double",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "middle",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "1.0",
+          "background_image": "",
+          "inline_css_style": "width: 17px; height: 17px; border-radius: 50%;",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin-right: 6.7vw; ",
+          "background_color": "#ccb892"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_floating_element",
+         "atts": {
+          "vertical_position": "bottom",
+          "horizontal_position": "right",
+          "lazy_load": "no",
+          "animation_style": "ease_out",
+          "animation_delay": "default",
+          "animation_duration": "default",
+          "animation_speed": "1.0",
+          "background_image": "",
+          "inline_css_style": "width: 50px; height: 50px; border-radius: 50%; box-shadow: 0 0 0 4px #ccb892 inset;",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "margin-right: 5em; margin-bottom: em;",
+          "background_color": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<b>Чтобы получить лизинг </b>\r\n<u>необходимо:</u>",
+          "subheadline": "",
+          "html_tag": "h2",
+          "size": "large",
+          "align": "inherit",
+          "dash": "top",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_accordion",
+         "atts": {
+          "color_scheme": "light-accent-skin",
+          "style": "simple",
+          "shape": "square",
+          "closed": "closed",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2"
+         },
+         "children": [
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Выбор предмета лизинга",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "\r\n\r\nКлиент самостоятельно определяет оборудование или технику, необходимую для деятельности, исходя из конкретных производственных, бизнес-или эксплуатационных задач. При этом учитываются технические характеристики, производительность, совместимость с существующими процессами, потребности в обслуживании и эксплуатации, а также финансовые возможности и перспективы обновления или расширения парка оборудования в будущем. Такой подход позволяет подобрать оптимальный предмет лизинга, максимально соответствующий требованиям бизнеса.\r\n\r\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Подача заявки",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "\r\n\r\nПосле того как клиент определился с предметом лизинга, он заполняет заявку установленного образца. В заявке указываются основные сведения о компании, контактные данные и описание выбранного оборудования. Одновременно подается минимальный пакет документов (учредительные документы, свидетельство о регистрации, паспорт руководителя и т. д.). Это необходимо для того, чтобы компания могла провести предварительную проверку и оценить возможность финансирования.\r\n\r\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Анализ и одобрение",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "\r\n<p style=\"text-align: left;\">На данном этапе специалисты компании рассматривают предоставленные документы и оценивают платежеспособность клиента. Анализ включает проверку финансовых показателей, правового статуса организации и соответствия выбранного оборудования лизинговым продуктам. При необходимости компания может запросить дополнительные сведения. По итогам анализа принимается решение — одобрить заявку или предложить клиенту альтернативные условия.</p>\r\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Заключение договора",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "\r\n\r\nЕсли заявка одобрена, стороны согласовывают условия: срок лизинга, размер первоначального взноса, график платежей и иные важные детали. После этого заключается официальный договор лизинга, который закрепляет права и обязанности как клиента, так и компании. На этом этапе клиент получает полное понимание своих обязательств и уверенность в прозрачности сделки.\r\n\r\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Передача предмета лизинга",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "\r\n\r\nПосле подписания договора компания оплачивает стоимость выбранного оборудования или техники поставщику. Далее предмет лизинга передается клиенту для использования в его деятельности. С этого момента клиент начинает работать с техникой или оборудованием, вносит регулярные платежи согласно утвержденному графику и пользуется всеми преимуществами лизинга.\r\n\r\n"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_video_on_mobile": "",
+    "bb_version": "4.9.1"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "order": "0",
+        "lazy_load": "yes",
+        "bb_version": "5.4.2",
+        "width": "1/1",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1",
+        "align": "center,;,,;,,;,,;,,;,,;,",
+        "padding": "25,;,,;,,;,,;,,;,,;,"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "extra_small,;,,;,,;,,;,,;,",
+          "bottom_spacing": "extra_small,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "font_load_extension": "",
+          "bb_version": "5.4.2",
+          "text": "Подать заявку",
+          "icon": "businesspeople_e91a",
+          "icon_position": "left",
+          "align": "inherit,;,,;,,;,,;,,;,,;,",
+          "url": "/submit-a-request/",
+          "target": "_self",
+          "size": "large,;,,;,,;,,;,,;,,;,",
+          "style": "outline",
+          "shape": "inherit",
+          "width": "inline",
+          "color_scheme": "alternate-dark-skin",
+          "font": "inherit",
+          "font_weight": "",
+          "text_transform": "inherit",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation,;,,;,,;,,;,,;,,;,",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "extra_small,;,,;,,;,,;,,;,",
+          "bottom_spacing": "extra_small,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_boxed_content": "left",
+    "allow_content_outside": "no",
+    "top_spacing": "medium,;,,;,,;,,;,,;,,;,",
+    "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+    "full_screen": "",
+    "vertical_align": "top",
+    "color_scheme": "",
+    "background_color": "",
+    "background_image": "",
+    "background_overlay": "",
+    "background_position": "",
+    "background_size": "",
+    "top_section_coverage_image": "",
+    "bottom_section_coverage_image": "",
+    "parallax": "",
+    "parallax_offset": "",
+    "background_video_yt": "",
+    "yt_video_settings": "",
+    "background_video_mp4": "",
+    "background_video_ogg": "",
+    "background_video_webm": "",
+    "responsive": "",
+    "publish_datetime": "",
+    "expiry_datetime": "",
+    "el_id": "",
+    "el_class": "",
+    "el_style": "",
+    "bb_version": "5.4.2"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {
+      "column_gap": "",
+      "responsive": "",
+      "publish_datetime": "",
+      "expiry_datetime": "",
+      "el_id": "",
+      "el_class": "",
+      "el_style": ""
+     },
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "lazy_load": "yes",
+        "highlight": "no",
+        "width": "1/1",
+        "align": "left",
+        "vertical_align": "middle",
+        "animation": "fade_in move_up",
+        "padding": "double",
+        "background_image": "",
+        "inner_background_image": "",
+        "background_color": "",
+        "inner_background_color": "",
+        "opacity": "",
+        "background_position": "",
+        "background_size": "",
+        "inner_background_position": "",
+        "inner_background_size": "",
+        "responsive": "",
+        "publish_datetime": "",
+        "expiry_datetime": "",
+        "el_id": "",
+        "el_class": "",
+        "el_style": "",
+        "align_to_edge_column": "no",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_headline",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "superheadline": "",
+          "headline": "<u>Страхование</u> ",
+          "subheadline": "Здесь вы найдете ответы на вопросы, касающиеся наших страховых продуктов, оформления полисов и страховых выплат.",
+          "html_tag": "h2",
+          "size": "large",
+          "align": "inherit",
+          "dash": "top",
+          "color_scheme": "",
+          "color": "",
+          "supertitle_position": "outside",
+          "font": "inherit",
+          "font_size": "",
+          "font_weight": "900",
+          "url": "",
+          "target": "_self",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "semitransparent_text": "",
+          "bb_version": "5.4.2"
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "top_spacing": "",
+          "bottom_spacing": "normal",
+          "border_style": "none",
+          "border_width": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_accordion",
+         "atts": {
+          "color_scheme": "light-accent-skin",
+          "style": "simple",
+          "shape": "square",
+          "closed": "closed",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "el_id": "",
+          "el_class": "",
+          "el_style": "",
+          "bb_version": "5.4.2"
+         },
+         "children": [
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Зачем нужно страхование?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "\r\n\r\nЛизинговая техника — это ценное имущество. Чтобы защитить её от рисков (пожар, кража, повреждение, порча и др.), страхование обязательно.\r\n\r\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Что страхуется?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "\r\n\r\nПредмет лизинга: техника, оборудование, транспорт. Покрытие — от всех основных видов ущерба и потерь.\r\n\r\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": " Где оформляется страховка?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "\r\n\r\nЧерез страховые компании, с которыми сотрудничает ОАО «Государственная лизинговая компания». Вы можете выбрать любую из них.\r\n\r\n"
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "bt_bb_accordion_item",
+           "atts": {
+            "title": "Кто оплачивает?",
+            "bb_version": "5.4.2"
+           },
+           "children": [
+            {
+             "tag": "bt_bb_text",
+             "atts": {},
+             "children": [
+              "\r\n\r\nОплату страховки производит лизингополучатель: – сразу при оформлении, или – по согласованию, компания может включить страховую сумму в лизинговые платежи.\r\n\r\n"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "extra_small,;,,;,,;,,;,,;,",
+          "bottom_spacing": "normal,;,,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "bt_bb_section",
+   "atts": {
+    "layout": "boxed_1200",
+    "lazy_load": "yes",
+    "show_video_on_mobile": "",
+    "bb_version": "4.9.1"
+   },
+   "children": [
+    {
+     "tag": "bt_bb_row",
+     "atts": {},
+     "children": [
+      {
+       "tag": "bt_bb_column",
+       "atts": {
+        "order": "0",
+        "lazy_load": "yes",
+        "bb_version": "5.4.2",
+        "width": "1/1",
+        "width_xl": "1/1",
+        "width_lg": "1/1",
+        "width_md": "1/1",
+        "width_sm": "1/1",
+        "width_xs": "1/1",
+        "align": "center,;,,;,,;,,;,,;,,;,",
+        "padding": "25,;,,;,,;,,;,,;,,;,"
+       },
+       "children": [
+        {
+         "tag": "bt_bb_button",
+         "atts": {
+          "font_subset": "latin,latin-ext",
+          "font_load_extension": "",
+          "bb_version": "5.4.2",
+          "text": "Условия лизинга",
+          "icon": "businesspeople_e91a",
+          "icon_position": "left",
+          "align": "inherit,;,,;,,;,,;,,;,",
+          "url": "/services",
+          "target": "_self",
+          "size": "large,;,,;,,;,,;,,;,,;,",
+          "style": "outline",
+          "shape": "inherit",
+          "width": "inline",
+          "color_scheme": "alternate-dark-skin",
+          "font": "inherit",
+          "font_weight": "",
+          "text_transform": "inherit",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        },
+        {
+         "tag": "bt_bb_separator",
+         "atts": {
+          "icon_size": "normal,;,,;,,;,,;,,;,",
+          "text_size": "normal,;,,;,,;,,;,,;,",
+          "bb_version": "5.4.2",
+          "top_spacing": "extra_small,;,,;,,;,,;,,;,",
+          "bottom_spacing": "extra_small,;,,;,,;,,;,,;,",
+          "border_style": "none",
+          "border_thickness": "2,;,,;,,;,,;,,;,",
+          "color_scheme": "White/Black",
+          "icon": "",
+          "text": "",
+          "responsive": "",
+          "publish_datetime": "",
+          "expiry_datetime": "",
+          "animation": "no_animation",
+          "el_id": "",
+          "el_class": "",
+          "el_style": ""
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

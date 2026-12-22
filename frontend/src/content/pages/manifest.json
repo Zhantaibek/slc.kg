@@ -1,0 +1,499 @@
+[
+ {
+  "wpId": 4050,
+  "lang": "en",
+  "url": "/en/%d0%b3%d0%be%d1%81%d0%bb%d0%b8%d0%b7%d0%b8%d0%bd%d0%b3/",
+  "name": "гослизинг",
+  "fixture": true
+ },
+ {
+  "wpId": 4023,
+  "lang": "en",
+  "url": "/en/about-us-2/",
+  "name": "about-us-2",
+  "fixture": true
+ },
+ {
+  "wpId": 4178,
+  "lang": "en",
+  "url": "/en/apply-now/",
+  "name": "apply-now",
+  "fixture": true
+ },
+ {
+  "wpId": 4130,
+  "lang": "en",
+  "url": "/en/auction/",
+  "name": "auction",
+  "fixture": true
+ },
+ {
+  "wpId": 4055,
+  "lang": "en",
+  "url": "/en/business-lizing-2/",
+  "name": "business-lizing-2",
+  "fixture": true
+ },
+ {
+  "wpId": 4121,
+  "lang": "en",
+  "url": "/en/career/",
+  "name": "career",
+  "fixture": true
+ },
+ {
+  "wpId": 4677,
+  "lang": "en",
+  "url": "/en/conditions-of-leasing/",
+  "name": "conditions-of-leasing",
+  "fixture": true
+ },
+ {
+  "wpId": 4110,
+  "lang": "en",
+  "url": "/en/contacts/",
+  "name": "contacts",
+  "fixture": true
+ },
+ {
+  "wpId": 4137,
+  "lang": "en",
+  "url": "/en/contests/",
+  "name": "contests",
+  "fixture": true
+ },
+ {
+  "wpId": 4039,
+  "lang": "en",
+  "url": "/en/financial-statements/",
+  "name": "financial-statements",
+  "fixture": true
+ },
+ {
+  "wpId": 4235,
+  "lang": "en",
+  "url": "/en/footer-2/",
+  "name": "footer-2",
+  "fixture": true
+ },
+ {
+  "wpId": 4106,
+  "lang": "en",
+  "url": "/en/for-suppliers/",
+  "name": "for-suppliers",
+  "fixture": true
+ },
+ {
+  "wpId": 4076,
+  "lang": "en",
+  "url": "/en/frequently-asked-questions/",
+  "name": "frequently-asked-questions",
+  "fixture": true
+ },
+ {
+  "wpId": 3202,
+  "lang": "en",
+  "url": "/en/home-english/",
+  "name": "home",
+  "fixture": false
+ },
+ {
+  "wpId": 4072,
+  "lang": "en",
+  "url": "/en/leasing-calculator/",
+  "name": "leasing-calculator",
+  "fixture": true
+ },
+ {
+  "wpId": 4029,
+  "lang": "en",
+  "url": "/en/our-completed-projects/",
+  "name": "our-completed-projects",
+  "fixture": true
+ },
+ {
+  "wpId": 4033,
+  "lang": "en",
+  "url": "/en/our-guide/",
+  "name": "our-guide",
+  "fixture": true
+ },
+ {
+  "wpId": 4097,
+  "lang": "en",
+  "url": "/en/partners-2/",
+  "name": "partners-2",
+  "fixture": true
+ },
+ {
+  "wpId": 4047,
+  "lang": "en",
+  "url": "/en/products/",
+  "name": "products",
+  "fixture": true
+ },
+ {
+  "wpId": 4084,
+  "lang": "en",
+  "url": "/en/purchase-plan/",
+  "name": "purchase-plan",
+  "fixture": true
+ },
+ {
+  "wpId": 4043,
+  "lang": "en",
+  "url": "/en/regulatory-legal-acts/",
+  "name": "regulatory-legal-acts",
+  "fixture": true
+ },
+ {
+  "wpId": 4091,
+  "lang": "en",
+  "url": "/en/supplier-registry/",
+  "name": "supplier-registry",
+  "fixture": true
+ },
+ {
+  "wpId": 7036,
+  "lang": "en",
+  "url": "/en/sustainable-development/",
+  "name": "sustainable-development",
+  "fixture": true
+ },
+ {
+  "wpId": 4210,
+  "lang": "ky",
+  "url": "/%d0%b0%d1%83%d0%ba%d1%86%d0%b8%d0%be%d0%bd-2/",
+  "name": "аукцион-2",
+  "fixture": true
+ },
+ {
+  "wpId": 4196,
+  "lang": "ky",
+  "url": "/%d0%b1%d0%b0%d0%b9%d0%bb%d0%b0%d0%bd%d1%8b%d1%88/",
+  "name": "байланыш",
+  "fixture": true
+ },
+ {
+  "wpId": 4063,
+  "lang": "ky",
+  "url": "/%d0%b1%d0%b8%d0%b7-%d0%b6%d3%a9%d0%bd%d2%af%d0%bd%d0%b4%d3%a9/",
+  "name": "биз-жөнүндө",
+  "fixture": true
+ },
+ {
+  "wpId": 4090,
+  "lang": "ky",
+  "url": "/%d0%b1%d0%b8%d0%b7%d0%b4%d0%b8%d0%bd-%d0%b6%d0%b5%d1%82%d0%b5%d0%ba%d1%87%d0%b8%d0%bb%d0%b8%d0%ba/",
+  "name": "биздин-жетекчилик",
+  "fixture": true
+ },
+ {
+  "wpId": 4083,
+  "lang": "ky",
+  "url": "/%d0%b1%d0%b8%d0%b7%d0%b4%d0%b8%d0%bd-%d0%b8%d1%88%d0%ba%d0%b5-%d0%b0%d1%88%d1%8b%d1%80%d1%8b%d0%bb%d0%b3%d0%b0%d0%bd-%d0%b4%d0%be%d0%bb%d0%b1%d0%be%d0%be%d1%80%d0%bb%d0%be%d1%80/",
+  "name": "биздин-ишке-ашырылган-долбоорлор",
+  "fixture": true
+ },
+ {
+  "wpId": 4167,
+  "lang": "ky",
+  "url": "/%d0%b1%d0%b8%d0%b7%d0%bd%d0%b5%d1%81-%d0%bb%d0%b8%d0%b7%d0%b8%d0%bd%d0%b3/",
+  "name": "бизнес-лизинг",
+  "fixture": true
+ },
+ {
+  "wpId": 4229,
+  "lang": "ky",
+  "url": "/%d0%b1%d1%83%d1%8e%d0%bc/",
+  "name": "буюм",
+  "fixture": true
+ },
+ {
+  "wpId": 3201,
+  "lang": "ky",
+  "url": "/%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%b0%d1%8f-%d0%ba%d1%8b%d1%80%d0%b3%d1%8b%d0%b7%d1%87%d0%b0/",
+  "name": "home",
+  "fixture": false
+ },
+ {
+  "wpId": 4192,
+  "lang": "ky",
+  "url": "/%d0%b6%d0%b5%d1%82%d0%ba%d0%b8%d1%80%d2%af%d2%af%d1%87%d2%af%d0%bb%d3%a9%d1%80-%d2%af%d1%87%d2%af%d0%bd/",
+  "name": "жеткирүүчүлөр-үчүн",
+  "fixture": true
+ },
+ {
+  "wpId": 4185,
+  "lang": "ky",
+  "url": "/%d0%b6%d0%b5%d1%82%d0%ba%d0%b8%d1%80%d2%af%d2%af%d1%87%d2%af%d0%bb%d3%a9%d1%80%d0%b4%d2%af%d0%bd-%d1%80%d0%b5%d0%b5%d1%81%d1%82%d1%80%d0%b8/",
+  "name": "жеткирүүчүлөрдүн-реестри",
+  "fixture": true
+ },
+ {
+  "wpId": 4102,
+  "lang": "ky",
+  "url": "/%d0%ba%d0%b0%d1%80%d0%b6%d1%8b%d0%bb%d1%8b%d0%ba-%d0%be%d1%82%d1%87%d0%b5%d1%82%d1%82%d1%83%d1%83%d0%bb%d1%83%d0%ba/",
+  "name": "каржылык-отчеттуулук",
+  "fixture": true
+ },
+ {
+  "wpId": 4158,
+  "lang": "ky",
+  "url": "/%d0%ba%d0%b0%d1%82%d1%82%d0%b0%d0%bb%d1%83%d1%83/",
+  "name": "катталуу",
+  "fixture": true
+ },
+ {
+  "wpId": 4202,
+  "lang": "ky",
+  "url": "/%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8f%d0%b4%d0%b0%d0%b3%d1%8b-%d0%bc%d0%b0%d0%bd%d1%81%d0%b0%d0%bf/",
+  "name": "компаниядагы-мансап",
+  "fixture": true
+ },
+ {
+  "wpId": 4155,
+  "lang": "ky",
+  "url": "/%d0%ba%d1%8b%d0%b7%d0%bc%d0%b0%d1%82%d1%8b/",
+  "name": "кызматы",
+  "fixture": true
+ },
+ {
+  "wpId": 4174,
+  "lang": "ky",
+  "url": "/%d0%ba%d3%a9%d0%bf-%d0%b1%d0%b5%d1%80%d0%b8%d0%bb%d2%af%d2%af%d1%87%d2%af-%d1%81%d1%83%d1%80%d0%be%d0%be%d0%bb%d0%be%d1%80/",
+  "name": "көп-берилүүчү-суроолор",
+  "fixture": true
+ },
+ {
+  "wpId": 4171,
+  "lang": "ky",
+  "url": "/%d0%bb%d0%b8%d0%b7%d0%b8%d0%bd%d0%b3-%d0%ba%d0%b0%d0%bb%d1%8c%d0%ba%d1%83%d0%bb%d1%8f%d1%82%d0%be%d1%80%d1%83/",
+  "name": "лизинг-калькулятору",
+  "fixture": true
+ },
+ {
+  "wpId": 4676,
+  "lang": "ky",
+  "url": "/%d0%bb%d0%b8%d0%b7%d0%b8%d0%bd%d0%b3-%d1%88%d0%b0%d1%80%d1%82%d1%82%d0%b0%d1%80%d1%8b/",
+  "name": "лизинг-шарттары",
+  "fixture": true
+ },
+ {
+  "wpId": 4111,
+  "lang": "ky",
+  "url": "/%d0%bd%d0%be%d1%80%d0%bc%d0%b0%d1%82%d0%b8%d0%b2%d0%b4%d0%b8%d0%ba-%d1%83%d0%ba%d1%83%d0%ba%d1%82%d1%83%d0%ba-%d0%b0%d0%ba%d1%82%d1%8b%d0%bb%d0%b0%d1%80/",
+  "name": "нормативдик-укуктук-актылар",
+  "fixture": true
+ },
+ {
+  "wpId": 4206,
+  "lang": "ky",
+  "url": "/%d1%81%d0%b0%d1%82%d1%8b%d0%bf-%d0%b0%d0%bb%d1%83%d1%83-%d0%bf%d0%bb%d0%b0%d0%bd%d1%8b/",
+  "name": "сатып-алуу-планы",
+  "fixture": true
+ },
+ {
+  "wpId": 4214,
+  "lang": "ky",
+  "url": "/%d1%81%d1%8b%d0%bd%d0%b0%d0%ba%d1%82%d0%b0%d1%80/",
+  "name": "сынактар",
+  "fixture": true
+ },
+ {
+  "wpId": 4181,
+  "lang": "ky",
+  "url": "/%d1%82%d0%b0%d0%bf%d1%88%d1%8b%d1%80%d1%83%d1%83/",
+  "name": "тапшыруу",
+  "fixture": true
+ },
+ {
+  "wpId": 6847,
+  "lang": "ky",
+  "url": "/%d1%82%d1%83%d1%80%d1%83%d0%ba%d1%82%d1%83%d1%83-%d3%a9%d0%bd%d2%af%d0%b3%d2%af%d2%af/",
+  "name": "туруктуу-өнүгүү",
+  "fixture": true
+ },
+ {
+  "wpId": 4188,
+  "lang": "ky",
+  "url": "/%d3%a9%d0%bd%d3%a9%d0%ba%d1%82%d3%a9%d1%88%d1%82%d3%a9%d1%80/",
+  "name": "өнөктөштөр",
+  "fixture": true
+ },
+ {
+  "wpId": 3727,
+  "lang": "ru",
+  "url": "/ru/%d0%b0%d1%83%d0%ba%d1%86%d0%b8%d0%be%d0%bd/",
+  "name": "аукцион",
+  "fixture": true
+ },
+ {
+  "wpId": 3755,
+  "lang": "ru",
+  "url": "/ru/%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d1%8f-%d0%b4%d0%bb%d1%8f-%d0%bf%d0%be%d1%81%d1%82%d0%b0%d0%b2%d1%89%d0%b8%d0%ba%d0%be%d0%b2/",
+  "name": "информация-для-поставщиков",
+  "fixture": true
+ },
+ {
+  "wpId": 3284,
+  "lang": "ru",
+  "url": "/ru/%d0%ba%d0%b0%d1%80%d1%82%d0%b0-%d0%ba%d1%8b%d1%80%d0%b3%d1%8b%d0%b7%d1%81%d1%82%d0%b0%d0%bd/",
+  "name": "карта-кыргызстан",
+  "fixture": true
+ },
+ {
+  "wpId": 3428,
+  "lang": "ru",
+  "url": "/ru/%d0%ba%d0%b0%d1%80%d1%8c%d0%b5%d1%80%d0%b0-%d0%b2-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/",
+  "name": "карьера-в-компании",
+  "fixture": true
+ },
+ {
+  "wpId": 3745,
+  "lang": "ru",
+  "url": "/ru/%d0%ba%d0%be%d0%bd%d0%ba%d1%83%d1%80%d1%81%d1%8b/",
+  "name": "конкурсы",
+  "fixture": true
+ },
+ {
+  "wpId": 3718,
+  "lang": "ru",
+  "url": "/ru/%d0%bf%d0%bb%d0%b0%d0%bd-%d0%b7%d0%b0%d0%ba%d1%83%d0%bf%d0%be%d0%ba/",
+  "name": "план-закупок",
+  "fixture": true
+ },
+ {
+  "wpId": 3414,
+  "lang": "ru",
+  "url": "/ru/%d1%80%d1%83%d0%ba%d0%be%d0%b2%d0%be%d0%b4%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/",
+  "name": "руководство-компании",
+  "fixture": true
+ },
+ {
+  "wpId": 4673,
+  "lang": "ru",
+  "url": "/ru/%d1%83%d1%81%d0%bb%d0%be%d0%b2%d0%b8%d1%8f-%d0%bb%d0%b8%d0%b7%d0%b8%d0%bd%d0%b3%d0%b0/",
+  "name": "условия-лизинга",
+  "fixture": true
+ },
+ {
+  "wpId": 3422,
+  "lang": "ru",
+  "url": "/ru/%d1%84%d0%b8%d0%bd%d0%b0%d0%bd%d1%81%d0%be%d0%b2%d0%b0%d1%8f-%d0%be%d1%82%d1%87%d0%b5%d1%82%d0%bd%d0%be%d1%81%d1%82%d1%8c/",
+  "name": "финансовая-отчетность",
+  "fixture": true
+ },
+ {
+  "wpId": 1569,
+  "lang": "ru",
+  "url": "/ru/about-us/",
+  "name": "about-us",
+  "fixture": true
+ },
+ {
+  "wpId": 1595,
+  "lang": "ru",
+  "url": "/ru/blog/latest-posts-three-columns/",
+  "name": "blog__latest-posts-three-columns",
+  "fixture": true
+ },
+ {
+  "wpId": 3485,
+  "lang": "ru",
+  "url": "/ru/business-lizing/",
+  "name": "business-lizing",
+  "fixture": true
+ },
+ {
+  "wpId": 1633,
+  "lang": "ru",
+  "url": "/ru/case-tiles-three-columns/",
+  "name": "case-tiles-three-columns",
+  "fixture": true
+ },
+ {
+  "wpId": 1599,
+  "lang": "ru",
+  "url": "/ru/clients/",
+  "name": "clients",
+  "fixture": true
+ },
+ {
+  "wpId": 1601,
+  "lang": "ru",
+  "url": "/ru/contact/",
+  "name": "contact",
+  "fixture": true
+ },
+ {
+  "wpId": 1603,
+  "lang": "ru",
+  "url": "/ru/cost-calculator/",
+  "name": "cost-calculator",
+  "fixture": true
+ },
+ {
+  "wpId": 3440,
+  "lang": "ru",
+  "url": "/ru/faq/",
+  "name": "faq",
+  "fixture": true
+ },
+ {
+  "wpId": 1607,
+  "lang": "ru",
+  "url": "/ru/footer/",
+  "name": "footer",
+  "fixture": true
+ },
+ {
+  "wpId": 1659,
+  "lang": "ru",
+  "url": "/ru/gos-lizing/",
+  "name": "gos-lizing",
+  "fixture": true
+ },
+ {
+  "wpId": 5999,
+  "lang": "ru",
+  "url": "/ru/green-lizing/",
+  "name": "green-lizing",
+  "fixture": true
+ },
+ {
+  "wpId": 1609,
+  "lang": "ru",
+  "url": "/ru/home/",
+  "name": "home",
+  "fixture": false
+ },
+ {
+  "wpId": 3831,
+  "lang": "ru",
+  "url": "/ru/normative-legal-acts/",
+  "name": "normative-legal-acts",
+  "fixture": true
+ },
+ {
+  "wpId": 3838,
+  "lang": "ru",
+  "url": "/ru/partners/",
+  "name": "partners",
+  "fixture": true
+ },
+ {
+  "wpId": 1637,
+  "lang": "ru",
+  "url": "/ru/services/",
+  "name": "services",
+  "fixture": true
+ },
+ {
+  "wpId": 3821,
+  "lang": "ru",
+  "url": "/ru/submit-a-request/",
+  "name": "submit-a-request",
+  "fixture": true
+ }
+]
